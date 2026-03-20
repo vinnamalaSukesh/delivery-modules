@@ -949,6 +949,14 @@
         "documentation": {}
     },
     {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
         "label": "typing",
         "kind": 6,
         "isExtraImport": true,
@@ -1646,6 +1654,22 @@
         "documentation": {}
     },
     {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
         "label": "List",
         "importPath": "typing",
         "description": "typing",
@@ -1759,6 +1783,22 @@
     },
     {
         "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -1976,6 +2016,14 @@
         "isExtraImport": true,
         "importPath": "email.message",
         "description": "email.message",
+        "detail": "email.message",
+        "documentation": {}
+    },
+    {
+        "label": "EmailMessage",
+        "importPath": "email.message",
+        "description": "email.message",
+        "isExtraImport": true,
         "detail": "email.message",
         "documentation": {}
     },
@@ -2446,6 +2494,38 @@
         "documentation": {}
     },
     {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
         "label": "PydanticObjectId",
         "importPath": "beanie",
         "description": "beanie",
@@ -2726,14 +2806,6 @@
         "documentation": {}
     },
     {
-        "label": "timezone",
-        "importPath": "datetime",
-        "description": "datetime",
-        "isExtraImport": true,
-        "detail": "datetime",
-        "documentation": {}
-    },
-    {
         "label": "datetime",
         "importPath": "datetime",
         "description": "datetime",
@@ -2758,6 +2830,22 @@
         "documentation": {}
     },
     {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
         "label": "datetime",
         "importPath": "datetime",
         "description": "datetime",
@@ -2767,6 +2855,14 @@
     },
     {
         "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
         "importPath": "datetime",
         "description": "datetime",
         "isExtraImport": true,
@@ -2862,6 +2958,30 @@
         "documentation": {}
     },
     {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
         "label": "pymongo",
         "kind": 6,
         "isExtraImport": true,
@@ -2880,6 +3000,22 @@
     },
     {
         "label": "ASCENDING",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "ASCENDING",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "IndexModel",
         "importPath": "pymongo",
         "description": "pymongo",
         "isExtraImport": true,
@@ -2984,6 +3120,14 @@
     },
     {
         "label": "model_validator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
         "importPath": "pydantic",
         "description": "pydantic",
         "isExtraImport": true,
@@ -3199,6 +3343,14 @@
         "documentation": {}
     },
     {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
         "label": "APIRouter",
         "importPath": "fastapi",
         "description": "fastapi",
@@ -3375,6 +3527,38 @@
         "documentation": {}
     },
     {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
         "label": "Query",
         "importPath": "fastapi",
         "description": "fastapi",
@@ -3456,38 +3640,6 @@
     },
     {
         "label": "Depends",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
-        "label": "APIRouter",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
-        "label": "Query",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
-        "label": "APIRouter",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
-        "label": "Query",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -3911,11 +4063,11 @@
         "documentation": {}
     },
     {
-        "label": "In",
-        "importPath": "beanie.operators",
-        "description": "beanie.operators",
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
         "isExtraImport": true,
-        "detail": "beanie.operators",
+        "detail": "bson",
         "documentation": {}
     },
     {
@@ -3943,7 +4095,7 @@
         "documentation": {}
     },
     {
-        "label": "Text",
+        "label": "In",
         "importPath": "beanie.operators",
         "description": "beanie.operators",
         "isExtraImport": true,
@@ -4064,15 +4216,6 @@
         "documentation": {}
     },
     {
-        "label": "asyncio",
-        "kind": 6,
-        "isExtraImport": true,
-        "importPath": "asyncio",
-        "description": "asyncio",
-        "detail": "asyncio",
-        "documentation": {}
-    },
-    {
         "label": "Restaurant",
         "importPath": "core.food.models.restaurant",
         "description": "core.food.models.restaurant",
@@ -4094,6 +4237,32 @@
         "description": "core.services.http",
         "isExtraImport": true,
         "detail": "core.services.http",
+        "documentation": {}
+    },
+    {
+        "label": "smtplib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "smtplib",
+        "description": "smtplib",
+        "detail": "smtplib",
+        "documentation": {}
+    },
+    {
+        "label": "Celery",
+        "importPath": "celery",
+        "description": "celery",
+        "isExtraImport": true,
+        "detail": "celery",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
         "documentation": {}
     },
     {
@@ -11892,6 +12061,15 @@
         "documentation": {}
     },
     {
+        "label": "UserSegments",
+        "kind": 6,
+        "importPath": "server.core.common.models.auth",
+        "description": "server.core.common.models.auth",
+        "peekOfCode": "class UserSegments(str, Enum):\n    NEW_USERS = \"NEW_USERS\"\n    HIGH_SPENDERS = \"HIGH_SPENDERS\"\n    ACTIVE_USERS = \"ACTIVE_USERS\"\n    DORMANT_15DAYS = \"DORMANT_15DAYS\"\n    CHURN_RISK_30_DAYS = \"CHURN_RISK_30_DAYS\"\n    BUDGET_SHOPPERS = \"BUDGET_SHOPPERS\"\n    FREQUENT_BUYERS = \"FREQUENT_BUYERS\"\n    CART_ABANDONED = \"CART_ABANDONED\"\n    ORDER_CANCELLED_VICTIMS = \"ORDER_CANCELLED_VICTIMS\"",
+        "detail": "server.core.common.models.auth",
+        "documentation": {}
+    },
+    {
         "label": "Role",
         "kind": 6,
         "importPath": "server.core.common.models.auth",
@@ -11914,7 +12092,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.auth",
         "description": "server.core.common.models.auth",
-        "peekOfCode": "class User(Document):\n    name: Optional[str] = None\n    email: Optional[str] = None\n    phone: str\n    hashed_password: Optional[str] = None\n    profile_pic: Optional[str] = None\n    roles: List[Role]\n    is_active: bool\n    last_login: Optional[datetime] = None\n    created_at: datetime",
+        "peekOfCode": "class User(Document):\n    name: Optional[str] = None\n    email: Optional[str] = None\n    phone: str\n    hashed_password: Optional[str] = None\n    profile_pic: Optional[str] = None\n    roles: List[Role]\n    is_active: bool\n    last_login: Optional[datetime] = None\n    user_segments: Optional[List[UserSegments]] = None",
         "detail": "server.core.common.models.auth",
         "documentation": {}
     },
@@ -12006,6 +12184,123 @@
         "description": "server.core.common.models.cart",
         "peekOfCode": "class Cart(Document):\n    user: Link[User]\n    type: CartType\n    items: List[CartItem] = []\n    class Settings:\n        name = \"carts\"\n        indexes = [\n            pymongo.IndexModel(\n                [(\"user\", pymongo.ASCENDING), (\"type\", pymongo.ASCENDING)], unique=True\n            )",
         "detail": "server.core.common.models.cart",
+        "documentation": {}
+    },
+    {
+        "label": "DiscountType",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class DiscountType(str, Enum):\n    PERCENTAGE = \"PERCENTAGE\"\n    FLAT_AMOUNT = \"FLAT_AMOUNT\"\n    FREE_DELIVERY = \"FREE_DELIVERY\"\nclass CreatedBYRole(str, Enum):\n    SUPER_ADMIN = \"SUPER_ADMIN\"\n    SELLER = \"SELLER\"\nclass ItemTypes(str, Enum):\n    FOOD = \"FOOD\"\n    GROCERY = \"GROCERY\"",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "CreatedBYRole",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class CreatedBYRole(str, Enum):\n    SUPER_ADMIN = \"SUPER_ADMIN\"\n    SELLER = \"SELLER\"\nclass ItemTypes(str, Enum):\n    FOOD = \"FOOD\"\n    GROCERY = \"GROCERY\"\n    PHARMACY = \"PHARMACY\"\n    ALL = \"ALL\"\nclass UserSegments(str, Enum):\n    NEW_USERS = \"NEW_USERS\"",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "ItemTypes",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class ItemTypes(str, Enum):\n    FOOD = \"FOOD\"\n    GROCERY = \"GROCERY\"\n    PHARMACY = \"PHARMACY\"\n    ALL = \"ALL\"\nclass UserSegments(str, Enum):\n    NEW_USERS = \"NEW_USERS\"\n    HIGH_SPENDERS = \"HIGH_SPENDERS\"\n    ACTIVE_USERS = \"ACTIVE_USERS\"\n    DORMANT_15DAYS = \"DORMANT_15DAYS\"",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "UserSegments",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class UserSegments(str, Enum):\n    NEW_USERS = \"NEW_USERS\"\n    HIGH_SPENDERS = \"HIGH_SPENDERS\"\n    ACTIVE_USERS = \"ACTIVE_USERS\"\n    DORMANT_15DAYS = \"DORMANT_15DAYS\"\n    CHURN_RISK_30_DAYS = \"CHURN_RISK_30_DAYS\"\n    BUDGET_SHOPPERS = \"BUDGET_SHOPPERS\"\n    FREQUENT_BUYERS = \"FREQUENT_BUYERS\"\n    CART_ABANDONED = \"CART_ABANDONED\"\n    ORDER_CANCELLED_VICTIMS = \"ORDER_CANCELLED_VICTIMS\"",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "Coupon",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class Coupon(Document):\n    code: str\n    discount_type: DiscountType\n    discount_value: float\n    min_order_value: float\n    max_discount_amount: Optional[float] = None\n    start_date: datetime\n    end_date: datetime\n    usage_limit_per_user: int \n    total_usage_limit: int ",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "GiftCard",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class GiftCard(Document):\n    code: str\n    amount: float\n    is_redeemed: bool = False\n    redeemed_by: Optional[Link[User]] = None\n    redeemed_at: Optional[datetime] = None\n    createdBy : Link[User]\n    created_at: datetime\n    expiry_date: Optional[datetime] = None\n    class Settings:",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "Wallet",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class Wallet(Document):\n    user: Link[User]\n    balance: float = 0.0\n    last_updated: Optional[datetime] = None\n    class Settings:\n        name = \"wallets\"\n        indexes = [\n            IndexModel([(\"user\", ASCENDING)], unique=True),\n            IndexModel([(\"last_updated\", ASCENDING)]),\n        ]",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionStatus",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class TransactionStatus(str, Enum):\n    PENDING = \"PENDING\"\n    SUCCESSFUL = \"SUCCESSFUL\"\n    FAILED = \"FAILED\"\n    REFUNDED = \"REFUNDED\"\n    CANCELED = \"CANCELED\"\nclass TransactionType(str, Enum):\n    CREDIT = \"CREDIT\"\n    DEBIT = \"DEBIT\"\nclass TransactionSource(str, Enum):",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionType",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class TransactionType(str, Enum):\n    CREDIT = \"CREDIT\"\n    DEBIT = \"DEBIT\"\nclass TransactionSource(str, Enum):\n    ONLINE_PAYMENT = \"ONLINE_PAYMENT\"\n    GIFT_CARD = \"GIFT_CARD\"\n    REFUND = \"REFUND\"\n    ORDER_PAYMENT = \"ORDER_PAYMENT\"\nclass TransactionDestination(str, Enum):\n    WALLET = \"WALLET\"",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionSource",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class TransactionSource(str, Enum):\n    ONLINE_PAYMENT = \"ONLINE_PAYMENT\"\n    GIFT_CARD = \"GIFT_CARD\"\n    REFUND = \"REFUND\"\n    ORDER_PAYMENT = \"ORDER_PAYMENT\"\nclass TransactionDestination(str, Enum):\n    WALLET = \"WALLET\"\n    BANK_ACCOUNT = \"BANK_ACCOUNT\"\n    ORDER = \"ORDER\"\n    REFUND = \"REFUND\"",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionDestination",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class TransactionDestination(str, Enum):\n    WALLET = \"WALLET\"\n    BANK_ACCOUNT = \"BANK_ACCOUNT\"\n    ORDER = \"ORDER\"\n    REFUND = \"REFUND\"\nclass TransactionTo(str, Enum):\n    USER = \"USER\"\n    SELLER = \"SELLER\"\n    DELIVERY_PARTNER = \"DELIVERY_PARTNER\"\n    OWNER = \"OWNER\"",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionTo",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class TransactionTo(str, Enum):\n    USER = \"USER\"\n    SELLER = \"SELLER\"\n    DELIVERY_PARTNER = \"DELIVERY_PARTNER\"\n    OWNER = \"OWNER\"\nclass Transactions(Document):\n    user: Link[User]\n    amount: float\n    currency: str = \"USD\"\n    transaction_type: TransactionType",
+        "detail": "server.core.common.models.coupons",
+        "documentation": {}
+    },
+    {
+        "label": "Transactions",
+        "kind": 6,
+        "importPath": "server.core.common.models.coupons",
+        "description": "server.core.common.models.coupons",
+        "peekOfCode": "class Transactions(Document):\n    user: Link[User]\n    amount: float\n    currency: str = \"USD\"\n    transaction_type: TransactionType\n    transaction_to: TransactionTo\n    source: Optional[TransactionSource] = None\n    destination: Optional[TransactionDestination] = None\n    status: TransactionStatus \n    idempotency_key: str",
+        "detail": "server.core.common.models.coupons",
         "documentation": {}
     },
     {
@@ -12362,6 +12657,24 @@
     {
         "label": "router",
         "kind": 5,
+        "importPath": "server.core.common.routes.coupons.get_routes",
+        "description": "server.core.common.routes.coupons.get_routes",
+        "peekOfCode": "router = APIRouter()\n@router.get('/')\nasync def get_coupons():\n    coupons = await Coupon.find().to_list()\n    return coupons",
+        "detail": "server.core.common.routes.coupons.get_routes",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "server.core.common.routes.coupons.update_routes",
+        "description": "server.core.common.routes.coupons.update_routes",
+        "peekOfCode": "router = APIRouter()\n@router.post('/create')\nasync def create_coupon(coupon: CouponSchema, user: PydanticObjectId = Depends(getCurrentUserId)):\n    if not user:\n        return UnauthorizedError(\"User not authenticated\")\n    coupon = await Coupon(\n        code=coupon.code,\n        discount_type=coupon.discount_type,\n        discount_value=coupon.discount_value,\n        min_order_value=coupon.min_order_value,",
+        "detail": "server.core.common.routes.coupons.update_routes",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
         "importPath": "server.core.common.routes.global_catalog.routes",
         "description": "server.core.common.routes.global_catalog.routes",
         "peekOfCode": "router = APIRouter(tags=['Global Catalog Operations'])\n@router.get(\"/global-catalog-names/{type}\")\nasync def get_global_catalog(type: str, skip: int = Query(0, ge=0), limit: int = Query(20, ge=1)):\n    items = await GlobalCatalog.find(GlobalCatalog.type == type).skip(skip).limit(limit).to_list()\n    items = [item.name for item in items]\n    return items\n@router.get(\"/global-catalog/{type}\")\nasync def get_global_catalog(type: str, skip: int = Query(0, ge=0), limit: int = Query(20, ge=1)):\n    items = await GlobalCatalog.find(GlobalCatalog.type == type).skip(skip).limit(limit).to_list()\n    total_count = await GlobalCatalog.find(GlobalCatalog.type == type).count()",
@@ -12375,6 +12688,15 @@
         "description": "server.core.common.routes.orders.get_routes",
         "peekOfCode": "router = APIRouter()\n@router.get(\"/customer\")\nasync def get_orders(user: User = Depends(getCurrentUserId), limit: int = Query(10, ge=0), offset: int = Query(0, ge=0)):\n    if not user:\n        return UnauthorizedError('User not authenticated')\n    orders = await Order.find(Order.user == DBRef('users', PydanticObjectId(user['id']))).limit(limit).skip(offset).to_list()\n    restaurant_orders = await RestaurantOrder.find(In(RestaurantOrder.order, [DBRef('orders', PydanticObjectId(order.id)) for order in orders])).to_list()\n    reservations = await TableReservation.find(TableReservation.user == DBRef('users', PydanticObjectId(user['id']))).to_list()\n    return { \"orders\": orders,\"sub_orders\": restaurant_orders,  \"reservations\": reservations }\n@router.get(\"/customer/{order_id}\")",
         "detail": "server.core.common.routes.orders.get_routes",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "server.core.common.routes.orders.update_routes",
+        "description": "server.core.common.routes.orders.update_routes",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nrouter = APIRouter()\n@router.post('/create')\nasync def create_order(user: User = Depends(getCurrentUserId), order: OrderCreate = Body(...)):\n    if not user:\n        return UnauthorizedError('User not authenticated')\n    items_restaurant_map = {}\n    for item in order.items:\n        menu_item = await MenuItem.get(item.item)\n        if not menu_item:",
+        "detail": "server.core.common.routes.orders.update_routes",
         "documentation": {}
     },
     {
@@ -12409,26 +12731,8 @@
         "kind": 5,
         "importPath": "server.core.common.routes.search.get_routes",
         "description": "server.core.common.routes.search.get_routes",
-        "peekOfCode": "router = APIRouter(prefix=\"/global-search\", tags=[\"search\"])\nimport asyncio\nfrom fastapi import APIRouter, Query\nfrom beanie.operators import Text\nrouter = APIRouter()\n@router.get(\"/\")\nasync def search(\n    q: str = Query(..., min_length=1, description=\"The search term\"), \n    skip_items: int = 0, \n    skip_res: int = 0, ",
+        "peekOfCode": "router = APIRouter(prefix=\"/search\", tags=[\"search\"])\n@router.get(\"/restaurants\")\nasync def search(\n    q: str = Query(\"\"), \n    skip: int = 0, \n    limit: int = 10,\n    latitude: float = Query(...),\n    longitude: float = Query(...)\n):  \n    # Use $geoWithin for all queries (MongoDB doesn't allow $near with count/text search)",
         "detail": "server.core.common.routes.search.get_routes",
-        "documentation": {}
-    },
-    {
-        "label": "router",
-        "kind": 5,
-        "importPath": "server.core.common.routes.search.get_routes",
-        "description": "server.core.common.routes.search.get_routes",
-        "peekOfCode": "router = APIRouter()\n@router.get(\"/\")\nasync def search(\n    q: str = Query(..., min_length=1, description=\"The search term\"), \n    skip_items: int = 0, \n    skip_res: int = 0, \n    limit: int = 10\n):\n    item_task = MenuItem.find(Text(q), is_available=True).skip(skip_items).limit(limit).to_list()\n    res_task = Restaurant.find(Text(q), status='approved').skip(skip_res).limit(limit).to_list()",
-        "detail": "server.core.common.routes.search.get_routes",
-        "documentation": {}
-    },
-    {
-        "label": "router",
-        "kind": 5,
-        "importPath": "server.core.common.routes.search.routes",
-        "description": "server.core.common.routes.search.routes",
-        "peekOfCode": "router = APIRouter(tags=['Search Operations'])\n@router.get(\"/search\")\nasync def search(q: str = Query(..., min_length=1)):\n    # Search for restaurants\n    restaurant_query = {\n        \"$or\": [\n            {\"name\": {\"$regex\": q, \"$options\": \"i\"}},\n            {\"description\": {\"$regex\": q, \"$options\": \"i\"}},\n            {\"cuisine\": {\"$regex\": q, \"$options\": \"i\"}}\n        ]",
-        "detail": "server.core.common.routes.search.routes",
         "documentation": {}
     },
     {
@@ -12481,7 +12785,16 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "address_router = APIRouter(prefix='/address', tags=['Address Operations'])\naddress_router.include_router(address_get_router)\naddress_router.include_router(address_update_router)\nrouter.include_router(address_router)\nfrom .global_catalog.routes import router as global_catalog_router\nrouter.include_router(global_catalog_router)\nfrom .search.routes import router as search_router\nrouter.include_router(search_router)\nrouter.include_router(auth_router)\nrouter.include_router(admin_router)",
+        "peekOfCode": "address_router = APIRouter(prefix='/address', tags=['Address Operations'])\naddress_router.include_router(address_get_router)\naddress_router.include_router(address_update_router)\nrouter.include_router(address_router)\nfrom .global_catalog.routes import router as global_catalog_router\nrouter.include_router(global_catalog_router)\nfrom .search.get_routes import router as search_router\nrouter.include_router(search_router)\nrouter.include_router(auth_router)\nrouter.include_router(admin_router)",
+        "detail": "server.core.common.routes.router",
+        "documentation": {}
+    },
+    {
+        "label": "coupons_router",
+        "kind": 5,
+        "importPath": "server.core.common.routes.router",
+        "description": "server.core.common.routes.router",
+        "peekOfCode": "coupons_router = APIRouter(prefix='/coupons', tags=['Coupons'])\ncoupons_router.include_router(coupons_get_router)\ncoupons_router.include_router(coupons_update_router)\nrouter.include_router(coupons_router)",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -12618,6 +12931,15 @@
         "description": "server.core.common.schemas.catalog",
         "peekOfCode": "class GlobalCatalog(BaseModel):\n    name : str\n    description : str\n    category: PydanticObjectId\n    is_veg : bool = True\n    is_contains_egg : bool = False\n    spice_level : SpiceLevel = SpiceLevel.NONE\n    images : Optional[List[str]] = []\n    tax_rate : float = 0.0",
         "detail": "server.core.common.schemas.catalog",
+        "documentation": {}
+    },
+    {
+        "label": "CouponSchema",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.coupons",
+        "description": "server.core.common.schemas.coupons",
+        "peekOfCode": "class CouponSchema(BaseModel):\n    code: str\n    discount_type: DiscountType\n    discount_value: float\n    min_order_value: float\n    max_discount_amount: Optional[float] = None\n    start_date: str\n    end_date: str\n    usage_limit_per_user: int \n    total_usage_limit: int ",
+        "detail": "server.core.common.schemas.coupons",
         "documentation": {}
     },
     {
@@ -12814,7 +13136,7 @@
         "kind": 6,
         "importPath": "server.core.food.routes.categories.update_routes",
         "description": "server.core.food.routes.categories.update_routes",
-        "peekOfCode": "class CategoryCreatePayload(BaseModel):\n    name: str\n@router.post('/add')\nasync def create_new_category(payload: CategoryCreatePayload = Body(...), user=Depends(getCurrentUserId)):\n    print(f'Creating new category with payload: {payload}')\n    if not user or 'seller' not in user['roles']:\n        return UnauthorizedError('User not authorized to create categories')\n    new_category = MenuCategories(name=payload.name)\n    await new_category.save()\n    return {'status': 'Category created', 'category_id': str(new_category.id)}",
+        "peekOfCode": "class CategoryCreatePayload(BaseModel):\n    name: str\n@router.post('/add')\nasync def create_new_category(payload: CategoryCreatePayload = Body(...), user=Depends(getCurrentUserId)):\n    if not user or not any(role in user['roles'] for role in ['seller', 'store_manager', 'super_admin']):\n        return UnauthorizedError('User not authorized to create categories')\n    new_category = MenuCategories(name=payload.name)\n    await new_category.save()\n    return {'status': 'Category created', 'category_id': str(new_category.id)}",
         "detail": "server.core.food.routes.categories.update_routes",
         "documentation": {}
     },
@@ -12823,7 +13145,7 @@
         "kind": 5,
         "importPath": "server.core.food.routes.categories.update_routes",
         "description": "server.core.food.routes.categories.update_routes",
-        "peekOfCode": "router = APIRouter(prefix='/menu_categories', tags=['Food Categories'])\nclass CategoryCreatePayload(BaseModel):\n    name: str\n@router.post('/add')\nasync def create_new_category(payload: CategoryCreatePayload = Body(...), user=Depends(getCurrentUserId)):\n    print(f'Creating new category with payload: {payload}')\n    if not user or 'seller' not in user['roles']:\n        return UnauthorizedError('User not authorized to create categories')\n    new_category = MenuCategories(name=payload.name)\n    await new_category.save()",
+        "peekOfCode": "router = APIRouter(prefix='/menu_categories', tags=['Food Categories'])\nclass CategoryCreatePayload(BaseModel):\n    name: str\n@router.post('/add')\nasync def create_new_category(payload: CategoryCreatePayload = Body(...), user=Depends(getCurrentUserId)):\n    if not user or not any(role in user['roles'] for role in ['seller', 'store_manager', 'super_admin']):\n        return UnauthorizedError('User not authorized to create categories')\n    new_category = MenuCategories(name=payload.name)\n    await new_category.save()\n    return {'status': 'Category created', 'category_id': str(new_category.id)}",
         "detail": "server.core.food.routes.categories.update_routes",
         "documentation": {}
     },
@@ -12850,7 +13172,7 @@
         "kind": 5,
         "importPath": "server.core.food.routes.menu.update_routes",
         "description": "server.core.food.routes.menu.update_routes",
-        "peekOfCode": "router = APIRouter(prefix=\"/menu\", tags=[\"menu\"])\n@router.post('/{restaurant_id}/add')\nasync def add_menu_item(restaurant_id: str = '', user = Depends(getCurrentUserId), item: AddMenuItemSchema = Body(...)):\n    if not user or not any(role in user['roles'] for role in ['seller', 'store_manager']):\n        return UnauthorizedError('User not authorized to add menu items.')\n    restaurant = await Restaurant.find_one({'_id': PydanticObjectId(restaurant_id), 'owner': DBRef('users', PydanticObjectId(user['id']))})\n    if not restaurant: \n        return NotFoundError('Restaurant not found.')\n    menu_category = await MenuCategories.get(PydanticObjectId(item.category))\n    global_menu = None",
+        "peekOfCode": "router = APIRouter(prefix=\"/menu\", tags=[\"menu\"])\n@router.post('/{restaurant_id}/add')\nasync def add_menu_item(restaurant_id: str = '', user = Depends(getCurrentUserId), item: AddMenuItemSchema = Body(...)):\n    if not user or not any(role in user['roles'] for role in ['seller', 'store_manager']):\n        return UnauthorizedError('User not authorized to add menu items.')\n    restaurant = await Restaurant.find_one({'_id': PydanticObjectId(restaurant_id), 'owner': DBRef('users', PydanticObjectId(user['id']))})\n    if not restaurant: \n        return NotFoundError('Restaurant not found.')\n    menu_category = await MenuCategories.get(PydanticObjectId(item.category))\n    global_menu = await GlobalMenu.get(PydanticObjectId(item.global_menu)) if item.global_menu else None",
         "detail": "server.core.food.routes.menu.update_routes",
         "documentation": {}
     },
@@ -12868,7 +13190,7 @@
         "kind": 5,
         "importPath": "server.core.food.routes.restaurant.create_update_routes",
         "description": "server.core.food.routes.restaurant.create_update_routes",
-        "peekOfCode": "logger = getLogger(__name__)\nfrom ....common.schemas.auth import RegisterAdminPayload\nfrom ....common.models.auth import Region\nfrom pydantic import BaseModel\nfrom bson import DBRef\nrouter = APIRouter()\n@router.post('/seller')\nasync def create_seller(seller: RegisterAdminPayload, user=Depends(getCurrentUserId)):\n    if not user or Role.ADMIN not in user['roles']:\n        return UnauthorizedError('Unauthorized Access')",
+        "peekOfCode": "logger = getLogger(__name__)\nfrom ....common.schemas.auth import RegisterAdminPayload\nfrom ....common.models.auth import Region\nfrom pydantic import BaseModel\nfrom bson import DBRef\nfrom ....services.celery_worker import send_welcome_email_task\nrouter = APIRouter()\n@router.post('/seller')\nasync def create_seller(seller: RegisterAdminPayload, user=Depends(getCurrentUserId)):\n    if not user or Role.ADMIN not in user['roles']:",
         "detail": "server.core.food.routes.restaurant.create_update_routes",
         "documentation": {}
     },
@@ -12985,7 +13307,7 @@
         "kind": 6,
         "importPath": "server.core.food.schemas.menu",
         "description": "server.core.food.schemas.menu",
-        "peekOfCode": "class AddMenuItemSchema(BaseModel):\n    global_menu: PydanticObjectId | GlobalMenu = None\n    name : str\n    description : str\n    category : PydanticObjectId\n    is_veg : bool = True\n    is_contains_egg : bool = False\n    spice_level : SpiceLevel = SpiceLevel.NONE\n    available_days : Optional[List[AvailableDays]] = []\n    available_times : Optional[List[AvailableTimes]] = []",
+        "peekOfCode": "class AddMenuItemSchema(BaseModel):\n    global_menu: PydanticObjectId\n    name : str\n    description : str\n    category : PydanticObjectId\n    is_veg : bool = True\n    is_contains_egg : bool = False\n    spice_level : SpiceLevel = SpiceLevel.NONE\n    available_days : Optional[List[AvailableDays]] = []\n    available_times : Optional[List[AvailableTimes]] = []",
         "detail": "server.core.food.schemas.menu",
         "documentation": {}
     },
@@ -13050,6 +13372,69 @@
         "description": "server.core.food.schemas.tableBooking",
         "peekOfCode": "class TableReservationSchema(BaseModel):\n    restaurant: str\n    reservation_time: str\n    number_of_people: int\n    special_requests: Optional[str] = None\n    booking_charges: float = 0.0\n    transaction_id: Optional[str] = None",
         "detail": "server.core.food.schemas.tableBooking",
+        "documentation": {}
+    },
+    {
+        "label": "send_welcome_email_task",
+        "kind": 2,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "def send_welcome_email_task(to_email: str, name: str):\n    msg = EmailMessage()\n    msg.set_content(f\"Hello {name},\\n\\nWelcome to our platform! Your seller account is ready.\")\n    msg[\"Subject\"] = \"Welcome to the Platform\"\n    msg[\"From\"] = \"admin@delivery.com\"\n    msg[\"To\"] = to_email\n    try:\n        with smtplib.SMTP(SMTP_HOST, 1025) as server:\n            server.send_message(msg)\n        return f\"SUCCESS: Email sent to {to_email}\"",
+        "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "update_user_coupon_assignments",
+        "kind": 2,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "def update_user_coupon_assignments():\n    try:\n        loop = asyncio.get_event_loop()\n    except RuntimeError:\n        loop = asyncio.new_event_loop()\n        asyncio.set_event_loop(loop)\n    return loop.run_until_complete(run_update_logic())\nasync def run_update_logic():\n    await init_db()  # Ensure DB is initialized\n    now = datetime.now(timezone.utc)",
+        "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "REDIS_URL",
+        "kind": 5,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "REDIS_URL = os.getenv(\"CELERY_BROKER_URL\", \"redis://localhost:6379/0\")\nSMTP_HOST = os.getenv(\"SMTP_HOST\", \"localhost\") \ncelery_app = Celery(\"worker\", broker=REDIS_URL, backend=REDIS_URL)\n@celery_app.task\ndef send_welcome_email_task(to_email: str, name: str):\n    msg = EmailMessage()\n    msg.set_content(f\"Hello {name},\\n\\nWelcome to our platform! Your seller account is ready.\")\n    msg[\"Subject\"] = \"Welcome to the Platform\"\n    msg[\"From\"] = \"admin@delivery.com\"\n    msg[\"To\"] = to_email",
+        "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "SMTP_HOST",
+        "kind": 5,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "SMTP_HOST = os.getenv(\"SMTP_HOST\", \"localhost\") \ncelery_app = Celery(\"worker\", broker=REDIS_URL, backend=REDIS_URL)\n@celery_app.task\ndef send_welcome_email_task(to_email: str, name: str):\n    msg = EmailMessage()\n    msg.set_content(f\"Hello {name},\\n\\nWelcome to our platform! Your seller account is ready.\")\n    msg[\"Subject\"] = \"Welcome to the Platform\"\n    msg[\"From\"] = \"admin@delivery.com\"\n    msg[\"To\"] = to_email\n    try:",
+        "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "celery_app",
+        "kind": 5,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "celery_app = Celery(\"worker\", broker=REDIS_URL, backend=REDIS_URL)\n@celery_app.task\ndef send_welcome_email_task(to_email: str, name: str):\n    msg = EmailMessage()\n    msg.set_content(f\"Hello {name},\\n\\nWelcome to our platform! Your seller account is ready.\")\n    msg[\"Subject\"] = \"Welcome to the Platform\"\n    msg[\"From\"] = \"admin@delivery.com\"\n    msg[\"To\"] = to_email\n    try:\n        with smtplib.SMTP(SMTP_HOST, 1025) as server:",
+        "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "celery_app.conf.beat_schedule",
+        "kind": 5,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "celery_app.conf.beat_schedule = {\n    \"sync-user-segments-every-2-min\": {\n        \"task\": \"core.services.celery_worker.update_user_coupon_assignments\", # Update the path!\n        \"schedule\": 120.0, # 120 seconds = 2 minutes\n    },\n}\ncelery_app.conf.timezone = 'UTC'\n@celery_app.task(name=\"core.services.celery_worker.update_user_coupon_assignments\")\ndef update_user_coupon_assignments():\n    try:",
+        "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "celery_app.conf.timezone",
+        "kind": 5,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "celery_app.conf.timezone = 'UTC'\n@celery_app.task(name=\"core.services.celery_worker.update_user_coupon_assignments\")\ndef update_user_coupon_assignments():\n    try:\n        loop = asyncio.get_event_loop()\n    except RuntimeError:\n        loop = asyncio.new_event_loop()\n        asyncio.set_event_loop(loop)\n    return loop.run_until_complete(run_update_logic())\nasync def run_update_logic():",
+        "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
     {
@@ -13201,7 +13586,7 @@
         "kind": 5,
         "importPath": "server.core.database",
         "description": "server.core.database",
-        "peekOfCode": "logger = getLogger(__name__)\nclient = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, RestaurantOrder, TableReservation, PaymentTransaction, Review, ItemRating\n        ]\nasync def init_db():\n    try:\n        client = AsyncIOMotorClient(",
+        "peekOfCode": "logger = getLogger(__name__)\nclient = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, RestaurantOrder, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transactions\n        ]\nasync def init_db():\n    try:",
         "detail": "server.core.database",
         "documentation": {}
     },
@@ -13210,7 +13595,7 @@
         "kind": 5,
         "importPath": "server.core.database",
         "description": "server.core.database",
-        "peekOfCode": "client = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, RestaurantOrder, TableReservation, PaymentTransaction, Review, ItemRating\n        ]\nasync def init_db():\n    try:\n        client = AsyncIOMotorClient(\n            settings.database_url,",
+        "peekOfCode": "client = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, RestaurantOrder, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transactions\n        ]\nasync def init_db():\n    try:\n        client = AsyncIOMotorClient(",
         "detail": "server.core.database",
         "documentation": {}
     },
@@ -13219,7 +13604,7 @@
         "kind": 5,
         "importPath": "server.core.database",
         "description": "server.core.database",
-        "peekOfCode": "MODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, RestaurantOrder, TableReservation, PaymentTransaction, Review, ItemRating\n        ]\nasync def init_db():\n    try:\n        client = AsyncIOMotorClient(\n            settings.database_url,\n            serverSelectionTimeoutMS=5000, ",
+        "peekOfCode": "MODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, RestaurantOrder, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transactions\n        ]\nasync def init_db():\n    try:\n        client = AsyncIOMotorClient(\n            settings.database_url,",
         "detail": "server.core.database",
         "documentation": {}
     },
@@ -13255,7 +13640,7 @@
         "kind": 5,
         "importPath": "server.core.main",
         "description": "server.core.main",
-        "peekOfCode": "counter = 0\n@app.get('/')\nasync def welcome():\n    return {\"message\": \"Welcome to the FastAPI application!\"}\n@app.get(\"/{name}\")\nasync def welcome(name: str, lang: str = Depends(get_lang)):\n    msg = translator.t(\"welcome_msg\", lang=lang, name=name)\n    return {\"message\": msg}",
+        "peekOfCode": "counter = 0\n@app.get('/')\nasync def welcome():\n    return {\"message\": \"Welcome to the FastAPI application!\"}\n@app.get('/test-mailhog')\nasync def test_mailhog():\n    send_welcome_email_task.delay('sukesh@example.com', 'Sukesh')\n    return {\"message\": \"Welcome to the FastAPI application!\"}",
         "detail": "server.core.main",
         "documentation": {}
     },

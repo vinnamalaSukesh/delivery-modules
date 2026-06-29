@@ -408,6 +408,14 @@
         "documentation": {}
     },
     {
+        "label": "pformat",
+        "importPath": "pprint",
+        "description": "pprint",
+        "isExtraImport": true,
+        "detail": "pprint",
+        "documentation": {}
+    },
+    {
         "label": "code",
         "kind": 6,
         "isExtraImport": true,
@@ -543,6 +551,14 @@
         "importPath": "shutil",
         "description": "shutil",
         "detail": "shutil",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
         "documentation": {}
     },
     {
@@ -1782,7 +1798,7 @@
         "documentation": {}
     },
     {
-        "label": "List",
+        "label": "Optional",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -2215,6 +2231,38 @@
         "documentation": {}
     },
     {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
         "label": "itertools",
         "kind": 6,
         "isExtraImport": true,
@@ -2515,6 +2563,23 @@
         "importPath": "site",
         "description": "site",
         "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "jmespath",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "jmespath",
+        "description": "jmespath",
+        "detail": "jmespath",
+        "documentation": {}
+    },
+    {
+        "label": "exceptions",
+        "importPath": "jmespath",
+        "description": "jmespath",
+        "isExtraImport": true,
+        "detail": "jmespath",
         "documentation": {}
     },
     {
@@ -3519,6 +3584,14 @@
         "documentation": {}
     },
     {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
         "label": "EmailStr",
         "importPath": "pydantic",
         "description": "pydantic",
@@ -3840,7 +3913,23 @@
         "documentation": {}
     },
     {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
         "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -3897,22 +3986,6 @@
     },
     {
         "label": "APIRouter",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
-        "label": "UploadFile",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
-        "label": "File",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -3929,14 +4002,6 @@
     },
     {
         "label": "Depends",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
-        "label": "Request",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -4609,14 +4674,6 @@
         "documentation": {}
     },
     {
-        "label": "uuid4",
-        "importPath": "uuid",
-        "description": "uuid",
-        "isExtraImport": true,
-        "detail": "uuid",
-        "documentation": {}
-    },
-    {
         "label": "Address",
         "importPath": "core.common.models.address",
         "description": "core.common.models.address",
@@ -4851,6 +4908,14 @@
         "description": "fastapi.middleware.cors",
         "isExtraImport": true,
         "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "StaticFiles",
+        "importPath": "fastapi.staticfiles",
+        "description": "fastapi.staticfiles",
+        "isExtraImport": true,
+        "detail": "fastapi.staticfiles",
         "documentation": {}
     },
     {
@@ -12822,6 +12887,15 @@
         "documentation": {}
     },
     {
+        "label": "main",
+        "kind": 2,
+        "importPath": "server..venv.bin.jp",
+        "description": "server..venv.bin.jp",
+        "peekOfCode": "def main():\n    parser = argparse.ArgumentParser()\n    parser.add_argument('expression')\n    parser.add_argument('-f', '--filename',\n                        help=('The filename containing the input data.  '\n                              'If a filename is not given then data is '\n                              'read from stdin.'))\n    parser.add_argument('--ast', action='store_true',\n                        help=('Pretty print the AST, do not search the data.'))\n    args = parser.parse_args()",
+        "detail": "server..venv.bin.jp",
+        "documentation": {}
+    },
+    {
         "label": "Address",
         "kind": 6,
         "importPath": "server.core.common.models.address",
@@ -13096,7 +13170,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.globals",
         "description": "server.core.common.models.globals",
-        "peekOfCode": "class ServerLocation(str, Enum):\n    DOCKER = \"docker\"\n    EXTERNAL = \"external\"\nclass CloudProvider(str, Enum):\n    AWS_S3 = \"aws_s3\"\n    GOOGLE_CLOUD = \"google_cloud\"\n    AZURE_BLOB = \"azure_blob\"\n    CLOUDFLARE_R2 = \"cloudflare_r2\"\n    DIGITAL_OCEAN = \"digital_ocean\"\nclass Config(Document):",
+        "peekOfCode": "class ServerLocation(str, Enum):\n    DOCKER = \"docker\"\n    EXTERNAL = \"external\"\nclass CloudProvider(str, Enum):\n    AWS_S3 = \"aws_s3\"\n    GOOGLE_CLOUD = \"google_cloud\"\n    AZURE_BLOB = \"azure_blob\"\n    CLOUDFLARE_R2 = \"cloudflare_r2\"\n    DIGITAL_OCEAN = \"digital_ocean\"\n    CLOUDINARY = \"cloudinary\"",
         "detail": "server.core.common.models.globals",
         "documentation": {}
     },
@@ -13105,7 +13179,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.globals",
         "description": "server.core.common.models.globals",
-        "peekOfCode": "class CloudProvider(str, Enum):\n    AWS_S3 = \"aws_s3\"\n    GOOGLE_CLOUD = \"google_cloud\"\n    AZURE_BLOB = \"azure_blob\"\n    CLOUDFLARE_R2 = \"cloudflare_r2\"\n    DIGITAL_OCEAN = \"digital_ocean\"\nclass Config(Document):\n    id: str = Field(default=\"global_config\", alias=\"_id\")\n    app_name: str = \"Sattvic foods\"\n    app_logo: str = \"\"",
+        "peekOfCode": "class CloudProvider(str, Enum):\n    AWS_S3 = \"aws_s3\"\n    GOOGLE_CLOUD = \"google_cloud\"\n    AZURE_BLOB = \"azure_blob\"\n    CLOUDFLARE_R2 = \"cloudflare_r2\"\n    DIGITAL_OCEAN = \"digital_ocean\"\n    CLOUDINARY = \"cloudinary\"\nclass Config(Document):\n    id: str = Field(default=\"global_config\", alias=\"_id\")\n    app_name: str = \"Sattvic foods\"",
         "detail": "server.core.common.models.globals",
         "documentation": {}
     },
@@ -13443,11 +13517,20 @@
         "documentation": {}
     },
     {
+        "label": "PublicConfig",
+        "kind": 6,
+        "importPath": "server.core.common.routes.config.get_routes",
+        "description": "server.core.common.routes.config.get_routes",
+        "peekOfCode": "class PublicConfig(BaseModel):\n    app_name: str\n    app_logo: str\n    theme: str\n    food_delivery_allowed: bool\n    grocery_delivery_allowed: bool\n    pharmacy_delivery_allowed: bool\n    take_away_allowed: bool\n    table_booking_allowed: bool\n    support_email: str",
+        "detail": "server.core.common.routes.config.get_routes",
+        "documentation": {}
+    },
+    {
         "label": "router",
         "kind": 5,
         "importPath": "server.core.common.routes.config.get_routes",
         "description": "server.core.common.routes.config.get_routes",
-        "peekOfCode": "router = APIRouter()\n@router.get(\"/config\")\nasync def get_config():\n    config = await Config.get_instance()\n    return config",
+        "peekOfCode": "router = APIRouter()\nclass PublicConfig(BaseModel):\n    app_name: str\n    app_logo: str\n    theme: str\n    food_delivery_allowed: bool\n    grocery_delivery_allowed: bool\n    pharmacy_delivery_allowed: bool\n    take_away_allowed: bool\n    table_booking_allowed: bool",
         "detail": "server.core.common.routes.config.get_routes",
         "documentation": {}
     },
@@ -13456,7 +13539,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.config.update",
         "description": "server.core.common.routes.config.update",
-        "peekOfCode": "router = APIRouter()\n@router.put(\"/config\")\nasync def update_config(updated_config: Config):\n    config = await Config.get_instance()\n    config.food_delivery_allowed = updated_config.food_delivery_allowed\n    config.grocery_delivery_allowed = updated_config.grocery_delivery_allowed\n    config.pharmacy_delivery_allowed = updated_config.pharmacy_delivery_allowed\n    config.app_name = updated_config.app_name\n    config.app_logo = updated_config.app_logo\n    config.take_away_allowed = updated_config.take_away_allowed",
+        "peekOfCode": "router = APIRouter()\n@router.put(\"/config\")\nasync def update_config(updated_config: Config, user=Depends(getCurrentUserId)):\n    if not user or 'super_admin' not in user['roles']:\n        return UnauthorizedError(\"Only super admins can update config.\")\n    config = await Config.get_instance()\n    # App settings\n    config.app_name = updated_config.app_name\n    config.app_logo = updated_config.app_logo\n    config.food_delivery_allowed = updated_config.food_delivery_allowed",
         "detail": "server.core.common.routes.config.update",
         "documentation": {}
     },
@@ -13465,7 +13548,7 @@
         "kind": 6,
         "importPath": "server.core.common.routes.coupons.get_routes",
         "description": "server.core.common.routes.coupons.get_routes",
-        "peekOfCode": "class Filters(BaseModel):\n    regions: Optional[List[str]] = None\n    item_type: Optional[ItemTypes] = None\n    item_categories: Optional[List[MenuCategories]] = None\n    restaurants: Optional[List[Restaurant]] = None\n@router.post('/available')\nasync def get_coupons(user = Depends(getCurrentUserId), filters: Filters = Body(...)):\n    if not user or not user.get('id') or not user.get('roles'):\n        return UnauthorizedError('Unauthorized')\n    user_id = _get_user_id(user)",
+        "peekOfCode": "class Filters(BaseModel):\n    regions: Optional[List[str]] = None\n    # item_type: Optional[ItemTypes] = None  neglecting this because we are implementing only food delivery for now\n    item_categories: Optional[List[MenuCategories]] = None\n    restaurants: Optional[List[Restaurant]] = None\n@router.post('/available')\nasync def get_coupons(user = Depends(getCurrentUserId), filters: Filters = Body(...)):\n    if not user or not user.get('id') or not user.get('roles'):\n        return UnauthorizedError('Unauthorized')\n    user_id = _get_user_id(user)",
         "detail": "server.core.common.routes.coupons.get_routes",
         "documentation": {}
     },
@@ -13474,7 +13557,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.coupons.get_routes",
         "description": "server.core.common.routes.coupons.get_routes",
-        "peekOfCode": "router = APIRouter()\ndef _get_user_id(user):\n    return user.get('id') if isinstance(user, dict) else getattr(user, 'id', None)\nclass Filters(BaseModel):\n    regions: Optional[List[str]] = None\n    item_type: Optional[ItemTypes] = None\n    item_categories: Optional[List[MenuCategories]] = None\n    restaurants: Optional[List[Restaurant]] = None\n@router.post('/available')\nasync def get_coupons(user = Depends(getCurrentUserId), filters: Filters = Body(...)):",
+        "peekOfCode": "router = APIRouter()\ndef _get_user_id(user):\n    return user.get('id') if isinstance(user, dict) else getattr(user, 'id', None)\nclass Filters(BaseModel):\n    regions: Optional[List[str]] = None\n    # item_type: Optional[ItemTypes] = None  neglecting this because we are implementing only food delivery for now\n    item_categories: Optional[List[MenuCategories]] = None\n    restaurants: Optional[List[Restaurant]] = None\n@router.post('/available')\nasync def get_coupons(user = Depends(getCurrentUserId), filters: Filters = Body(...)):",
         "detail": "server.core.common.routes.coupons.get_routes",
         "documentation": {}
     },
@@ -13510,7 +13593,7 @@
         "kind": 6,
         "importPath": "server.core.common.routes.file.routes",
         "description": "server.core.common.routes.file.routes",
-        "peekOfCode": "class FileUploadRequest(BaseModel):\n    filename: str\n    content_type: str = \"application/octet-stream\"\n@router.post(\"/upload\")\nasync def upload_file(\n    payload: FileUploadRequest,\n    config: Config = Depends(Config.get_instance), \n    request: Request = None\n):\n    \"\"\"Generate a temporary URL to upload a file directly from the frontend.\"\"\"",
+        "peekOfCode": "class FileUploadRequest(BaseModel):\n    filename: str\n    content_type: str = \"application/octet-stream\"\n@router.post(\"/upload\")\nasync def upload_file(\n    payload: FileUploadRequest,\n    config: Config = Depends(Config.get_instance),\n):\n    \"\"\"Generate a presigned URL to upload a file directly from the frontend.\"\"\"\n    try:",
         "detail": "server.core.common.routes.file.routes",
         "documentation": {}
     },
@@ -13519,7 +13602,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.file.routes",
         "description": "server.core.common.routes.file.routes",
-        "peekOfCode": "router = APIRouter(prefix=\"/files\", tags=[\"files\"])\nclass FileUploadRequest(BaseModel):\n    filename: str\n    content_type: str = \"application/octet-stream\"\n@router.post(\"/upload\")\nasync def upload_file(\n    payload: FileUploadRequest,\n    config: Config = Depends(Config.get_instance), \n    request: Request = None\n):",
+        "peekOfCode": "router = APIRouter(prefix=\"/files\", tags=[\"files\"])\nclass FileUploadRequest(BaseModel):\n    filename: str\n    content_type: str = \"application/octet-stream\"\n@router.post(\"/upload\")\nasync def upload_file(\n    payload: FileUploadRequest,\n    config: Config = Depends(Config.get_instance),\n):\n    \"\"\"Generate a presigned URL to upload a file directly from the frontend.\"\"\"",
         "detail": "server.core.common.routes.file.routes",
         "documentation": {}
     },
@@ -13645,7 +13728,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "coupons_router = APIRouter(prefix='/coupons', tags=['Coupons'])\ncoupons_router.include_router(coupons_get_router)\ncoupons_router.include_router(coupons_update_router)\nrouter.include_router(coupons_router)",
+        "peekOfCode": "coupons_router = APIRouter(prefix='/coupons', tags=['Coupons'])\ncoupons_router.include_router(coupons_get_router)\ncoupons_router.include_router(coupons_update_router)\nrouter.include_router(coupons_router)\nfrom .file.routes import router as file_router\nrouter.include_router(file_router)",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -14176,7 +14259,7 @@
         "kind": 6,
         "importPath": "server.core.food.schemas.menu",
         "description": "server.core.food.schemas.menu",
-        "peekOfCode": "class MenuFilterSchema(BaseModel):\n    search: Optional[str] = None\n    is_veg: Optional[bool] = None\n    is_contains_egg: Optional[bool] = None\n    in_stock: Optional[bool] = None\n    selected_categories: Optional[List[PydanticObjectId]] = None\n    spice_level: Optional[SpiceLevel] = None\n    min_price: Optional[float] = None\n    max_price: Optional[float] = None\nclass UpdateGlobalMenuItemSchema(BaseModel):",
+        "peekOfCode": "class MenuFilterSchema(BaseModel):\n    search: Optional[str] = None\n    is_veg: Optional[bool] = None\n    is_contains_egg: Optional[bool] = None\n    in_stock: Optional[bool] = None\n    selected_categories: Optional[List[PydanticObjectId]] = None\n    spice_levels: Optional[List[SpiceLevel]] = None\n    min_price: Optional[float] = None\n    max_price: Optional[float] = None\nclass UpdateGlobalMenuItemSchema(BaseModel):",
         "detail": "server.core.food.schemas.menu",
         "documentation": {}
     },
@@ -14232,6 +14315,42 @@
         "description": "server.core.food.schemas.tableBooking",
         "peekOfCode": "class TableReservationSchema(BaseModel):\n    restaurant: str\n    reservation_time: str\n    number_of_people: int\n    special_requests: Optional[str] = None\n    booking_charges: float = 0.0\n    transaction_id: Optional[str] = None",
         "detail": "server.core.food.schemas.tableBooking",
+        "documentation": {}
+    },
+    {
+        "label": "CeleryBrokerService",
+        "kind": 6,
+        "importPath": "server.core.services.celery_service",
+        "description": "server.core.services.celery_service",
+        "peekOfCode": "class CeleryBrokerService(ABC):\n    \"\"\"Abstract base class for Celery broker providers.\"\"\"\n    @abstractmethod\n    def get_broker_url(self) -> str:\n        pass\n    @abstractmethod\n    def get_backend_url(self) -> str:\n        pass\n    def apply_to_app(self, celery_app) -> None:\n        \"\"\"Apply broker/backend URLs to an existing Celery app instance.\"\"\"",
+        "detail": "server.core.services.celery_service",
+        "documentation": {}
+    },
+    {
+        "label": "DockerCeleryService",
+        "kind": 6,
+        "importPath": "server.core.services.celery_service",
+        "description": "server.core.services.celery_service",
+        "peekOfCode": "class DockerCeleryService(CeleryBrokerService):\n    \"\"\"Celery using the Docker Redis broker — reads from environment settings.\"\"\"\n    def get_broker_url(self) -> str:\n        if settings.celery_broker_url:\n            return settings.celery_broker_url\n        protocol = \"rediss\" if settings.redis_ssl else \"redis\"\n        if settings.redis_password:\n            auth = f\"{settings.redis_username}:{settings.redis_password}\" if settings.redis_username else f\":{settings.redis_password}\"\n            return f\"{protocol}://{auth}@{settings.redis_host}:{settings.redis_port}/0\"\n        return f\"{protocol}://{settings.redis_host}:{settings.redis_port}/0\"",
+        "detail": "server.core.services.celery_service",
+        "documentation": {}
+    },
+    {
+        "label": "ExternalCeleryService",
+        "kind": 6,
+        "importPath": "server.core.services.celery_service",
+        "description": "server.core.services.celery_service",
+        "peekOfCode": "class ExternalCeleryService(CeleryBrokerService):\n    \"\"\"Celery using an external cloud broker (Redis Cloud, Upstash, AWS SQS, CloudAMQP, etc.)\n    — reads the full broker URL from the admin-configured DB Config.\n    \"\"\"\n    def __init__(self, config: Config):\n        self.config = config\n    def get_broker_url(self) -> str:\n        return self.config.celery_broker_url\n    def get_backend_url(self) -> str:\n        # Use the same Redis URL as backend unless a separate one is needed",
+        "detail": "server.core.services.celery_service",
+        "documentation": {}
+    },
+    {
+        "label": "get_celery_service",
+        "kind": 2,
+        "importPath": "server.core.services.celery_service",
+        "description": "server.core.services.celery_service",
+        "peekOfCode": "def get_celery_service(config: Config) -> CeleryBrokerService:\n    \"\"\"Factory — returns the correct CeleryBrokerService based on admin config.\"\"\"\n    if config.celery_location == ServerLocation.DOCKER:\n        return DockerCeleryService()\n    elif config.celery_location == ServerLocation.EXTERNAL:\n        if not config.celery_broker_url:\n            raise ValueError(\"celery_broker_url must be set when celery_location is EXTERNAL\")\n        return ExternalCeleryService(config)\n    raise ValueError(f\"Unsupported Celery location: {config.celery_location}\")",
+        "detail": "server.core.services.celery_service",
         "documentation": {}
     },
     {
@@ -14451,11 +14570,47 @@
         "documentation": {}
     },
     {
+        "label": "RedisService",
+        "kind": 6,
+        "importPath": "server.core.services.redis_service",
+        "description": "server.core.services.redis_service",
+        "peekOfCode": "class RedisService(ABC):\n    \"\"\"Abstract base class for Redis service providers.\"\"\"\n    @abstractmethod\n    def get_url(self) -> str:\n        pass\n    @abstractmethod\n    def create_client(self) -> Redis:\n        pass\nclass DockerRedisService(RedisService):\n    \"\"\"Redis running in Docker — reads connection info from environment settings.\"\"\"",
+        "detail": "server.core.services.redis_service",
+        "documentation": {}
+    },
+    {
+        "label": "DockerRedisService",
+        "kind": 6,
+        "importPath": "server.core.services.redis_service",
+        "description": "server.core.services.redis_service",
+        "peekOfCode": "class DockerRedisService(RedisService):\n    \"\"\"Redis running in Docker — reads connection info from environment settings.\"\"\"\n    def get_url(self) -> str:\n        protocol = \"rediss\" if settings.redis_ssl else \"redis\"\n        if settings.redis_password:\n            auth = f\":{settings.redis_password}\"\n            return f\"{protocol}://{auth}@{settings.redis_host}:{settings.redis_port}/0\"\n        return f\"{protocol}://{settings.redis_host}:{settings.redis_port}/0\"\n    def create_client(self) -> Redis:\n        return Redis(",
+        "detail": "server.core.services.redis_service",
+        "documentation": {}
+    },
+    {
+        "label": "ExternalRedisService",
+        "kind": 6,
+        "importPath": "server.core.services.redis_service",
+        "description": "server.core.services.redis_service",
+        "peekOfCode": "class ExternalRedisService(RedisService):\n    \"\"\"Cloud Redis (AWS ElastiCache, Azure Cache, Redis Cloud, Upstash, etc.)\n    — reads connection info from the admin-configured DB Config.\n    \"\"\"\n    def __init__(self, config: Config):\n        self.config = config\n    def get_url(self) -> str:\n        protocol = \"rediss\" if self.config.redis_ssl else \"redis\"\n        if self.config.redis_password:\n            user = self.config.redis_username or \"\"",
+        "detail": "server.core.services.redis_service",
+        "documentation": {}
+    },
+    {
+        "label": "get_redis_service",
+        "kind": 2,
+        "importPath": "server.core.services.redis_service",
+        "description": "server.core.services.redis_service",
+        "peekOfCode": "def get_redis_service(config: Config) -> RedisService:\n    \"\"\"Factory — returns the correct RedisService based on admin config.\"\"\"\n    if config.redis_location == ServerLocation.DOCKER:\n        return DockerRedisService()\n    elif config.redis_location == ServerLocation.EXTERNAL:\n        return ExternalRedisService(config)\n    raise ValueError(f\"Unsupported Redis location: {config.redis_location}\")",
+        "detail": "server.core.services.redis_service",
+        "documentation": {}
+    },
+    {
         "label": "StorageService",
         "kind": 6,
         "importPath": "server.core.services.storage",
         "description": "server.core.services.storage",
-        "peekOfCode": "class StorageService(ABC):\n    \"\"\"Abstract base class for storage services\"\"\"\n    @abstractmethod\n    def save_file(self, file_data: bytes, filename: str) -> str:\n        \"\"\"Save file and return the file URL/path\"\"\"\n        pass\n    @abstractmethod\n    def get_file_url(self, filename: str) -> str:\n        \"\"\"Get the URL to access the file\"\"\"\n        pass",
+        "peekOfCode": "class StorageService(ABC):\n    \"\"\"Abstract base class for storage services\"\"\"\n    @abstractmethod\n    def save_file(self, file_data: bytes, filename: str, content_type: str = \"application/octet-stream\") -> str:\n        \"\"\"Save file and return the file URL/path\"\"\"\n        pass\n    @abstractmethod\n    def get_file_url(self, filename: str) -> str:\n        \"\"\"Get the URL to access the file\"\"\"\n        pass",
         "detail": "server.core.services.storage",
         "documentation": {}
     },
@@ -14464,7 +14619,7 @@
         "kind": 6,
         "importPath": "server.core.services.storage",
         "description": "server.core.services.storage",
-        "peekOfCode": "class LocalhostService(StorageService):\n    def __init__(self, config: Config):\n        self.config = config\n        server_root = Path(__file__).parent.parent.parent\n        folder_name = self.config.folder_name or 'uploads'\n        self.path = os.path.join(server_root, folder_name)\n        self.folder_name = folder_name\n        if not os.path.exists(self.path):\n            os.makedirs(self.path, exist_ok=True)\n            print(f\"Created folder: {self.path}\")",
+        "peekOfCode": "class LocalhostService(StorageService):\n    def __init__(self, config: Config):\n        self.config = config\n        server_root = Path(__file__).parent.parent.parent\n        folder_name = 'uploads'\n        self.path = os.path.join(server_root, folder_name)\n        self.folder_name = folder_name\n        if not os.path.exists(self.path):\n            os.makedirs(self.path, exist_ok=True)\n            print(f\"Created folder: {self.path}\")",
         "detail": "server.core.services.storage",
         "documentation": {}
     },
@@ -14496,11 +14651,29 @@
         "documentation": {}
     },
     {
+        "label": "MinioStorageService",
+        "kind": 6,
+        "importPath": "server.core.services.storage",
+        "description": "server.core.services.storage",
+        "peekOfCode": "class MinioStorageService(StorageService):\n    def __init__(self, config: Config):\n        try:\n            import boto3\n            from botocore.exceptions import ClientError\n            import json as _json\n            endpoint = os.environ.get('MINIO_ENDPOINT', 'http://localhost:9000')\n            access_key = os.environ.get('MINIO_ACCESS_KEY', 'minioadmin')\n            secret_key = os.environ.get('MINIO_SECRET_KEY', 'minioadmin123')\n            self.bucket_name = os.environ.get('MINIO_BUCKET', 'uploads')",
+        "detail": "server.core.services.storage",
+        "documentation": {}
+    },
+    {
+        "label": "CloudinaryStorageService",
+        "kind": 6,
+        "importPath": "server.core.services.storage",
+        "description": "server.core.services.storage",
+        "peekOfCode": "class CloudinaryStorageService(StorageService):\n    def __init__(self, config: Config):\n        self.config = config\n        try:\n            import cloudinary\n            cloudinary.config(\n                cloud_name=config.cloudinary_cloud_name,\n                api_key=config.cloud_provider_api_key,\n                api_secret=config.cloud_provider_secret_key,\n            )",
+        "detail": "server.core.services.storage",
+        "documentation": {}
+    },
+    {
         "label": "get_storage_service",
         "kind": 2,
         "importPath": "server.core.services.storage",
         "description": "server.core.services.storage",
-        "peekOfCode": "def get_storage_service(config: Config) -> StorageService:\n    \"\"\"Factory function to get the appropriate storage service based on config\"\"\"\n    if config.file_storage_location == ServerLocation.LOCALHOST:\n        return LocalhostService(config)\n    elif config.file_storage_location == ServerLocation.EXTERNAL:\n        if not config.file_storage_cloud_provider:\n            raise ValueError(\"Cloud provider not specified in config\")\n        if config.file_storage_cloud_provider == CloudProvider.AWS_S3:\n            return AWSS3Service(config)\n        elif config.file_storage_cloud_provider == CloudProvider.CLOUDFLARE_R2:",
+        "peekOfCode": "def get_storage_service(config: Config) -> StorageService:\n    \"\"\"Factory function to get the appropriate storage service based on config\"\"\"\n    if config.file_storage_location == ServerLocation.DOCKER:\n        return MinioStorageService(config)\n    elif config.file_storage_location == ServerLocation.EXTERNAL:\n        if not config.file_storage_cloud_provider:\n            raise ValueError(\"Cloud provider not specified in config\")\n        if config.file_storage_cloud_provider == CloudProvider.AWS_S3:\n            return AWSS3Service(config)\n        elif config.file_storage_cloud_provider == CloudProvider.CLOUDFLARE_R2:",
         "detail": "server.core.services.storage",
         "documentation": {}
     },

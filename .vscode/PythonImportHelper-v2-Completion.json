@@ -1846,6 +1846,14 @@
         "documentation": {}
     },
     {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
         "label": "Literal",
         "importPath": "typing",
         "description": "typing",
@@ -2728,6 +2736,14 @@
     },
     {
         "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
         "importPath": "beanie",
         "description": "beanie",
         "isExtraImport": true,
@@ -4161,6 +4177,30 @@
         "documentation": {}
     },
     {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Header",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
         "label": "APIRouter",
         "importPath": "fastapi",
         "description": "fastapi",
@@ -4730,6 +4770,15 @@
         "documentation": {}
     },
     {
+        "label": "razorpay",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "razorpay",
+        "description": "razorpay",
+        "detail": "razorpay",
+        "documentation": {}
+    },
+    {
         "label": "Restaurant",
         "importPath": "core.food.models.restaurant",
         "description": "core.food.models.restaurant",
@@ -4841,15 +4890,6 @@
         "description": "twilio.base.exceptions",
         "isExtraImport": true,
         "detail": "twilio.base.exceptions",
-        "documentation": {}
-    },
-    {
-        "label": "razorpay",
-        "kind": 6,
-        "isExtraImport": true,
-        "importPath": "razorpay",
-        "description": "razorpay",
-        "detail": "razorpay",
         "documentation": {}
     },
     {
@@ -13688,7 +13728,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.orders.update_routes",
         "description": "server.core.common.routes.orders.update_routes",
-        "peekOfCode": "logger = logging.getLogger(__name__)\nrouter = APIRouter()\n# Money is compared with a small tolerance to absorb float rounding from the client.\nPRICE_TOLERANCE = 0.01\ndef _matches(a: float, b: float) -> bool:\n    return abs(float(a) - float(b)) <= PRICE_TOLERANCE\ndef _to_utc(dt):\n    \"\"\"Treat naive datetimes as UTC so coupon date checks never blow up on tz mismatch.\"\"\"\n    if dt is None:\n        return None",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nrouter = APIRouter()\n# Money is compared with a small tolerance to absorb float rounding from the client.\nPRICE_TOLERANCE = 0.01\nasync def mark_order_paid(order: Order, order_id: str, transaction_id: str):\n    \"\"\"Shared by the client-driven /verify-payment route and the Razorpay webhook.\"\"\"\n    order.payment_status = PaymentStatus.PAID\n    order.transaction_id = transaction_id\n    order.status = OrderStatus.PENDING\n    order.updated_at = datetime.now(timezone.utc)",
         "detail": "server.core.common.routes.orders.update_routes",
         "documentation": {}
     },
@@ -13697,7 +13737,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.orders.update_routes",
         "description": "server.core.common.routes.orders.update_routes",
-        "peekOfCode": "router = APIRouter()\n# Money is compared with a small tolerance to absorb float rounding from the client.\nPRICE_TOLERANCE = 0.01\ndef _matches(a: float, b: float) -> bool:\n    return abs(float(a) - float(b)) <= PRICE_TOLERANCE\ndef _to_utc(dt):\n    \"\"\"Treat naive datetimes as UTC so coupon date checks never blow up on tz mismatch.\"\"\"\n    if dt is None:\n        return None\n    return dt if dt.tzinfo is not None else dt.replace(tzinfo=timezone.utc)",
+        "peekOfCode": "router = APIRouter()\n# Money is compared with a small tolerance to absorb float rounding from the client.\nPRICE_TOLERANCE = 0.01\nasync def mark_order_paid(order: Order, order_id: str, transaction_id: str):\n    \"\"\"Shared by the client-driven /verify-payment route and the Razorpay webhook.\"\"\"\n    order.payment_status = PaymentStatus.PAID\n    order.transaction_id = transaction_id\n    order.status = OrderStatus.PENDING\n    order.updated_at = datetime.now(timezone.utc)\n    await order.save()",
         "detail": "server.core.common.routes.orders.update_routes",
         "documentation": {}
     },
@@ -13706,7 +13746,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.orders.update_routes",
         "description": "server.core.common.routes.orders.update_routes",
-        "peekOfCode": "PRICE_TOLERANCE = 0.01\ndef _matches(a: float, b: float) -> bool:\n    return abs(float(a) - float(b)) <= PRICE_TOLERANCE\ndef _to_utc(dt):\n    \"\"\"Treat naive datetimes as UTC so coupon date checks never blow up on tz mismatch.\"\"\"\n    if dt is None:\n        return None\n    return dt if dt.tzinfo is not None else dt.replace(tzinfo=timezone.utc)\ndef _resolve_unit_price(variant) -> float:\n    \"\"\"The authoritative unit price of a variant: discounted price when set, else list price.\"\"\"",
+        "peekOfCode": "PRICE_TOLERANCE = 0.01\nasync def mark_order_paid(order: Order, order_id: str, transaction_id: str):\n    \"\"\"Shared by the client-driven /verify-payment route and the Razorpay webhook.\"\"\"\n    order.payment_status = PaymentStatus.PAID\n    order.transaction_id = transaction_id\n    order.status = OrderStatus.PENDING\n    order.updated_at = datetime.now(timezone.utc)\n    await order.save()\n    restaurant_orders = await RestaurantOrder.find(\n        RestaurantOrder.order == DBRef('orders', PydanticObjectId(order_id))",
         "detail": "server.core.common.routes.orders.update_routes",
         "documentation": {}
     },
@@ -13735,6 +13775,24 @@
         "description": "server.core.common.routes.search.get_routes",
         "peekOfCode": "router = APIRouter(prefix=\"/search\", tags=[\"search\"])\n@router.get(\"/restaurants\")\nasync def search(\n    q: str = Query(\"\"), \n    skip: int = 0,\n    skip_res: int | None = Query(None),\n    limit: int = 10,\n    latitude: float = Query(...),\n    longitude: float = Query(...)\n):  ",
         "detail": "server.core.common.routes.search.get_routes",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "server.core.common.routes.webhooks.razorpay_routes",
+        "description": "server.core.common.routes.webhooks.razorpay_routes",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nrouter = APIRouter()\n@router.post('/webhooks/razorpay')\nasync def razorpay_webhook(request: Request, x_razorpay_signature: Optional[str] = Header(None)):\n    \"\"\"\n    Razorpay calls this directly (no user session), so payment confirmation\n    doesn't depend on the client staying on the page after checkout.\n    Configure this URL + a webhook secret in the Razorpay Dashboard\n    (Settings > Webhooks), subscribed to the \"order.paid\" event.\n    \"\"\"",
+        "detail": "server.core.common.routes.webhooks.razorpay_routes",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "server.core.common.routes.webhooks.razorpay_routes",
+        "description": "server.core.common.routes.webhooks.razorpay_routes",
+        "peekOfCode": "router = APIRouter()\n@router.post('/webhooks/razorpay')\nasync def razorpay_webhook(request: Request, x_razorpay_signature: Optional[str] = Header(None)):\n    \"\"\"\n    Razorpay calls this directly (no user session), so payment confirmation\n    doesn't depend on the client staying on the page after checkout.\n    Configure this URL + a webhook secret in the Razorpay Dashboard\n    (Settings > Webhooks), subscribed to the \"order.paid\" event.\n    \"\"\"\n    global_config = await Config.get_instance()",
+        "detail": "server.core.common.routes.webhooks.razorpay_routes",
         "documentation": {}
     },
     {
@@ -14660,7 +14718,7 @@
         "kind": 5,
         "importPath": "server.core.services.payments",
         "description": "server.core.services.payments",
-        "peekOfCode": "logger = logging.getLogger(__name__)\nasync def create_order(amount: int, currency: str, receipt: str):\n    global_config = await Config.get_instance()\n    if global_config.payment_gateway == PaymentGateway.RAZORPAY:\n        client = razorpay.Client(auth=(settings.razorpay_key_id, settings.razorpay_key_secret))\n        order_data = {\n            \"amount\": amount * 100,  # Amount in paise\n            \"currency\": currency,\n            \"receipt\": receipt,\n            \"payment_capture\": 1",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nasync def create_order(amount: int, currency: str, receipt: str):\n    global_config = await Config.get_instance()\n    if global_config.payment_gateway == PaymentGateway.RAZORPAY:\n        if not global_config.razorpay_key_id or not global_config.razorpay_key_secret:\n            raise ValueError(\"Razorpay keys are not configured.\")\n        client = razorpay.Client(auth=(global_config.razorpay_key_id, global_config.razorpay_key_secret))\n        order_data = {\n            \"amount\": amount * 100,  # Amount in paise\n            \"currency\": currency,",
         "detail": "server.core.services.payments",
         "documentation": {}
     },

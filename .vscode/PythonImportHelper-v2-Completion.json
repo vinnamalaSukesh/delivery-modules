@@ -3119,6 +3119,22 @@
         "documentation": {}
     },
     {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
         "label": "datetime",
         "importPath": "datetime",
         "description": "datetime",
@@ -3560,6 +3576,14 @@
         "documentation": {}
     },
     {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
         "label": "BaseModel",
         "importPath": "pydantic",
         "description": "pydantic",
@@ -3705,6 +3729,14 @@
     },
     {
         "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
         "importPath": "pydantic",
         "description": "pydantic",
         "isExtraImport": true,
@@ -12936,7 +12968,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.auth",
         "description": "server.core.common.models.auth",
-        "peekOfCode": "class User(Document):\n    name: Optional[str] = None\n    email: Optional[str] = None\n    phone: str\n    hashed_password: Optional[str] = None\n    profile_pic: Optional[str] = None\n    roles: List[Role]\n    is_active: bool\n    last_login: Optional[datetime] = None\n    user_segments: Optional[List[UserSegments]] = None",
+        "peekOfCode": "class User(Document):\n    name: Optional[str] = None\n    email: Optional[str] = None\n    phone: str\n    hashed_password: Optional[str] = None\n    profile_pic: Optional[str] = None\n    language: Optional[str] = \"en\"\n    roles: List[Role]\n    is_active: bool\n    last_active: Optional[datetime] = None",
         "detail": "server.core.common.models.auth",
         "documentation": {}
     },
@@ -13296,7 +13328,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class Order(Document):\n    user: Link[User]\n    items_price: float\n    tax_fee: float = 0.0\n    delivery_fee: float = 0.0\n    platform_fee: float = 0.0\n    coupons_discount: float = 0.0\n    gift_card_discount: float = 0.0\n    total_price: float # Price before applying discounts\n    final_price: float # Price after applying discounts",
+        "peekOfCode": "class Order(Document):\n    user: Link[User]\n    items_price: float\n    tax_fee: float = 0.0\n    delivery_fee: float = 0.0\n    platform_fee: float = 0.0\n    coupons_discount: float = 0.0\n    coupon_code: Optional[str] = None\n    gift_card_discount: float = 0.0\n    wallet_amount_used: float = 0.0",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -13359,7 +13391,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.review",
         "description": "server.core.common.models.review",
-        "peekOfCode": "class Review(Document):\n    user: Link[User]\n    restaurant: Link[Restaurant]\n    order: Link[RestaurantOrder] \n    rating: int = Field(ge=1, le=5) \n    delivery_rating: Optional[int] = Field(default=None, ge=1, le=5)\n    delivery_partner: Optional[Link[DeliveryPartner]] = None \n    text: Optional[str] = None \n    images: List[str] = Field(default_factory=list)\n    merchant_reply: Optional[str] = None",
+        "peekOfCode": "class Review(Document):\n    user: Link[User]\n    restaurant: Link[Restaurant]\n    order: Link[RestaurantOrder] \n    rating: int = Field(ge=1, le=5) \n    delivery_rating: Optional[int] = Field(default=None, ge=1, le=5)\n    text: Optional[str] = None \n    images: List[str] = Field(default_factory=list)\n    merchant_reply: Optional[str] = None\n    merchant_replied_at: Optional[datetime] = None",
         "detail": "server.core.common.models.review",
         "documentation": {}
     },
@@ -13377,7 +13409,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.store",
         "description": "server.core.common.models.store",
-        "peekOfCode": "class VerificationStatus(str, Enum):\n    PENDING = \"pending\"\n    APPROVED = \"approved\"\n    REJECTED = \"rejected\"\nclass BusinessType(str, Enum):\n    PROPRIETARY_OUTLET = \"proprietary_outlet\"\n    LICENSED_FRANCHISE = \"licensed_franchise\"\n    EXTERNAL_MERCHANT = \"external_merchant\"\nclass Store(BaseModel):\n    store_code: str",
+        "peekOfCode": "class VerificationStatus(str, Enum):\n    PENDING = \"pending\"\n    APPROVED = \"approved\"\n    REJECTED = \"rejected\"\nclass BusinessType(str, Enum):\n    PROPRIETARY_OUTLET = \"proprietary_outlet\"\n    LICENSED_FRANCHISE = \"licensed_franchise\"\n    EXTERNAL_MERCHANT = \"external_merchant\"\nclass LocationCoordinates(BaseModel):\n    long: float",
         "detail": "server.core.common.models.store",
         "documentation": {}
     },
@@ -13386,7 +13418,16 @@
         "kind": 6,
         "importPath": "server.core.common.models.store",
         "description": "server.core.common.models.store",
-        "peekOfCode": "class BusinessType(str, Enum):\n    PROPRIETARY_OUTLET = \"proprietary_outlet\"\n    LICENSED_FRANCHISE = \"licensed_franchise\"\n    EXTERNAL_MERCHANT = \"external_merchant\"\nclass Store(BaseModel):\n    store_code: str\n    name: str\n    description: str\n    business_type: BusinessType\n    full_address: str",
+        "peekOfCode": "class BusinessType(str, Enum):\n    PROPRIETARY_OUTLET = \"proprietary_outlet\"\n    LICENSED_FRANCHISE = \"licensed_franchise\"\n    EXTERNAL_MERCHANT = \"external_merchant\"\nclass LocationCoordinates(BaseModel):\n    long: float\n    lat: float\nclass Store(BaseModel):\n    store_code: str\n    name: str",
+        "detail": "server.core.common.models.store",
+        "documentation": {}
+    },
+    {
+        "label": "LocationCoordinates",
+        "kind": 6,
+        "importPath": "server.core.common.models.store",
+        "description": "server.core.common.models.store",
+        "peekOfCode": "class LocationCoordinates(BaseModel):\n    long: float\n    lat: float\nclass Store(BaseModel):\n    store_code: str\n    name: str\n    description: str\n    business_type: BusinessType\n    full_address: str\n    landmark: str",
         "detail": "server.core.common.models.store",
         "documentation": {}
     },
@@ -13521,7 +13562,7 @@
         "kind": 6,
         "importPath": "server.core.common.routes.config.get_routes",
         "description": "server.core.common.routes.config.get_routes",
-        "peekOfCode": "class PublicConfig(BaseModel):\n    app_name: str\n    app_logo: str\n    theme: str\n    food_delivery_allowed: bool\n    grocery_delivery_allowed: bool\n    pharmacy_delivery_allowed: bool\n    take_away_allowed: bool\n    table_booking_allowed: bool\n    support_email: str",
+        "peekOfCode": "class PublicConfig(BaseModel):\n    app_name: str\n    app_logo: str\n    theme: str\n    food_delivery_allowed: bool\n    grocery_delivery_allowed: bool\n    pharmacy_delivery_allowed: bool\n    take_away_allowed: bool\n    table_booking_allowed: bool\n    payment_gateway: str",
         "detail": "server.core.common.routes.config.get_routes",
         "documentation": {}
     },
@@ -13544,11 +13585,29 @@
         "documentation": {}
     },
     {
+        "label": "RegionIdProjection",
+        "kind": 6,
+        "importPath": "server.core.common.routes.coupons.get_routes",
+        "description": "server.core.common.routes.coupons.get_routes",
+        "peekOfCode": "class RegionIdProjection(BaseModel):\n    id: PydanticObjectId = Field(alias=\"_id\")\ndef _get_user_id(user):\n    return user.get('id') if isinstance(user, dict) else getattr(user, 'id', None)\nclass Filters(BaseModel):\n    regions: Optional[List[str]] = None\n    # item_type: Optional[ItemTypes] = None  neglecting this because we are implementing only food delivery for now\n    item_categories: Optional[List[str]] = None\n    restaurants: Optional[List[str]] = None\nclass LocationInput(BaseModel):",
+        "detail": "server.core.common.routes.coupons.get_routes",
+        "documentation": {}
+    },
+    {
         "label": "Filters",
         "kind": 6,
         "importPath": "server.core.common.routes.coupons.get_routes",
         "description": "server.core.common.routes.coupons.get_routes",
-        "peekOfCode": "class Filters(BaseModel):\n    regions: Optional[List[str]] = None\n    # item_type: Optional[ItemTypes] = None  neglecting this because we are implementing only food delivery for now\n    item_categories: Optional[List[MenuCategories]] = None\n    restaurants: Optional[List[Restaurant]] = None\n@router.post('/available')\nasync def get_coupons(user = Depends(getCurrentUserId), filters: Filters = Body(...)):\n    if not user or not user.get('id') or not user.get('roles'):\n        return UnauthorizedError('Unauthorized')\n    user_id = _get_user_id(user)",
+        "peekOfCode": "class Filters(BaseModel):\n    regions: Optional[List[str]] = None\n    # item_type: Optional[ItemTypes] = None  neglecting this because we are implementing only food delivery for now\n    item_categories: Optional[List[str]] = None\n    restaurants: Optional[List[str]] = None\nclass LocationInput(BaseModel):\n    latitude: float\n    longitude: float\n@router.post('/nearby-region')\nasync def get_nearby_regions(location: LocationInput, user = Depends(getCurrentUserId)):",
+        "detail": "server.core.common.routes.coupons.get_routes",
+        "documentation": {}
+    },
+    {
+        "label": "LocationInput",
+        "kind": 6,
+        "importPath": "server.core.common.routes.coupons.get_routes",
+        "description": "server.core.common.routes.coupons.get_routes",
+        "peekOfCode": "class LocationInput(BaseModel):\n    latitude: float\n    longitude: float\n@router.post('/nearby-region')\nasync def get_nearby_regions(location: LocationInput, user = Depends(getCurrentUserId)):\n    if not user:\n        return UnauthorizedError('Unauthorized')\n    regions = await Region.find({\"is_active\": True}).to_list()\n    matched = []\n    for region in regions:",
         "detail": "server.core.common.routes.coupons.get_routes",
         "documentation": {}
     },
@@ -13557,7 +13616,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.coupons.get_routes",
         "description": "server.core.common.routes.coupons.get_routes",
-        "peekOfCode": "router = APIRouter()\ndef _get_user_id(user):\n    return user.get('id') if isinstance(user, dict) else getattr(user, 'id', None)\nclass Filters(BaseModel):\n    regions: Optional[List[str]] = None\n    # item_type: Optional[ItemTypes] = None  neglecting this because we are implementing only food delivery for now\n    item_categories: Optional[List[MenuCategories]] = None\n    restaurants: Optional[List[Restaurant]] = None\n@router.post('/available')\nasync def get_coupons(user = Depends(getCurrentUserId), filters: Filters = Body(...)):",
+        "peekOfCode": "router = APIRouter()\nclass RegionIdProjection(BaseModel):\n    id: PydanticObjectId = Field(alias=\"_id\")\ndef _get_user_id(user):\n    return user.get('id') if isinstance(user, dict) else getattr(user, 'id', None)\nclass Filters(BaseModel):\n    regions: Optional[List[str]] = None\n    # item_type: Optional[ItemTypes] = None  neglecting this because we are implementing only food delivery for now\n    item_categories: Optional[List[str]] = None\n    restaurants: Optional[List[str]] = None",
         "detail": "server.core.common.routes.coupons.get_routes",
         "documentation": {}
     },
@@ -13629,7 +13688,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.orders.update_routes",
         "description": "server.core.common.routes.orders.update_routes",
-        "peekOfCode": "logger = logging.getLogger(__name__)\nrouter = APIRouter()\n@router.post('/create')\nasync def create_order(user: User = Depends(getCurrentUserId), order: OrderCreate = Body(...)):\n    if not user:\n        return UnauthorizedError('User not authenticated')\n    items_restaurant_map = {}\n    for item in order.items:\n        menu_item = await MenuItem.get(item.item)\n        if not menu_item:",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nrouter = APIRouter()\n# Money is compared with a small tolerance to absorb float rounding from the client.\nPRICE_TOLERANCE = 0.01\ndef _matches(a: float, b: float) -> bool:\n    return abs(float(a) - float(b)) <= PRICE_TOLERANCE\ndef _to_utc(dt):\n    \"\"\"Treat naive datetimes as UTC so coupon date checks never blow up on tz mismatch.\"\"\"\n    if dt is None:\n        return None",
         "detail": "server.core.common.routes.orders.update_routes",
         "documentation": {}
     },
@@ -13638,7 +13697,16 @@
         "kind": 5,
         "importPath": "server.core.common.routes.orders.update_routes",
         "description": "server.core.common.routes.orders.update_routes",
-        "peekOfCode": "router = APIRouter()\n@router.post('/create')\nasync def create_order(user: User = Depends(getCurrentUserId), order: OrderCreate = Body(...)):\n    if not user:\n        return UnauthorizedError('User not authenticated')\n    items_restaurant_map = {}\n    for item in order.items:\n        menu_item = await MenuItem.get(item.item)\n        if not menu_item:\n            return NotFoundError(f'Menu item with id {item.item} not found')",
+        "peekOfCode": "router = APIRouter()\n# Money is compared with a small tolerance to absorb float rounding from the client.\nPRICE_TOLERANCE = 0.01\ndef _matches(a: float, b: float) -> bool:\n    return abs(float(a) - float(b)) <= PRICE_TOLERANCE\ndef _to_utc(dt):\n    \"\"\"Treat naive datetimes as UTC so coupon date checks never blow up on tz mismatch.\"\"\"\n    if dt is None:\n        return None\n    return dt if dt.tzinfo is not None else dt.replace(tzinfo=timezone.utc)",
+        "detail": "server.core.common.routes.orders.update_routes",
+        "documentation": {}
+    },
+    {
+        "label": "PRICE_TOLERANCE",
+        "kind": 5,
+        "importPath": "server.core.common.routes.orders.update_routes",
+        "description": "server.core.common.routes.orders.update_routes",
+        "peekOfCode": "PRICE_TOLERANCE = 0.01\ndef _matches(a: float, b: float) -> bool:\n    return abs(float(a) - float(b)) <= PRICE_TOLERANCE\ndef _to_utc(dt):\n    \"\"\"Treat naive datetimes as UTC so coupon date checks never blow up on tz mismatch.\"\"\"\n    if dt is None:\n        return None\n    return dt if dt.tzinfo is not None else dt.replace(tzinfo=timezone.utc)\ndef _resolve_unit_price(variant) -> float:\n    \"\"\"The authoritative unit price of a variant: discounted price when set, else list price.\"\"\"",
         "detail": "server.core.common.routes.orders.update_routes",
         "documentation": {}
     },
@@ -13647,7 +13715,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.reviews.get_routes",
         "description": "server.core.common.routes.reviews.get_routes",
-        "peekOfCode": "router = APIRouter(prefix=\"/reviews\", tags=[\"reviews\"])\n@router.get('/{restaurant_id}')\nasync def get_reviews(restaurant_id: str, user_id: int = Depends(getCurrentUserId), offset: int = 0, limit: int = 10):\n    reviews = await Review.find(Review.restaurant == DBRef(\"restaurants\", PydanticObjectId(restaurant_id))).skip(offset).limit(limit).all()\n    return reviews\n@router.get('/{menu_item_id}')\nasync def get_menu_item_reviews(menu_item_id: str, user_id: int = Depends(getCurrentUserId), offset: int = 0, limit: int = 10):\n    reviews = await ItemRating.find(ItemRating.item == DBRef(\"menu_items\", PydanticObjectId(menu_item_id))).skip(offset).limit(limit).all()\n    return reviews\n@router.get('/{delivery_person_id}')",
+        "peekOfCode": "router = APIRouter(prefix=\"/reviews\", tags=[\"reviews\"])\n@router.get('/order/{order_id}')\nasync def get_review_for_order(order_id: str, user: dict = Depends(getCurrentUserId)):\n    review = await Review.find_one(Review.order == DBRef(\"restaurant_orders\", PydanticObjectId(order_id)))\n    return review\n@router.get('/restaurant/{restaurant_id}')\nasync def get_reviews(restaurant_id: str, user: dict = Depends(getCurrentUserId), offset: int = 0, limit: int = 10):\n    reviews = await Review.find(Review.restaurant == DBRef(\"restaurants\", PydanticObjectId(restaurant_id))).skip(offset).limit(limit).to_list()\n    return reviews\n@router.get('/menu-item/{menu_item_id}')",
         "detail": "server.core.common.routes.reviews.get_routes",
         "documentation": {}
     },
@@ -13656,7 +13724,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.reviews.update_routes",
         "description": "server.core.common.routes.reviews.update_routes",
-        "peekOfCode": "router = APIRouter(prefix=\"/reviews\", tags=[\"reviews\"])\n@router.post('/create')\nasync def create_review(review: CreateReviewSchema, user: str = Depends(getCurrentUserId)):\n    if not user:\n        return UnauthorizedError(\"User must be logged in to submit a review\")\n    order = await RestaurantOrder.get(PydanticObjectId(review.order))\n    if not order:\n        return NotFoundError(\"Order not found\")\n    if str(order.user.ref.id) != user:\n        return UnauthorizedError(\"User can only review their own orders\")",
+        "peekOfCode": "router = APIRouter(prefix=\"/reviews\", tags=[\"reviews\"])\n@router.post('/create')\nasync def create_review(payload: CreateReviewSchema, user: dict = Depends(getCurrentUserId)):\n    if not user:\n        return UnauthorizedError(\"User must be logged in to submit a review\")\n    sub_order = await RestaurantOrder.get(PydanticObjectId(payload.order))\n    if not sub_order:\n        return NotFoundError(\"Order not found\")\n    parent_order = await Order.get(sub_order.order.ref.id)\n    if not parent_order or str(parent_order.user.ref.id) != str(user[\"id\"]):",
         "detail": "server.core.common.routes.reviews.update_routes",
         "documentation": {}
     },
@@ -13728,7 +13796,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "coupons_router = APIRouter(prefix='/coupons', tags=['Coupons'])\ncoupons_router.include_router(coupons_get_router)\ncoupons_router.include_router(coupons_update_router)\nrouter.include_router(coupons_router)\nfrom .file.routes import router as file_router\nrouter.include_router(file_router)",
+        "peekOfCode": "coupons_router = APIRouter(prefix='/coupons', tags=['Coupons'])\ncoupons_router.include_router(coupons_get_router)\ncoupons_router.include_router(coupons_update_router)\nrouter.include_router(coupons_router)\nfrom .file.routes import router as file_router\nrouter.include_router(file_router)\nfrom .reviews.get_routes import router as reviews_get_router\nfrom .reviews.update_routes import router as reviews_update_router\nrouter.include_router(reviews_get_router)\nrouter.include_router(reviews_update_router)",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -13773,7 +13841,16 @@
         "kind": 6,
         "importPath": "server.core.common.schemas.auth",
         "description": "server.core.common.schemas.auth",
-        "peekOfCode": "class UpdateAdminPayload(BaseModel):\n    user_id: PydanticObjectId\n    name: Optional[str] = None\n    email: Optional[EmailStr] = None\n    phone: Optional[str] = None\n    password: Optional[str] = None\nclass LoginPayload(BaseModel):\n    email: str\n    password: str\nclass DeliverPartnerRegisterPayload(BaseModel):",
+        "peekOfCode": "class UpdateAdminPayload(BaseModel):\n    user_id: PydanticObjectId\n    name: Optional[str] = None\n    email: Optional[EmailStr] = None\n    phone: Optional[str] = None\n    password: Optional[str] = None\nclass UpdateLanguagePayload(BaseModel):\n    language: str\nclass LoginPayload(BaseModel):\n    email: str",
+        "detail": "server.core.common.schemas.auth",
+        "documentation": {}
+    },
+    {
+        "label": "UpdateLanguagePayload",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.auth",
+        "description": "server.core.common.schemas.auth",
+        "peekOfCode": "class UpdateLanguagePayload(BaseModel):\n    language: str\nclass LoginPayload(BaseModel):\n    email: str\n    password: str\nclass DeliverPartnerRegisterPayload(BaseModel):\n    name: str\n    phone: str\n    city: str\n    vehicle_number: str",
         "detail": "server.core.common.schemas.auth",
         "documentation": {}
     },
@@ -13872,7 +13949,7 @@
         "kind": 6,
         "importPath": "server.core.common.schemas.orders",
         "description": "server.core.common.schemas.orders",
-        "peekOfCode": "class OrderItem(BaseModel):\n    item: PydanticObjectId\n    name: str\n    variant: Optional[str] = None\n    price: float\n    quantity: int\n    addons: List[AddonGroup] = []\n    metadata: Dict[str, Any] = {}\nclass OrderCreate(BaseModel):\n    order_type: str",
+        "peekOfCode": "class OrderItem(BaseModel):\n    item: PydanticObjectId\n    name: str\n    variant: Optional[str] = None\n    price: float\n    quantity: int\n    addons: List[AddonGroup] = []\n    metadata: Dict[str, Any] = {}\nclass OrderCreate(BaseModel):\n    order_type: OrderType",
         "detail": "server.core.common.schemas.orders",
         "documentation": {}
     },
@@ -13881,7 +13958,7 @@
         "kind": 6,
         "importPath": "server.core.common.schemas.orders",
         "description": "server.core.common.schemas.orders",
-        "peekOfCode": "class OrderCreate(BaseModel):\n    order_type: str\n    order_for: str\n    payment_method: str\n    transaction_id: Optional[str] = None\n    items: List[OrderItem]\n    items_price: float\n    tax_fee: float = 0.0\n    delivery_fee: float = 0.0\n    platform_fee: float = 0.0",
+        "peekOfCode": "class OrderCreate(BaseModel):\n    order_type: OrderType\n    order_for: OrderFor\n    payment_method: PaymentMethod\n    transaction_id: Optional[str] = None\n    items: List[OrderItem]\n    items_price: float\n    tax_fee: float = 0.0\n    delivery_fee: float = 0.0\n    platform_fee: float = 0.0",
         "detail": "server.core.common.schemas.orders",
         "documentation": {}
     },
@@ -13917,7 +13994,7 @@
         "kind": 6,
         "importPath": "server.core.common.schemas.reviews",
         "description": "server.core.common.schemas.reviews",
-        "peekOfCode": "class CreateReviewSchema(BaseModel):\n    restaurant: str\n    order: str\n    rating: int\n    delivery_rating: Optional[int] = None\n    delivery_partner: Optional[str] = None\n    text: Optional[str] = None \n    images: Optional[List[str]] = []\n    items: Optional[List[ItemRating]] = []",
+        "peekOfCode": "class CreateReviewSchema(BaseModel):\n    restaurant: str\n    order: str\n    rating: int\n    delivery_rating: Optional[int] = None\n    text: Optional[str] = None\n    images: Optional[List[str]] = []\n    items: Optional[List[ItemRating]] = []",
         "detail": "server.core.common.schemas.reviews",
         "documentation": {}
     },
@@ -14138,6 +14215,15 @@
         "documentation": {}
     },
     {
+        "label": "RestaurantProjection",
+        "kind": 6,
+        "importPath": "server.core.food.routes.restaurant.get_routes",
+        "description": "server.core.food.routes.restaurant.get_routes",
+        "peekOfCode": "class RestaurantProjection(BaseModel):\n    id: PydanticObjectId = Field(alias='_id')\n    name: str\n    location_coordinates: LocationCoordinates\nclass Filters(BaseModel):\n    offset: int | None = 0\n    limit: int | None = 20\n    is_pure_veg: bool | None = None\n    status: str | None = None\n    allow_table_booking: bool | None = None",
+        "detail": "server.core.food.routes.restaurant.get_routes",
+        "documentation": {}
+    },
+    {
         "label": "Filters",
         "kind": 6,
         "importPath": "server.core.food.routes.restaurant.get_routes",
@@ -14160,7 +14246,7 @@
         "kind": 5,
         "importPath": "server.core.food.routes.restaurant.get_routes",
         "description": "server.core.food.routes.restaurant.get_routes",
-        "peekOfCode": "router = APIRouter()\nclass Filters(BaseModel):\n    offset: int | None = 0\n    limit: int | None = 20\n    is_pure_veg: bool | None = None\n    status: str | None = None\n    allow_table_booking: bool | None = None\n    allow_take_away: bool | None = None\n    latitude: float | None = None\n    longitude: float | None = None",
+        "peekOfCode": "router = APIRouter()\nclass RestaurantProjection(BaseModel):\n    id: PydanticObjectId = Field(alias='_id')\n    name: str\n    location_coordinates: LocationCoordinates\nclass Filters(BaseModel):\n    offset: int | None = 0\n    limit: int | None = 20\n    is_pure_veg: bool | None = None\n    status: str | None = None",
         "detail": "server.core.food.routes.restaurant.get_routes",
         "documentation": {}
     },
@@ -14475,7 +14561,7 @@
         "kind": 2,
         "importPath": "server.core.services.http",
         "description": "server.core.services.http",
-        "peekOfCode": "def UnauthorizedError(message):\n    return JSONResponse( status_code=401, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ConflictError(message):\n    return JSONResponse( status_code=409, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})",
+        "peekOfCode": "def UnauthorizedError(message):\n    return JSONResponse( status_code=401, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ConflictError(message):\n    return JSONResponse( status_code=409, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide",
         "detail": "server.core.services.http",
         "documentation": {}
     },
@@ -14484,7 +14570,7 @@
         "kind": 2,
         "importPath": "server.core.services.http",
         "description": "server.core.services.http",
-        "peekOfCode": "def ConflictError(message):\n    return JSONResponse( status_code=409, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})",
+        "peekOfCode": "def ConflictError(message):\n    return JSONResponse( status_code=409, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"",
         "detail": "server.core.services.http",
         "documentation": {}
     },
@@ -14493,7 +14579,7 @@
         "kind": 2,
         "importPath": "server.core.services.http",
         "description": "server.core.services.http",
-        "peekOfCode": "def InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})",
+        "peekOfCode": "def InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,",
         "detail": "server.core.services.http",
         "documentation": {}
     },
@@ -14502,7 +14588,16 @@
         "kind": 2,
         "importPath": "server.core.services.http",
         "description": "server.core.services.http",
-        "peekOfCode": "def BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})",
+        "peekOfCode": "def BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,\n        content={\"detail\": message, \"code\": code, \"data\": data or {}},\n        headers={\"WWW-Authenticate\": \"Bearer\"},",
+        "detail": "server.core.services.http",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationMismatchError",
+        "kind": 2,
+        "importPath": "server.core.services.http",
+        "description": "server.core.services.http",
+        "peekOfCode": "def ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,\n        content={\"detail\": message, \"code\": code, \"data\": data or {}},\n        headers={\"WWW-Authenticate\": \"Bearer\"},\n    )",
         "detail": "server.core.services.http",
         "documentation": {}
     },
@@ -14511,7 +14606,7 @@
         "kind": 2,
         "importPath": "server.core.services.jwt",
         "description": "server.core.services.jwt",
-        "peekOfCode": "def create_access_token(data: dict, expires_delta: timedelta | None = None):\n    to_encode = data.copy()\n    now = datetime.now(timezone.utc)\n    future_time = now + (expires_delta or timedelta(minutes=30))\n    expire_timestamp = int(future_time.timestamp()) \n    if \"roles\" in to_encode and isinstance(to_encode[\"roles\"], list):\n        to_encode[\"roles\"] = [r.value if hasattr(r, 'value') else r for r in to_encode[\"roles\"]]\n    to_encode.update({\"exp\": expire_timestamp})\n    token = jwt.encode(to_encode, settings.jwt_secret_key, algorithm=settings.jwt_algorithm)\n    return token",
+        "peekOfCode": "def create_access_token(data: dict, expires_delta: timedelta | None = None):\n    to_encode = data.copy()\n    now = datetime.now(timezone.utc)\n    future_time = now + (expires_delta or timedelta(minutes=15))\n    expire_timestamp = int(future_time.timestamp()) \n    if \"roles\" in to_encode and isinstance(to_encode[\"roles\"], list):\n        to_encode[\"roles\"] = [r.value if hasattr(r, 'value') else r for r in to_encode[\"roles\"]]\n    to_encode.update({\"exp\": expire_timestamp})\n    token = jwt.encode(to_encode, settings.jwt_secret_key, algorithm=settings.jwt_algorithm)\n    return token",
         "detail": "server.core.services.jwt",
         "documentation": {}
     },

@@ -7,3 +7,6 @@
 [submodule "server"]
 	path = server
 	url = https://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@github.com/vinnamalaSukesh/delivery_fastAPI_backend.git
+[submodule "delivery_template"]
+	path = delivery_template
+	url = https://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@github.com/vinnamalaSukesh/delivery-template.git

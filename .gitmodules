@@ -10,3 +10,6 @@
 [submodule "delivery_template"]
 	path = delivery_template
 	url = https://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@github.com/vinnamalaSukesh/delivery-template.git
+[submodule "staff_app"]
+	path = staff_app
+	url = https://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@github.com/vinnamalaSukesh/delivery_staff_app.git

@@ -13,3 +13,6 @@
 [submodule "staff_app"]
 	path = staff_app
 	url = https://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@github.com/vinnamalaSukesh/delivery_staff_app.git
+[submodule "delivery_boy_app"]
+	path = delivery_boy_app
+	url = https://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@github.com/vinnamalaSukesh/delivery-boy-app.git

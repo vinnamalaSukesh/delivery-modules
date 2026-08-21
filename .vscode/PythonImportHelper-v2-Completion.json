@@ -2399,6 +2399,38 @@
         "documentation": {}
     },
     {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
         "label": "itertools",
         "kind": 6,
         "isExtraImport": true,
@@ -5068,30 +5100,6 @@
         "documentation": {}
     },
     {
-        "label": "HTTPException",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
-        "label": "status",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
-        "label": "FastAPI",
-        "importPath": "fastapi",
-        "description": "fastapi",
-        "isExtraImport": true,
-        "detail": "fastapi",
-        "documentation": {}
-    },
-    {
         "label": "Header",
         "importPath": "fastapi",
         "description": "fastapi",
@@ -5735,30 +5743,6 @@
         "documentation": {}
     },
     {
-        "label": "Redis",
-        "importPath": "redis.asyncio",
-        "description": "redis.asyncio",
-        "isExtraImport": true,
-        "detail": "redis.asyncio",
-        "documentation": {}
-    },
-    {
-        "label": "Client",
-        "importPath": "twilio.rest",
-        "description": "twilio.rest",
-        "isExtraImport": true,
-        "detail": "twilio.rest",
-        "documentation": {}
-    },
-    {
-        "label": "Client",
-        "importPath": "twilio.rest",
-        "description": "twilio.rest",
-        "isExtraImport": true,
-        "detail": "twilio.rest",
-        "documentation": {}
-    },
-    {
         "label": "MenuItem",
         "importPath": "core.food.models.menu",
         "description": "core.food.models.menu",
@@ -5866,38 +5850,6 @@
         "documentation": {}
     },
     {
-        "label": "FastMail",
-        "importPath": "fastapi_mail",
-        "description": "fastapi_mail",
-        "isExtraImport": true,
-        "detail": "fastapi_mail",
-        "documentation": {}
-    },
-    {
-        "label": "MessageSchema",
-        "importPath": "fastapi_mail",
-        "description": "fastapi_mail",
-        "isExtraImport": true,
-        "detail": "fastapi_mail",
-        "documentation": {}
-    },
-    {
-        "label": "ConnectionConfig",
-        "importPath": "fastapi_mail",
-        "description": "fastapi_mail",
-        "isExtraImport": true,
-        "detail": "fastapi_mail",
-        "documentation": {}
-    },
-    {
-        "label": "MessageType",
-        "importPath": "fastapi_mail",
-        "description": "fastapi_mail",
-        "isExtraImport": true,
-        "detail": "fastapi_mail",
-        "documentation": {}
-    },
-    {
         "label": "JSONResponse",
         "importPath": "fastapi.responses",
         "description": "fastapi.responses",
@@ -5936,22 +5888,6 @@
         "importPath": "secrets",
         "description": "secrets",
         "detail": "secrets",
-        "documentation": {}
-    },
-    {
-        "label": "load_dotenv",
-        "importPath": "dotenv",
-        "description": "dotenv",
-        "isExtraImport": true,
-        "detail": "dotenv",
-        "documentation": {}
-    },
-    {
-        "label": "TwilioRestException",
-        "importPath": "twilio.base.exceptions",
-        "description": "twilio.base.exceptions",
-        "isExtraImport": true,
-        "detail": "twilio.base.exceptions",
         "documentation": {}
     },
     {
@@ -14677,7 +14613,25 @@
         "kind": 6,
         "importPath": "server.core.common.models.globals",
         "description": "server.core.common.models.globals",
-        "peekOfCode": "class LLMProvider(str, Enum):\n    GROQ = \"groq\"\n    OPENROUTER = \"openrouter\"\n    GEMINI = \"gemini\"\n    OPENAI = \"openai\"\nclass Config(Document):\n    id: str = Field(default=\"global_config\", alias=\"_id\")\n    app_name: str = \"Sattvic foods\"\n    app_logo: str = \"\"\n    food_delivery_allowed: bool = True",
+        "peekOfCode": "class LLMProvider(str, Enum):\n    GROQ = \"groq\"\n    OPENROUTER = \"openrouter\"\n    GEMINI = \"gemini\"\n    OPENAI = \"openai\"\nclass EmailProvider(str, Enum):\n    SMTP = \"smtp\"\n    SENDGRID = \"sendgrid\"\n    SES = \"ses\"\nclass OTPProvider(str, Enum):",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "EmailProvider",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class EmailProvider(str, Enum):\n    SMTP = \"smtp\"\n    SENDGRID = \"sendgrid\"\n    SES = \"ses\"\nclass OTPProvider(str, Enum):\n    TWILIO = \"twilio\"\n    MSG91 = \"msg91\"\nclass Config(Document):\n    id: str = Field(default=\"global_config\", alias=\"_id\")\n    app_name: str = \"Sattvic foods\"",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "OTPProvider",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class OTPProvider(str, Enum):\n    TWILIO = \"twilio\"\n    MSG91 = \"msg91\"\nclass Config(Document):\n    id: str = Field(default=\"global_config\", alias=\"_id\")\n    app_name: str = \"Sattvic foods\"\n    app_logo: str = \"\"\n    food_delivery_allowed: bool = True\n    grocery_delivery_allowed: bool = False\n    pharmacy_delivery_allowed: bool = False",
         "detail": "server.core.common.models.globals",
         "documentation": {}
     },
@@ -14979,29 +14933,11 @@
         "documentation": {}
     },
     {
-        "label": "SendEmailPayload",
-        "kind": 6,
-        "importPath": "server.core.common.routes.auth.create_update_routes",
-        "description": "server.core.common.routes.auth.create_update_routes",
-        "peekOfCode": "class SendEmailPayload(BaseModel):\n    email_to: str\n    subject: str\n    body_content: str\n@router.get('/send-email')\nasync def send_email(payload: SendEmailPayload = Body(...)):\n    send_gmail_task.delay(payload.email_to, payload.subject, payload.body_content)\n    return {\"message\": \"Email sent successfully.\"}",
-        "detail": "server.core.common.routes.auth.create_update_routes",
-        "documentation": {}
-    },
-    {
         "label": "router",
         "kind": 5,
         "importPath": "server.core.common.routes.auth.create_update_routes",
         "description": "server.core.common.routes.auth.create_update_routes",
-        "peekOfCode": "router = APIRouter()\ntwilio_client = Client(settings.twilio_account_sid, settings.twilio_auth_token)\nredis_client: Redis = None\n@router.put('/update')\nasync def update_customer_info(payload: UpdateCustomerPayload = Body(...), user_details = Depends(getCurrentUserId)):\n    if not user_details:\n        raise UnauthorizedError('Invalid access token.')\n    if str(user_details['id']) != str(payload.user_id):\n        raise UnauthorizedError('You are not authorized to update this user information.')\n    user = await User.get(payload.user_id)",
-        "detail": "server.core.common.routes.auth.create_update_routes",
-        "documentation": {}
-    },
-    {
-        "label": "twilio_client",
-        "kind": 5,
-        "importPath": "server.core.common.routes.auth.create_update_routes",
-        "description": "server.core.common.routes.auth.create_update_routes",
-        "peekOfCode": "twilio_client = Client(settings.twilio_account_sid, settings.twilio_auth_token)\nredis_client: Redis = None\n@router.put('/update')\nasync def update_customer_info(payload: UpdateCustomerPayload = Body(...), user_details = Depends(getCurrentUserId)):\n    if not user_details:\n        raise UnauthorizedError('Invalid access token.')\n    if str(user_details['id']) != str(payload.user_id):\n        raise UnauthorizedError('You are not authorized to update this user information.')\n    user = await User.get(payload.user_id)\n    if not user:",
+        "peekOfCode": "router = APIRouter()\nredis_client: Redis = None\n@router.put('/update')\nasync def update_customer_info(payload: UpdateCustomerPayload = Body(...), user_details = Depends(getCurrentUserId)):\n    if not user_details:\n        raise UnauthorizedError('Invalid access token.')\n    if str(user_details['id']) != str(payload.user_id):\n        raise UnauthorizedError('You are not authorized to update this user information.')\n    user = await User.get(payload.user_id)\n    if not user:",
         "detail": "server.core.common.routes.auth.create_update_routes",
         "documentation": {}
     },
@@ -16171,7 +16107,7 @@
         "kind": 2,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "def send_welcome_email_task(to_email: str, name: str):\n    subject = \"Welcome to the Platform\"\n    body_content = f\"Hello {name},<br><br>Welcome to our platform! Your seller account is ready.\"\n    message = MessageSchema(\n        subject=subject,\n        recipients=[to_email],\n        body=body_content,\n        subtype=MessageType.html\n    )\n    async def send_async():",
+        "peekOfCode": "def send_welcome_email_task(to_email: str, name: str):\n    subject = \"Welcome to the Platform\"\n    body_content = f\"Hello {name},<br><br>Welcome to our platform! Your seller account is ready.\"\n    asyncio.run(_send_email(to_email, subject, body_content))\n    return f\"SUCCESS: Email sent to {to_email}\"\n@celery_app.task(name=\"core.services.celery_worker.send_gmail_task\")\ndef send_gmail_task(email_to: str, subject: str, body_content: str):\n    import time\n    start_time = time.time()\n    asyncio.run(_send_email(email_to, subject, body_content))",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -16180,7 +16116,7 @@
         "kind": 2,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "def send_gmail_task(email_to: str, subject: str, body_content: str):\n    import time\n    start_time = time.time()\n    message = MessageSchema(\n        subject=subject,\n        recipients=[email_to],\n        body=body_content,\n        subtype=MessageType.html\n    )\n    async def send_async():",
+        "peekOfCode": "def send_gmail_task(email_to: str, subject: str, body_content: str):\n    import time\n    start_time = time.time()\n    asyncio.run(_send_email(email_to, subject, body_content))\n    end_time = time.time()\n    execution_time = end_time - start_time\n    return f\"Email sent successfully to {email_to} in {execution_time:.2f} seconds\"\ncelery_app.conf.beat_schedule = {\n    \"sync-user-segments-every-2-min\": {\n        \"task\": \"core.services.celery_worker.update_user_coupon_assignments\", # Update the path!",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -16198,7 +16134,7 @@
         "kind": 5,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "REDIS_URL = get_redis_url()\ncelery_app = Celery(\"worker\", broker=REDIS_URL, backend=REDIS_URL)\n# FastMail configuration for Gmail with optimizations\nmail_conf = ConnectionConfig(\n    MAIL_USERNAME = \"sukeshreddy319@gmail.com\",\n    MAIL_PASSWORD = \"hywz olwo orcj mgpl\",\n    MAIL_FROM = \"sukeshreddy319@gmail.com\",\n    MAIL_PORT = 587,\n    MAIL_SERVER = \"smtp.gmail.com\",\n    MAIL_STARTTLS = True,",
+        "peekOfCode": "REDIS_URL = get_redis_url()\ncelery_app = Celery(\"worker\", broker=REDIS_URL, backend=REDIS_URL)\nasync def _send_email(to_email: str, subject: str, body_content: str) -> None:\n    from ..database import init_db\n    from ..common.models.globals import Config\n    from .email_service import get_email_service\n    await init_db()\n    config = await Config.get_instance()\n    email_service = get_email_service(config)\n    await email_service.send(to_email, subject, body_content)",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -16207,25 +16143,7 @@
         "kind": 5,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "celery_app = Celery(\"worker\", broker=REDIS_URL, backend=REDIS_URL)\n# FastMail configuration for Gmail with optimizations\nmail_conf = ConnectionConfig(\n    MAIL_USERNAME = \"sukeshreddy319@gmail.com\",\n    MAIL_PASSWORD = \"hywz olwo orcj mgpl\",\n    MAIL_FROM = \"sukeshreddy319@gmail.com\",\n    MAIL_PORT = 587,\n    MAIL_SERVER = \"smtp.gmail.com\",\n    MAIL_STARTTLS = True,\n    MAIL_SSL_TLS = False,",
-        "detail": "server.core.services.celery_worker",
-        "documentation": {}
-    },
-    {
-        "label": "mail_conf",
-        "kind": 5,
-        "importPath": "server.core.services.celery_worker",
-        "description": "server.core.services.celery_worker",
-        "peekOfCode": "mail_conf = ConnectionConfig(\n    MAIL_USERNAME = \"sukeshreddy319@gmail.com\",\n    MAIL_PASSWORD = \"hywz olwo orcj mgpl\",\n    MAIL_FROM = \"sukeshreddy319@gmail.com\",\n    MAIL_PORT = 587,\n    MAIL_SERVER = \"smtp.gmail.com\",\n    MAIL_STARTTLS = True,\n    MAIL_SSL_TLS = False,\n    USE_CREDENTIALS = True,\n    VALIDATE_CERTS = True,",
-        "detail": "server.core.services.celery_worker",
-        "documentation": {}
-    },
-    {
-        "label": "fm",
-        "kind": 5,
-        "importPath": "server.core.services.celery_worker",
-        "description": "server.core.services.celery_worker",
-        "peekOfCode": "fm = FastMail(mail_conf)\n@celery_app.task(name=\"core.services.celery_worker.send_welcome_email_task\")\ndef send_welcome_email_task(to_email: str, name: str):\n    subject = \"Welcome to the Platform\"\n    body_content = f\"Hello {name},<br><br>Welcome to our platform! Your seller account is ready.\"\n    message = MessageSchema(\n        subject=subject,\n        recipients=[to_email],\n        body=body_content,\n        subtype=MessageType.html",
+        "peekOfCode": "celery_app = Celery(\"worker\", broker=REDIS_URL, backend=REDIS_URL)\nasync def _send_email(to_email: str, subject: str, body_content: str) -> None:\n    from ..database import init_db\n    from ..common.models.globals import Config\n    from .email_service import get_email_service\n    await init_db()\n    config = await Config.get_instance()\n    email_service = get_email_service(config)\n    await email_service.send(to_email, subject, body_content)\n@celery_app.task(name=\"core.services.celery_worker.send_welcome_email_task\")",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -16245,6 +16163,51 @@
         "description": "server.core.services.celery_worker",
         "peekOfCode": "celery_app.conf.timezone = 'UTC'\n@celery_app.task(name=\"core.services.celery_worker.update_user_coupon_assignments\")\ndef update_user_coupon_assignments():\n    try:\n        loop = asyncio.get_event_loop()\n    except RuntimeError:\n        loop = asyncio.new_event_loop()\n        asyncio.set_event_loop(loop)\n    return loop.run_until_complete(run_update_logic())\nasync def run_update_logic():",
         "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "EmailService",
+        "kind": 6,
+        "importPath": "server.core.services.email_service",
+        "description": "server.core.services.email_service",
+        "peekOfCode": "class EmailService(ABC):\n    \"\"\"Abstract base class for email providers.\"\"\"\n    @abstractmethod\n    async def send(self, to: str, subject: str, html_body: str) -> None:\n        pass\nclass SmtpEmailService(EmailService):\n    \"\"\"Generic SMTP - covers Gmail, Outlook, Zoho, or any custom mail server.\"\"\"\n    def __init__(self, config: Config):\n        if not config.smtp_host:\n            raise ValueError(\"smtp_host must be set in admin config when email_provider is SMTP\")",
+        "detail": "server.core.services.email_service",
+        "documentation": {}
+    },
+    {
+        "label": "SmtpEmailService",
+        "kind": 6,
+        "importPath": "server.core.services.email_service",
+        "description": "server.core.services.email_service",
+        "peekOfCode": "class SmtpEmailService(EmailService):\n    \"\"\"Generic SMTP - covers Gmail, Outlook, Zoho, or any custom mail server.\"\"\"\n    def __init__(self, config: Config):\n        if not config.smtp_host:\n            raise ValueError(\"smtp_host must be set in admin config when email_provider is SMTP\")\n        if not config.smtp_username or not config.smtp_password:\n            raise ValueError(\"smtp_username and smtp_password must be set in admin config when email_provider is SMTP\")\n        self.config = config\n    async def send(self, to: str, subject: str, html_body: str) -> None:\n        from fastapi_mail import FastMail, MessageSchema, ConnectionConfig, MessageType",
+        "detail": "server.core.services.email_service",
+        "documentation": {}
+    },
+    {
+        "label": "SendGridEmailService",
+        "kind": 6,
+        "importPath": "server.core.services.email_service",
+        "description": "server.core.services.email_service",
+        "peekOfCode": "class SendGridEmailService(EmailService):\n    def __init__(self, config: Config):\n        if not config.sendgrid_api_key:\n            raise ValueError(\"sendgrid_api_key must be set in admin config when email_provider is SENDGRID\")\n        self.config = config\n    async def send(self, to: str, subject: str, html_body: str) -> None:\n        from sendgrid import SendGridAPIClient\n        from sendgrid.helpers.mail import Mail\n        message = Mail(\n            from_email=self.config.email_from_address,",
+        "detail": "server.core.services.email_service",
+        "documentation": {}
+    },
+    {
+        "label": "SesEmailService",
+        "kind": 6,
+        "importPath": "server.core.services.email_service",
+        "description": "server.core.services.email_service",
+        "peekOfCode": "class SesEmailService(EmailService):\n    def __init__(self, config: Config):\n        if not config.ses_access_key or not config.ses_secret_key or not config.ses_region:\n            raise ValueError(\"ses_access_key, ses_secret_key and ses_region must be set in admin config when email_provider is SES\")\n        self.config = config\n    async def send(self, to: str, subject: str, html_body: str) -> None:\n        import boto3\n        client = boto3.client(\n            \"ses\",\n            aws_access_key_id=self.config.ses_access_key,",
+        "detail": "server.core.services.email_service",
+        "documentation": {}
+    },
+    {
+        "label": "get_email_service",
+        "kind": 2,
+        "importPath": "server.core.services.email_service",
+        "description": "server.core.services.email_service",
+        "peekOfCode": "def get_email_service(config: Config) -> EmailService:\n    \"\"\"Factory - returns the correct EmailService based on admin config.\"\"\"\n    if config.email_provider == EmailProvider.SMTP:\n        return SmtpEmailService(config)\n    elif config.email_provider == EmailProvider.SENDGRID:\n        return SendGridEmailService(config)\n    elif config.email_provider == EmailProvider.SES:\n        return SesEmailService(config)\n    raise ValueError(f\"Unsupported email provider: {config.email_provider}\")",
+        "detail": "server.core.services.email_service",
         "documentation": {}
     },
     {
@@ -16414,17 +16377,53 @@
         "kind": 2,
         "importPath": "server.core.services.otp",
         "description": "server.core.services.otp",
-        "peekOfCode": "def generate_otp(length=6) -> str:\n    return \"\".join([str(secrets.randbelow(10)) for _ in range(length)])\nasync def send_sms(to_number: str, body: str):\n    try:\n        message = twilio_client.messages.create(\n            body=body,\n            from_=settings.twilio_phone_number,\n            to=f\"+91{to_number}\"\n        )\n        return message.sid",
+        "peekOfCode": "def generate_otp(length=6) -> str:\n    return \"\".join([str(secrets.randbelow(10)) for _ in range(length)])",
         "detail": "server.core.services.otp",
         "documentation": {}
     },
     {
-        "label": "twilio_client",
-        "kind": 5,
-        "importPath": "server.core.services.otp",
-        "description": "server.core.services.otp",
-        "peekOfCode": "twilio_client = Client(settings.twilio_account_sid, settings.twilio_auth_token)\ndef generate_otp(length=6) -> str:\n    return \"\".join([str(secrets.randbelow(10)) for _ in range(length)])\nasync def send_sms(to_number: str, body: str):\n    try:\n        message = twilio_client.messages.create(\n            body=body,\n            from_=settings.twilio_phone_number,\n            to=f\"+91{to_number}\"\n        )",
-        "detail": "server.core.services.otp",
+        "label": "OTPService",
+        "kind": 6,
+        "importPath": "server.core.services.otp_service",
+        "description": "server.core.services.otp_service",
+        "peekOfCode": "class OTPService(ABC):\n    \"\"\"Abstract base class for OTP/SMS providers.\"\"\"\n    @abstractmethod\n    async def send_otp(self, phone: str, otp: str, expires_in_seconds: int) -> None:\n        pass\nclass TwilioOTPService(OTPService):\n    def __init__(self, config: Config):\n        if not config.twilio_account_sid or not config.twilio_auth_token or not config.twilio_phone_number:\n            raise ValueError(\"twilio_account_sid, twilio_auth_token and twilio_phone_number must be set in admin config when otp_provider is TWILIO\")\n        self.config = config",
+        "detail": "server.core.services.otp_service",
+        "documentation": {}
+    },
+    {
+        "label": "TwilioOTPService",
+        "kind": 6,
+        "importPath": "server.core.services.otp_service",
+        "description": "server.core.services.otp_service",
+        "peekOfCode": "class TwilioOTPService(OTPService):\n    def __init__(self, config: Config):\n        if not config.twilio_account_sid or not config.twilio_auth_token or not config.twilio_phone_number:\n            raise ValueError(\"twilio_account_sid, twilio_auth_token and twilio_phone_number must be set in admin config when otp_provider is TWILIO\")\n        self.config = config\n    async def send_otp(self, phone: str, otp: str, expires_in_seconds: int) -> None:\n        from twilio.rest import Client\n        from twilio.base.exceptions import TwilioRestException\n        from fastapi import HTTPException, status\n        to_number = normalize_phone(phone, self.config.default_country_code)",
+        "detail": "server.core.services.otp_service",
+        "documentation": {}
+    },
+    {
+        "label": "Msg91OTPService",
+        "kind": 6,
+        "importPath": "server.core.services.otp_service",
+        "description": "server.core.services.otp_service",
+        "peekOfCode": "class Msg91OTPService(OTPService):\n    def __init__(self, config: Config):\n        if not config.msg91_auth_key:\n            raise ValueError(\"msg91_auth_key must be set in admin config when otp_provider is MSG91\")\n        self.config = config\n    async def send_otp(self, phone: str, otp: str, expires_in_seconds: int) -> None:\n        import httpx\n        from fastapi import HTTPException, status\n        to_number = normalize_phone(phone, self.config.default_country_code).lstrip(\"+\")\n        params = {",
+        "detail": "server.core.services.otp_service",
+        "documentation": {}
+    },
+    {
+        "label": "normalize_phone",
+        "kind": 2,
+        "importPath": "server.core.services.otp_service",
+        "description": "server.core.services.otp_service",
+        "peekOfCode": "def normalize_phone(phone: str, default_country_code: str) -> str:\n    return phone if phone.startswith(\"+\") else f\"{default_country_code}{phone}\"\nclass OTPService(ABC):\n    \"\"\"Abstract base class for OTP/SMS providers.\"\"\"\n    @abstractmethod\n    async def send_otp(self, phone: str, otp: str, expires_in_seconds: int) -> None:\n        pass\nclass TwilioOTPService(OTPService):\n    def __init__(self, config: Config):\n        if not config.twilio_account_sid or not config.twilio_auth_token or not config.twilio_phone_number:",
+        "detail": "server.core.services.otp_service",
+        "documentation": {}
+    },
+    {
+        "label": "get_otp_service",
+        "kind": 2,
+        "importPath": "server.core.services.otp_service",
+        "description": "server.core.services.otp_service",
+        "peekOfCode": "def get_otp_service(config: Config) -> OTPService:\n    \"\"\"Factory - returns the correct OTPService based on admin config.\"\"\"\n    if config.otp_provider == OTPProvider.TWILIO:\n        return TwilioOTPService(config)\n    elif config.otp_provider == OTPProvider.MSG91:\n        return Msg91OTPService(config)\n    raise ValueError(f\"Unsupported OTP provider: {config.otp_provider}\")",
+        "detail": "server.core.services.otp_service",
         "documentation": {}
     },
     {
@@ -16626,6 +16625,15 @@
         "documentation": {}
     },
     {
+        "label": "TestEmailPayload",
+        "kind": 6,
+        "importPath": "server.core.main",
+        "description": "server.core.main",
+        "peekOfCode": "class TestEmailPayload(BaseModel):\n    to: str\n    name: str = \"there\"\n@app.post('/test-email')\nasync def test_email(payload: TestEmailPayload):\n    send_welcome_email_task.delay(payload.to, payload.name)\n    return {\"message\": \"Test email task queued successfully!\"}",
+        "detail": "server.core.main",
+        "documentation": {}
+    },
+    {
         "label": "get_lang",
         "kind": 2,
         "importPath": "server.core.main",
@@ -16648,7 +16656,7 @@
         "kind": 5,
         "importPath": "server.core.main",
         "description": "server.core.main",
-        "peekOfCode": "counter = 0\n@app.get('/')\nasync def welcome():\n    return {\"message\": \"Welcome to the FastAPI application!\"}\n@app.get('/test-email')\nasync def test_email():\n    send_welcome_email_task.delay('sukesh@example.com', 'Sukesh')\n    return {\"message\": \"Test email task queued successfully!\"}",
+        "peekOfCode": "counter = 0\n@app.get('/')\nasync def welcome():\n    return {\"message\": \"Welcome to the FastAPI application!\"}\nclass TestEmailPayload(BaseModel):\n    to: str\n    name: str = \"there\"\n@app.post('/test-email')\nasync def test_email(payload: TestEmailPayload):\n    send_welcome_email_task.delay(payload.to, payload.name)",
         "detail": "server.core.main",
         "documentation": {}
     },
@@ -16693,7 +16701,7 @@
         "kind": 6,
         "importPath": "server.tests.auth.test_auth_endpoints",
         "description": "server.tests.auth.test_auth_endpoints",
-        "peekOfCode": "class TestSendOTP:\n    \"\"\"Test suite for OTP sending functionality.\"\"\"\n    @patch('core.services.otp.send_sms')\n    async def test_send_otp_success(\n        self,\n        mock_send_sms: AsyncMock,\n        client: AsyncClient,\n        test_db\n    ):\n        \"\"\"Test successfully sending OTP to a phone number.\"\"\"",
+        "peekOfCode": "class TestSendOTP:\n    \"\"\"Test suite for OTP sending functionality.\"\"\"\n    @patch('core.common.routes.auth.create_update_routes.get_otp_service')\n    async def test_send_otp_success(\n        self,\n        mock_get_otp_service,\n        client: AsyncClient,\n        test_db\n    ):\n        \"\"\"Test successfully sending OTP to a phone number.\"\"\"",
         "detail": "server.tests.auth.test_auth_endpoints",
         "documentation": {}
     },

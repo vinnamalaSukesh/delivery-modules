@@ -578,14 +578,6 @@
         "documentation": {}
     },
     {
-        "label": "Path",
-        "importPath": "pathlib",
-        "description": "pathlib",
-        "isExtraImport": true,
-        "detail": "pathlib",
-        "documentation": {}
-    },
-    {
         "label": "errno",
         "kind": 6,
         "isExtraImport": true,
@@ -3643,6 +3635,14 @@
         "documentation": {}
     },
     {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
         "label": "Field",
         "importPath": "pydantic",
         "description": "pydantic",
@@ -4363,6 +4363,14 @@
         "documentation": {}
     },
     {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
         "label": "uuid",
         "kind": 6,
         "isExtraImport": true,
@@ -4501,6 +4509,30 @@
     },
     {
         "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -4869,6 +4901,22 @@
     },
     {
         "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -5421,6 +5469,22 @@
         "documentation": {}
     },
     {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
         "label": "timedelta",
         "importPath": "datetime",
         "description": "datetime",
@@ -5743,6 +5807,14 @@
         "documentation": {}
     },
     {
+        "label": "Redis",
+        "importPath": "redis.asyncio",
+        "description": "redis.asyncio",
+        "isExtraImport": true,
+        "detail": "redis.asyncio",
+        "documentation": {}
+    },
+    {
         "label": "MenuItem",
         "importPath": "core.food.models.menu",
         "description": "core.food.models.menu",
@@ -5809,6 +5881,15 @@
         "documentation": {}
     },
     {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
         "label": "Restaurant",
         "importPath": "core.food.models.restaurant",
         "description": "core.food.models.restaurant",
@@ -5838,15 +5919,6 @@
         "description": "celery",
         "isExtraImport": true,
         "detail": "celery",
-        "documentation": {}
-    },
-    {
-        "label": "asyncio",
-        "kind": 6,
-        "isExtraImport": true,
-        "importPath": "asyncio",
-        "description": "asyncio",
-        "detail": "asyncio",
         "documentation": {}
     },
     {
@@ -13826,6 +13898,42 @@
         "documentation": {}
     },
     {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "description": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i",
+        "detail": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "description": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i\ndef _object_keys(value):\n    for key in value:\n        yield key\ndef _is_array(value):",
+        "detail": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "description": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "description": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "delivery_boy_app.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
         "label": "RewriteFeatureFlagDefaultsTest",
         "kind": 6,
         "importPath": "delivery_boy_app.node_modules.react-native.ReactAndroid.src.main.java.com.facebook.react.internal.featureflags.tests.test_rewrite_feature_flag_defaults",
@@ -14622,7 +14730,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.globals",
         "description": "server.core.common.models.globals",
-        "peekOfCode": "class EmailProvider(str, Enum):\n    SMTP = \"smtp\"\n    SENDGRID = \"sendgrid\"\n    SES = \"ses\"\nclass OTPProvider(str, Enum):\n    TWILIO = \"twilio\"\n    MSG91 = \"msg91\"\nclass Config(Document):\n    id: str = Field(default=\"global_config\", alias=\"_id\")\n    app_name: str = \"Sattvic foods\"",
+        "peekOfCode": "class EmailProvider(str, Enum):\n    SMTP = \"smtp\"\n    SENDGRID = \"sendgrid\"\n    SES = \"ses\"\nclass OTPProvider(str, Enum):\n    TWILIO = \"twilio\"\n    MSG91 = \"msg91\"\nclass AppSettings(BaseModel):\n    app_name: str = \"Sattvic foods\"\n    app_logo: str = \"\"",
         "detail": "server.core.common.models.globals",
         "documentation": {}
     },
@@ -14631,7 +14739,79 @@
         "kind": 6,
         "importPath": "server.core.common.models.globals",
         "description": "server.core.common.models.globals",
-        "peekOfCode": "class OTPProvider(str, Enum):\n    TWILIO = \"twilio\"\n    MSG91 = \"msg91\"\nclass Config(Document):\n    id: str = Field(default=\"global_config\", alias=\"_id\")\n    app_name: str = \"Sattvic foods\"\n    app_logo: str = \"\"\n    food_delivery_allowed: bool = True\n    grocery_delivery_allowed: bool = False\n    pharmacy_delivery_allowed: bool = False",
+        "peekOfCode": "class OTPProvider(str, Enum):\n    TWILIO = \"twilio\"\n    MSG91 = \"msg91\"\nclass AppSettings(BaseModel):\n    app_name: str = \"Sattvic foods\"\n    app_logo: str = \"\"\n    food_delivery_allowed: bool = True\n    grocery_delivery_allowed: bool = False\n    pharmacy_delivery_allowed: bool = False\n    take_away_allowed: bool = True",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "AppSettings",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class AppSettings(BaseModel):\n    app_name: str = \"Sattvic foods\"\n    app_logo: str = \"\"\n    food_delivery_allowed: bool = True\n    grocery_delivery_allowed: bool = False\n    pharmacy_delivery_allowed: bool = False\n    take_away_allowed: bool = True\n    table_booking_allowed: bool = True\n    theme: str = \"#00796B\"\n    support_email: str = \"\"",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "PaymentConfig",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class PaymentConfig(BaseModel):\n    payment_gateway: PaymentGateway = PaymentGateway.RAZORPAY\n    razorpay_key_id: Optional[str] = None\n    razorpay_key_secret: Optional[str] = None\n    razorpay_webhook_secret: Optional[str] = None\n    stripe_key_id: Optional[str] = None\n    stripe_key_secret: Optional[str] = None\n    stripe_webhook_secret: Optional[str] = None\n    paypal_key_id: Optional[str] = None\n    paypal_key_secret: Optional[str] = None",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "RedisConfig",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class RedisConfig(BaseModel):\n    redis_location: ServerLocation = ServerLocation.DOCKER\n    redis_host: str = \"localhost\"\n    redis_port: int = 6379\n    redis_password: Optional[str] = None\n    redis_username: Optional[str] = None\n    redis_ssl: bool = False\nclass CeleryConfig(BaseModel):\n    celery_location: ServerLocation = ServerLocation.DOCKER\n    celery_broker_url: Optional[str] = None  # Full broker URL for external (e.g. rediss://:pass@host:6380/0)",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "CeleryConfig",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class CeleryConfig(BaseModel):\n    celery_location: ServerLocation = ServerLocation.DOCKER\n    celery_broker_url: Optional[str] = None  # Full broker URL for external (e.g. rediss://:pass@host:6380/0)\nclass LLMConfig(BaseModel):\n    \"\"\"LLM Configuration - DOCKER uses a local self-hosted OpenAI-compatible endpoint (e.g. Ollama),\n    no API key needed. EXTERNAL uses a hosted provider - set llm_provider + llm_api_key below,\n    so the key can be rotated from the admin panel without touching code or .env.\"\"\"\n    llm_location: ServerLocation = ServerLocation.DOCKER\n    llm_provider: Optional[LLMProvider] = None  # which hosted provider, only used when llm_location is EXTERNAL\n    llm_api_key: Optional[str] = None  # provider API key, only used when llm_location is EXTERNAL",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "LLMConfig",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class LLMConfig(BaseModel):\n    \"\"\"LLM Configuration - DOCKER uses a local self-hosted OpenAI-compatible endpoint (e.g. Ollama),\n    no API key needed. EXTERNAL uses a hosted provider - set llm_provider + llm_api_key below,\n    so the key can be rotated from the admin panel without touching code or .env.\"\"\"\n    llm_location: ServerLocation = ServerLocation.DOCKER\n    llm_provider: Optional[LLMProvider] = None  # which hosted provider, only used when llm_location is EXTERNAL\n    llm_api_key: Optional[str] = None  # provider API key, only used when llm_location is EXTERNAL\n    llm_base_url: Optional[str] = None  # override the provider's default base URL if needed\n    llm_text_model: str = \"qwen2.5:7b-instruct\"\n    llm_image_model: str = \"qwen2.5vl:7b\"",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "FileStorageConfig",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class FileStorageConfig(BaseModel):\n    file_storage_location: ServerLocation = ServerLocation.DOCKER\n    file_storage_cloud_provider: Optional[CloudProvider] = None  # Which cloud provider to use\n    # AWS S3 / S3-Compatible (Cloudflare R2, DigitalOcean Spaces, MinIO)\n    cloud_provider_api_key: Optional[str] = None  # AWS Access Key ID or equivalent\n    cloud_provider_secret_key: Optional[str] = None  # AWS Secret Access Key or equivalent\n    cloud_provider_bucket_name: Optional[str] = None  # Bucket/Container name\n    cloud_provider_region: Optional[str] = None  # AWS region (e.g., \"us-east-1\")\n    cloud_provider_endpoint_url: Optional[str] = None  # Custom endpoint for S3-compatible services\n    # Google Cloud Storage",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "EmailConfig",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class EmailConfig(BaseModel):\n    \"\"\"Email Configuration - pick a provider and fill in only that provider's fields below,\n    so credentials can be swapped/rotated from the admin panel without touching code or .env.\"\"\"\n    email_provider: EmailProvider = EmailProvider.SMTP\n    email_from_address: Optional[str] = None\n    email_from_name: Optional[str] = None\n    # SMTP (covers Gmail, Outlook, Zoho, or any custom mail server)\n    smtp_host: Optional[str] = None\n    smtp_port: int = 587\n    smtp_username: Optional[str] = None",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "OTPConfig",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class OTPConfig(BaseModel):\n    \"\"\"OTP / SMS Configuration - pick a provider and fill in only that provider's fields below,\n    so credentials can be swapped/rotated from the admin panel without touching code or .env.\"\"\"\n    otp_provider: OTPProvider = OTPProvider.TWILIO\n    default_country_code: str = \"+91\"  # prepended to phone numbers that don't already start with \"+\"\n    otp_expiration_seconds: int = 300\n    # Twilio\n    twilio_account_sid: Optional[str] = None\n    twilio_auth_token: Optional[str] = None\n    twilio_phone_number: Optional[str] = None",
         "detail": "server.core.common.models.globals",
         "documentation": {}
     },
@@ -14640,7 +14820,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.globals",
         "description": "server.core.common.models.globals",
-        "peekOfCode": "class Config(Document):\n    id: str = Field(default=\"global_config\", alias=\"_id\")\n    app_name: str = \"Sattvic foods\"\n    app_logo: str = \"\"\n    food_delivery_allowed: bool = True\n    grocery_delivery_allowed: bool = False\n    pharmacy_delivery_allowed: bool = False\n    take_away_allowed: bool = True\n    table_booking_allowed: bool = True\n    theme: str = \"#00796B\"",
+        "peekOfCode": "class Config(\n    Document,\n    AppSettings,\n    PaymentConfig,\n    RedisConfig,\n    CeleryConfig,\n    LLMConfig,\n    FileStorageConfig,\n    EmailConfig,\n    OTPConfig,",
         "detail": "server.core.common.models.globals",
         "documentation": {}
     },
@@ -14942,6 +15122,15 @@
         "documentation": {}
     },
     {
+        "label": "router",
+        "kind": 5,
+        "importPath": "server.core.common.routes.auth.delivery_routes",
+        "description": "server.core.common.routes.auth.delivery_routes",
+        "peekOfCode": "router = APIRouter()\n@router.post('/delivery/verify-otp')\nasync def verify_otp_and_login_delivery(payload: OTPVerify, request: Request):\n    phone = payload.phone_number\n    input_otp = payload.otp_code\n    redis_key = f\"otp:{phone}\"\n    redis_client: Redis = request.app.state.redis\n    stored_otp = await redis_client.get(redis_key)\n    if not stored_otp:\n        return NotFoundError('Otp not found to the specified phone no:')",
+        "detail": "server.core.common.routes.auth.delivery_routes",
+        "documentation": {}
+    },
+    {
         "label": "SellerProfileSchema",
         "kind": 6,
         "importPath": "server.core.common.routes.auth.get_routes",
@@ -15063,7 +15252,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.config.update",
         "description": "server.core.common.routes.config.update",
-        "peekOfCode": "router = APIRouter()\n@router.put(\"/config\")\nasync def update_config(updated_config: Config, user=Depends(require_role(Role.SUPER_ADMIN, message=\"Only super admins can update config.\"))):\n    config = await Config.get_instance()\n    # App settings\n    config.app_name = updated_config.app_name\n    config.app_logo = updated_config.app_logo\n    config.food_delivery_allowed = updated_config.food_delivery_allowed\n    config.grocery_delivery_allowed = updated_config.grocery_delivery_allowed\n    config.pharmacy_delivery_allowed = updated_config.pharmacy_delivery_allowed",
+        "peekOfCode": "router = APIRouter()\n@router.put(\"/config\")\nasync def update_config(updated_config: Config, user=Depends(require_role(Role.SUPER_ADMIN, message=\"Only super admins can update config.\"))):\n    config = await Config.get_instance()\n    # Only apply fields the client actually sent. `Config` gives every field a default,\n    # so a partial payload (stale frontend cache, a race with the initial GET, a future\n    # form that only covers some sections) would otherwise silently reset every omitted\n    # field - including stored secrets - back to its default on save.\n    for field, value in updated_config.model_dump(exclude_unset=True, exclude={\"id\"}).items():\n        setattr(config, field, value)",
         "detail": "server.core.common.routes.config.update",
         "documentation": {}
     },
@@ -15315,7 +15504,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "router = APIRouter()\nfrom .auth.create_update_routes import router as auth_update_router\nfrom .auth.get_routes import router as auth_get_router\nauth_router = APIRouter(prefix='/auth', tags=['Authentication'])\nauth_router.include_router(auth_update_router)\nauth_router.include_router(auth_get_router)\nfrom .admin.create_update_routes import router as admin_update_router\nfrom .admin.get_routes import router as admin_get_router\nadmin_router = APIRouter(prefix='/admin', tags=['Admin Operations'])\nadmin_router.include_router(admin_update_router)",
+        "peekOfCode": "router = APIRouter()\nfrom .auth.create_update_routes import router as auth_update_router\nfrom .auth.get_routes import router as auth_get_router\nfrom .auth.delivery_routes import router as auth_delivery_router\nauth_router = APIRouter(prefix='/auth', tags=['Authentication'])\nauth_router.include_router(auth_update_router)\nauth_router.include_router(auth_get_router)\nauth_router.include_router(auth_delivery_router)\nfrom .admin.create_update_routes import router as admin_update_router\nfrom .admin.get_routes import router as admin_get_router",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -15324,7 +15513,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "auth_router = APIRouter(prefix='/auth', tags=['Authentication'])\nauth_router.include_router(auth_update_router)\nauth_router.include_router(auth_get_router)\nfrom .admin.create_update_routes import router as admin_update_router\nfrom .admin.get_routes import router as admin_get_router\nadmin_router = APIRouter(prefix='/admin', tags=['Admin Operations'])\nadmin_router.include_router(admin_update_router)\nadmin_router.include_router(admin_get_router)\nfrom .config.get_routes import router as config_get_router\nfrom .config.update import router as config_update_router",
+        "peekOfCode": "auth_router = APIRouter(prefix='/auth', tags=['Authentication'])\nauth_router.include_router(auth_update_router)\nauth_router.include_router(auth_get_router)\nauth_router.include_router(auth_delivery_router)\nfrom .admin.create_update_routes import router as admin_update_router\nfrom .admin.get_routes import router as admin_get_router\nadmin_router = APIRouter(prefix='/admin', tags=['Admin Operations'])\nadmin_router.include_router(admin_update_router)\nadmin_router.include_router(admin_get_router)\nfrom .config.get_routes import router as config_get_router",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -15333,7 +15522,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "admin_router = APIRouter(prefix='/admin', tags=['Admin Operations'])\nadmin_router.include_router(admin_update_router)\nadmin_router.include_router(admin_get_router)\nfrom .config.get_routes import router as config_get_router\nfrom .config.update import router as config_update_router\nrouter.include_router(config_get_router)\nrouter.include_router(config_update_router)\nfrom .cart.get_routes import router as cart_get_router\nfrom .cart.update_routes import router as cart_update_router\ncart_router = APIRouter(prefix='/cart', tags=['Cart Operations'])",
+        "peekOfCode": "admin_router = APIRouter(prefix='/admin', tags=['Admin Operations'])\nadmin_router.include_router(admin_update_router)\nadmin_router.include_router(admin_get_router)\nfrom .config.get_routes import router as config_get_router\nfrom .config.update import router as config_update_router\nrouter.include_router(config_get_router)\nrouter.include_router(config_update_router)\nfrom .test_routes import router as test_router\nrouter.include_router(test_router)\nfrom .cart.get_routes import router as cart_get_router",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -15371,6 +15560,15 @@
         "description": "server.core.common.routes.router",
         "peekOfCode": "coupons_router = APIRouter(prefix='/coupons', tags=['Coupons'])\ncoupons_router.include_router(coupons_get_router)\ncoupons_router.include_router(coupons_update_router)\nrouter.include_router(coupons_router)\nfrom .file.routes import router as file_router\nrouter.include_router(file_router)\nfrom .reviews.get_routes import router as reviews_get_router\nfrom .reviews.update_routes import router as reviews_update_router\nrouter.include_router(reviews_get_router)\nrouter.include_router(reviews_update_router)",
         "detail": "server.core.common.routes.router",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "server.core.common.routes.test_routes",
+        "description": "server.core.common.routes.test_routes",
+        "peekOfCode": "router = APIRouter(prefix=\"/system\", tags=[\"System Health\"])\nasync def check_redis(config: Config) -> dict:\n    try:\n        client = get_redis_service(config).create_client()\n        await client.ping()\n        await client.close()\n        return {\"connected\": True}\n    except Exception as e:\n        return {\"connected\": False, \"error\": str(e)}\nasync def check_qdrant() -> dict:",
+        "detail": "server.core.common.routes.test_routes",
         "documentation": {}
     },
     {
@@ -16638,7 +16836,7 @@
         "kind": 2,
         "importPath": "server.core.main",
         "description": "server.core.main",
-        "peekOfCode": "def get_lang(accept_language: Optional[str] = Header(None)):\n    if not accept_language:\n        return \"ar\"\n    return accept_language.split(\",\")[0][:2]\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    app.state.http_client = httpx.AsyncClient()\n    # 1. Initialize DB FIRST so we can query the Config model\n    await init_db()\n    # 1b. Initialize Qdrant vector DB",
+        "peekOfCode": "def get_lang(accept_language: Optional[str] = Header(None)):\n    if not accept_language:\n        return \"ar\"\n    return accept_language.split(\",\")[0][:2]\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    app.state.http_client = httpx.AsyncClient()\n    # 1. Initialize DB FIRST so we can query the Config model - the only required connection,\n    # every other service below is optional and must not block startup if it's unreachable\n    # or unconfigured (e.g. no local Qdrant/Redis running, or an admin panel config that",
         "detail": "server.core.main",
         "documentation": {}
     },

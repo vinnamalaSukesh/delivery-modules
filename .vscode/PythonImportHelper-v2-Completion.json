@@ -1062,6 +1062,14 @@
         "documentation": {}
     },
     {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
         "label": "typing",
         "kind": 6,
         "isExtraImport": true,
@@ -1743,6 +1751,14 @@
         "documentation": {}
     },
     {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
         "label": "List",
         "importPath": "typing",
         "description": "typing",
@@ -1784,6 +1800,22 @@
     },
     {
         "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -2200,6 +2232,22 @@
     },
     {
         "label": "Iterable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "NamedTuple",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -3284,6 +3332,22 @@
         "documentation": {}
     },
     {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
         "label": "PydanticObjectId",
         "importPath": "beanie",
         "description": "beanie",
@@ -3725,6 +3789,14 @@
     },
     {
         "label": "model_validator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
         "importPath": "pydantic",
         "description": "pydantic",
         "isExtraImport": true,
@@ -5470,6 +5542,22 @@
         "documentation": {}
     },
     {
+        "label": "IndexModel",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "ASCENDING",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
         "label": "ReturnDocument",
         "importPath": "pymongo",
         "description": "pymongo",
@@ -5539,6 +5627,14 @@
         "description": "pymongo",
         "isExtraImport": true,
         "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
         "documentation": {}
     },
     {
@@ -6184,6 +6280,15 @@
         "description": "langchain_openai",
         "isExtraImport": true,
         "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
         "documentation": {}
     },
     {
@@ -14681,15 +14786,6 @@
         "documentation": {}
     },
     {
-        "label": "BackgroundVerifyStatus",
-        "kind": 6,
-        "importPath": "server.core.common.models.auth",
-        "description": "server.core.common.models.auth",
-        "peekOfCode": "class BackgroundVerifyStatus(str, Enum):\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass User(Document):\n    name: Optional[str] = None\n    email: Optional[str] = None\n    phone: str\n    hashed_password: Optional[str] = None\n    profile_pic: Optional[str] = None",
-        "detail": "server.core.common.models.auth",
-        "documentation": {}
-    },
-    {
         "label": "User",
         "kind": 6,
         "importPath": "server.core.common.models.auth",
@@ -14708,24 +14804,6 @@
         "documentation": {}
     },
     {
-        "label": "AssetDetails",
-        "kind": 6,
-        "importPath": "server.core.common.models.auth",
-        "description": "server.core.common.models.auth",
-        "peekOfCode": "class AssetDetails(BaseModel):\n    asset_name: str\n    quantity: int\n    asset_id: str\n    issued_date: datetime\n    status: str       \n    deposit_amount: float  \nclass DeliveryPartner(Document):\n    user: Link[User]\n    partner: str ",
-        "detail": "server.core.common.models.auth",
-        "documentation": {}
-    },
-    {
-        "label": "DeliveryPartner",
-        "kind": 6,
-        "importPath": "server.core.common.models.auth",
-        "description": "server.core.common.models.auth",
-        "peekOfCode": "class DeliveryPartner(Document):\n    user: Link[User]\n    partner: str \n    city: str\n    current_loc: Optional[List[float]] = None\n    availability: Optional[bool] = True\n    battery: Optional[int] = 100\n    last_login: Optional[datetime] = None\n    vehicle_type: str\n    vehicle_number: str",
-        "detail": "server.core.common.models.auth",
-        "documentation": {}
-    },
-    {
         "label": "AccountType",
         "kind": 6,
         "importPath": "server.core.common.models.bank",
@@ -14739,7 +14817,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.bank",
         "description": "server.core.common.models.bank",
-        "peekOfCode": "class BankDetails(Document):    \n    account_holder_name: str\n    account_number: str\n    bank_name: str\n    branch_name: str\n    ifsc_code: str \n    account_type: AccountType = AccountType.SAVINGS\n    upi_id: str\n    is_verified: bool = False\n    verified_at: datetime | None = None",
+        "peekOfCode": "class BankDetails(Document):    \n    account_holder_name: str\n    account_number: str\n    bank_name: str\n    branch_name: str\n    ifsc_code: str \n    account_type: AccountType = AccountType.SAVINGS\n    upi_id: Optional[str] = None\n    is_verified: bool = False\n    verified_at: datetime | None = None",
         "detail": "server.core.common.models.bank",
         "documentation": {}
     },
@@ -14915,6 +14993,51 @@
         "documentation": {}
     },
     {
+        "label": "BackgroundVerifyStatus",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_partner",
+        "description": "server.core.common.models.delivery_partner",
+        "peekOfCode": "class BackgroundVerifyStatus(str, Enum):\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass KycStatus(str, Enum):\n    NOT_SUBMITTED = \"not_submitted\"\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass AssetDetails(BaseModel):",
+        "detail": "server.core.common.models.delivery_partner",
+        "documentation": {}
+    },
+    {
+        "label": "KycStatus",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_partner",
+        "description": "server.core.common.models.delivery_partner",
+        "peekOfCode": "class KycStatus(str, Enum):\n    NOT_SUBMITTED = \"not_submitted\"\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass AssetDetails(BaseModel):\n    asset_name: str\n    quantity: int\n    asset_id: str\n    issued_date: datetime",
+        "detail": "server.core.common.models.delivery_partner",
+        "documentation": {}
+    },
+    {
+        "label": "AssetDetails",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_partner",
+        "description": "server.core.common.models.delivery_partner",
+        "peekOfCode": "class AssetDetails(BaseModel):\n    asset_name: str\n    quantity: int\n    asset_id: str\n    issued_date: datetime\n    status: str\n    deposit_amount: float\nclass KycAddress(BaseModel):\n    address_line: str\n    city: str",
+        "detail": "server.core.common.models.delivery_partner",
+        "documentation": {}
+    },
+    {
+        "label": "KycAddress",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_partner",
+        "description": "server.core.common.models.delivery_partner",
+        "peekOfCode": "class KycAddress(BaseModel):\n    address_line: str\n    city: str\n    state: str\n    pincode: str\nclass DeliveryPartner(Document):\n    user: Link[User]\n    partner: str\n    city: str\n    current_loc: Optional[List[float]] = None",
+        "detail": "server.core.common.models.delivery_partner",
+        "documentation": {}
+    },
+    {
+        "label": "DeliveryPartner",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_partner",
+        "description": "server.core.common.models.delivery_partner",
+        "peekOfCode": "class DeliveryPartner(Document):\n    user: Link[User]\n    partner: str\n    city: str\n    current_loc: Optional[List[float]] = None\n    availability: Optional[bool] = True\n    battery: Optional[int] = 100\n    last_login: Optional[datetime] = None\n    vehicle_type: str\n    vehicle_number: str",
+        "detail": "server.core.common.models.delivery_partner",
+        "documentation": {}
+    },
+    {
         "label": "PaymentGateway",
         "kind": 6,
         "importPath": "server.core.common.models.globals",
@@ -15036,7 +15159,25 @@
         "kind": 6,
         "importPath": "server.core.common.models.globals",
         "description": "server.core.common.models.globals",
-        "peekOfCode": "class FirebaseConfig(BaseModel):\n    \"\"\"Firebase Admin SDK - used to mint custom auth tokens and to write/clean up\n    Realtime DB nodes for delivery offers + live tracking. Always an external\n    project, no ServerLocation toggle needed.\"\"\"\n    firebase_enabled: bool = False\n    firebase_service_account_json: Optional[str] = None  # Full JSON content of the service account key file\n    firebase_database_url: Optional[str] = None  # e.g. https://<project>-default-rtdb.<region>.firebasedatabase.app/\n    firebase_project_id: Optional[str] = None  # Optional, informational/validation only\nclass OTPConfig(BaseModel):\n    \"\"\"OTP / SMS Configuration - pick a provider and fill in only that provider's fields below,",
+        "peekOfCode": "class FirebaseConfig(BaseModel):\n    \"\"\"Firebase Admin SDK - used to mint custom auth tokens and to write/clean up\n    Realtime DB nodes for delivery offers + live tracking. Always an external\n    project, no ServerLocation toggle needed.\"\"\"\n    firebase_enabled: bool = False\n    firebase_service_account_json: Optional[str] = None  # Full JSON content of the service account key file\n    firebase_database_url: Optional[str] = None  # e.g. https://<project>-default-rtdb.<region>.firebasedatabase.app/\n    firebase_project_id: Optional[str] = None  # Optional, informational/validation only\nclass MapsConfig(BaseModel):\n    \"\"\"Google Maps - buyer-supplied key used for the delivery-partner offer map",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "MapsConfig",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class MapsConfig(BaseModel):\n    \"\"\"Google Maps - buyer-supplied key used for the delivery-partner offer map\n    (Maps JavaScript API, rendered client-side in a WebView) and for computing\n    the pickup->drop route/ETA (Compute Routes API) when an offer is broadcast.\n    A free no-billing \"Maps Demo Key\" (developers.google.com/maps/demo-key)\n    covers both during development; swapping to a production key later needs\n    no code changes, just a new value here.\"\"\"\n    google_maps_api_key: Optional[str] = None\nclass PayoutConfig(BaseModel):\n    \"\"\"RazorpayX Payouts - buyer-supplied, separate from the PaymentConfig",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "PayoutConfig",
+        "kind": 6,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "class PayoutConfig(BaseModel):\n    \"\"\"RazorpayX Payouts - buyer-supplied, separate from the PaymentConfig\n    Razorpay keys above (RazorpayX needs its own current account and API\n    keys, even if the buyer already uses regular Razorpay for collection).\n    Used to pay delivery partners once their KYC/bank details are verified.\"\"\"\n    razorpayx_key_id: Optional[str] = None\n    razorpayx_key_secret: Optional[str] = None\n    razorpayx_account_number: Optional[str] = None  # the RazorpayX current account payouts are drawn from\n    payout_threshold: float = 500.0  # minimum pending amount before a partner is paid\nclass OTPConfig(BaseModel):",
         "detail": "server.core.common.models.globals",
         "documentation": {}
     },
@@ -15099,7 +15240,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class PaymentMethod(str, Enum):\n    CASH = \"cash\"\n    ONLINE = \"online\"\n    WALLET = \"wallet\"\n    UPI = \"upi\"\n    CARD = \"card\"\nclass PaymentStatus(str, Enum):\n    PENDING = \"pending\"\n    PAID = \"paid\"\n    FAILED = \"failed\"",
+        "peekOfCode": "class PaymentMethod(str, Enum):\n    CASH = \"cash\"\n    ONLINE = \"online\"\n    WALLET = \"wallet\"\n    UPI = \"upi\"\n    CARD = \"card\"\n    BANK_TRANSFER = \"bank_transfer\"  # Delivery partner payouts (RazorpayX)\nclass PaymentStatus(str, Enum):\n    PENDING = \"pending\"\n    PAID = \"paid\"",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -15167,15 +15308,6 @@
         "documentation": {}
     },
     {
-        "label": "RestaurantOrder",
-        "kind": 6,
-        "importPath": "server.core.common.models.order",
-        "description": "server.core.common.models.order",
-        "peekOfCode": "class RestaurantOrder(Document): \n    restaurant: Link[Restaurant]\n    order: Link[Order]\n    status: OrderStatus = OrderStatus.PENDING\n    items: List[OrderItem] = Field(default_factory=list)\n    total_price: float = 0.0\n    delivery_partner: Optional[Link[DeliveryPartner]] = None\n    delivery_address: Optional[Address] = None\n    pickup_time: Optional[datetime] = None\n    otp: Optional[str] = None",
-        "detail": "server.core.common.models.order",
-        "documentation": {}
-    },
-    {
         "label": "TableReservation",
         "kind": 6,
         "importPath": "server.core.common.models.order",
@@ -15189,7 +15321,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class PaymentGateway(str, Enum):\n    RAZORPAY = \"razorpay\"\n    STRIPE = \"stripe\"\n    PAYPAL = \"paypal\"\n    MANUAL = \"manual\"\nclass TransactionType(str, Enum):\n    PAYMENT = \"payment\" # Money coming in\n    REFUND = \"refund\"   # Money going out\nclass PaymentTransaction(Document):\n    user: Link[User]",
+        "peekOfCode": "class PaymentGateway(str, Enum):\n    RAZORPAY = \"razorpay\"\n    RAZORPAYX = \"razorpayx\"  # Payouts to delivery partners - a separate product/credentials from RAZORPAY above.\n    STRIPE = \"stripe\"\n    PAYPAL = \"paypal\"\n    MANUAL = \"manual\"\nclass TransactionType(str, Enum):\n    PAYMENT = \"payment\" # Money coming in\n    REFUND = \"refund\"   # Money going out\n    PAYOUT = \"payout\"   # Money going out to a delivery partner",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -15198,7 +15330,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class TransactionType(str, Enum):\n    PAYMENT = \"payment\" # Money coming in\n    REFUND = \"refund\"   # Money going out\nclass PaymentTransaction(Document):\n    user: Link[User]\n    # Polymorphic relationship (Can link to Order OR TableReservation)\n    # We make them optional so one transaction belongs to one entity\n    order: Optional[Link[Order]] = None\n    reservation: Optional[Link[TableReservation]] = None\n    # Amount details",
+        "peekOfCode": "class TransactionType(str, Enum):\n    PAYMENT = \"payment\" # Money coming in\n    REFUND = \"refund\"   # Money going out\n    PAYOUT = \"payout\"   # Money going out to a delivery partner\nclass PaymentTransaction(Document):\n    user: Link[User]\n    # Polymorphic relationship (Can link to Order OR TableReservation OR a\n    # delivery partner payout). We make them optional so one transaction\n    # belongs to one entity.\n    order: Optional[Link[Order]] = None",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -15207,7 +15339,16 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class PaymentTransaction(Document):\n    user: Link[User]\n    # Polymorphic relationship (Can link to Order OR TableReservation)\n    # We make them optional so one transaction belongs to one entity\n    order: Optional[Link[Order]] = None\n    reservation: Optional[Link[TableReservation]] = None\n    # Amount details\n    amount: float\n    currency: str = \"INR\" # or USD, etc.\n    # Payment Processing details",
+        "peekOfCode": "class PaymentTransaction(Document):\n    user: Link[User]\n    # Polymorphic relationship (Can link to Order OR TableReservation OR a\n    # delivery partner payout). We make them optional so one transaction\n    # belongs to one entity.\n    order: Optional[Link[Order]] = None\n    reservation: Optional[Link[TableReservation]] = None\n    delivery_partner: Optional[Link[DeliveryPartner]] = None\n    # Which delivered RestaurantOrders this payout covers, so they're never\n    # counted again in a later payout run - see payout_service.py.",
+        "detail": "server.core.common.models.order",
+        "documentation": {}
+    },
+    {
+        "label": "RestaurantOrder",
+        "kind": 6,
+        "importPath": "server.core.common.models.order",
+        "description": "server.core.common.models.order",
+        "peekOfCode": "class RestaurantOrder(Document):\n    restaurant: Link[Restaurant]\n    order: Link[Order]\n    status: OrderStatus = OrderStatus.PENDING\n    items: List[OrderItem] = Field(default_factory=list)\n    total_price: float = 0.0\n    delivery_partner: Optional[Link[DeliveryPartner]] = None\n    delivery_address: Optional[Address] = None\n    pickup_time: Optional[datetime] = None\n    otp: Optional[str] = None",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -15558,7 +15699,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.delivery.routes",
         "description": "server.core.common.routes.delivery.routes",
-        "peekOfCode": "router = APIRouter()\nasync def _get_partner(user_id: PydanticObjectId):\n    return await DeliveryPartner.find_one(DeliveryPartner.user == DBRef(\"users\", user_id))\n@router.put('/status')\nasync def update_partner_status(\n    payload: PartnerStatusUpdatePayload,\n    request: Request,\n    user=Depends(require_role(Role.DELIVERY_PERSON, message=\"Only delivery partners can update their status.\")),\n):\n    partner = await _get_partner(user['id'])",
+        "peekOfCode": "router = APIRouter()\nasync def _get_partner(user_id: PydanticObjectId):\n    return await DeliveryPartner.find_one(DeliveryPartner.user == DBRef(\"users\", user_id))\n@router.get('/active-order')\nasync def get_active_order(\n    user=Depends(require_role(Role.DELIVERY_PERSON, message=\"Only delivery partners can view their active order.\")),\n):\n    \"\"\"The partner app calls this on every load instead of trusting any\n    locally-persisted state - a cached active order can silently drift from\n    server truth (reassigned, cancelled, reset by an admin), leaving the app",
         "detail": "server.core.common.routes.delivery.routes",
         "documentation": {}
     },
@@ -16593,7 +16734,7 @@
         "kind": 2,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "def process_delivery_assignment_task(restaurant_order_id: str, round_number: int = 0):\n    asyncio.run(_process_delivery_assignment(restaurant_order_id, round_number))\nasync def _process_delivery_assignment(restaurant_order_id: str, round_number: int):\n    from ..database import init_db\n    from ..common.models.globals import Config\n    from ..common.models.order import RestaurantOrder, OrderStatus\n    from .redis_service import get_redis_service\n    from . import geo_service\n    from . import firebase_service\n    import firebase_admin",
+        "peekOfCode": "def process_delivery_assignment_task(restaurant_order_id: str, round_number: int = 0):\n    asyncio.run(_process_delivery_assignment(restaurant_order_id, round_number))\nasync def _process_delivery_assignment(restaurant_order_id: str, round_number: int):\n    from ..database import init_db\n    from ..common.models.globals import Config\n    from ..common.models.order import Order, RestaurantOrder, OrderStatus\n    from .redis_service import get_redis_service\n    from . import geo_service\n    from . import firebase_service\n    from . import maps_service",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -16746,7 +16887,7 @@
         "kind": 6,
         "importPath": "server.core.services.geo_service",
         "description": "server.core.services.geo_service",
-        "peekOfCode": "class PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\nasync def set_status(redis: Redis, partner_id: str, status: PartnerStatus) -> None:\n    await redis.hset(STATUS_KEY, partner_id, status.value)\nasync def get_status(redis: Redis, partner_id: str) -> Optional[str]:\n    return await redis.hget(STATUS_KEY, partner_id)",
+        "peekOfCode": "class PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\n    await touch(redis, partner_id)\nasync def set_status(redis: Redis, partner_id: str, status: PartnerStatus) -> None:\n    await redis.hset(STATUS_KEY, partner_id, status.value)\nasync def get_status(redis: Redis, partner_id: str) -> Optional[str]:",
         "detail": "server.core.services.geo_service",
         "documentation": {}
     },
@@ -16755,7 +16896,7 @@
         "kind": 5,
         "importPath": "server.core.services.geo_service",
         "description": "server.core.services.geo_service",
-        "peekOfCode": "GEO_KEY = \"delivery:live:locations\"\nSTATUS_KEY = \"delivery:status\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\nasync def set_status(redis: Redis, partner_id: str, status: PartnerStatus) -> None:",
+        "peekOfCode": "GEO_KEY = \"delivery:live:locations\"\nSTATUS_KEY = \"delivery:status\"\nLAST_SEEN_KEY = \"delivery:last_seen\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:",
         "detail": "server.core.services.geo_service",
         "documentation": {}
     },
@@ -16764,7 +16905,16 @@
         "kind": 5,
         "importPath": "server.core.services.geo_service",
         "description": "server.core.services.geo_service",
-        "peekOfCode": "STATUS_KEY = \"delivery:status\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\nasync def set_status(redis: Redis, partner_id: str, status: PartnerStatus) -> None:\n    await redis.hset(STATUS_KEY, partner_id, status.value)",
+        "peekOfCode": "STATUS_KEY = \"delivery:status\"\nLAST_SEEN_KEY = \"delivery:last_seen\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))",
+        "detail": "server.core.services.geo_service",
+        "documentation": {}
+    },
+    {
+        "label": "LAST_SEEN_KEY",
+        "kind": 5,
+        "importPath": "server.core.services.geo_service",
+        "description": "server.core.services.geo_service",
+        "peekOfCode": "LAST_SEEN_KEY = \"delivery:last_seen\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\n    await touch(redis, partner_id)",
         "detail": "server.core.services.geo_service",
         "documentation": {}
     },
@@ -16773,7 +16923,16 @@
         "kind": 5,
         "importPath": "server.core.services.geo_service",
         "description": "server.core.services.geo_service",
-        "peekOfCode": "OFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\nasync def set_status(redis: Redis, partner_id: str, status: PartnerStatus) -> None:\n    await redis.hset(STATUS_KEY, partner_id, status.value)\nasync def get_status(redis: Redis, partner_id: str) -> Optional[str]:",
+        "peekOfCode": "OFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\n    await touch(redis, partner_id)\nasync def set_status(redis: Redis, partner_id: str, status: PartnerStatus) -> None:",
+        "detail": "server.core.services.geo_service",
+        "documentation": {}
+    },
+    {
+        "label": "STALE_AFTER_SECONDS",
+        "kind": 5,
+        "importPath": "server.core.services.geo_service",
+        "description": "server.core.services.geo_service",
+        "peekOfCode": "STALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\n    await touch(redis, partner_id)\nasync def set_status(redis: Redis, partner_id: str, status: PartnerStatus) -> None:\n    await redis.hset(STATUS_KEY, partner_id, status.value)",
         "detail": "server.core.services.geo_service",
         "documentation": {}
     },
@@ -16937,6 +17096,51 @@
         "description": "server.core.services.llm_service",
         "peekOfCode": "PROVIDER_BASE_URLS = {\n    LLMProvider.GROQ: \"https://api.groq.com/openai/v1\",\n    LLMProvider.OPENROUTER: \"https://openrouter.ai/api/v1\",\n    LLMProvider.GEMINI: \"https://generativelanguage.googleapis.com/v1beta/openai/\",\n    LLMProvider.OPENAI: \"https://api.openai.com/v1\",\n}\nclass LLMService(ABC):\n    \"\"\"Abstract base class for text/vision chat model providers.\"\"\"\n    @abstractmethod\n    def create_text_model(self) -> ChatOpenAI:",
         "detail": "server.core.services.llm_service",
+        "documentation": {}
+    },
+    {
+        "label": "RouteResult",
+        "kind": 6,
+        "importPath": "server.core.services.maps_service",
+        "description": "server.core.services.maps_service",
+        "peekOfCode": "class RouteResult(NamedTuple):\n    duration_seconds: float\n    distance_meters: float\n    encoded_polyline: str\nasync def get_route(\n    origin: tuple[float, float],\n    destination: tuple[float, float],\n    api_key: Optional[str],\n) -> Optional[RouteResult]:\n    \"\"\"origin/destination are (lat, lng) pairs.\"\"\"",
+        "detail": "server.core.services.maps_service",
+        "documentation": {}
+    },
+    {
+        "label": "haversine_km",
+        "kind": 2,
+        "importPath": "server.core.services.maps_service",
+        "description": "server.core.services.maps_service",
+        "peekOfCode": "def haversine_km(origin: tuple[float, float], destination: tuple[float, float]) -> float:\n    \"\"\"Straight-line distance in km - fallback when Compute Routes can't be reached.\"\"\"\n    lat1, lng1 = origin\n    lat2, lng2 = destination\n    r = 6371.0\n    p1, p2 = math.radians(lat1), math.radians(lat2)\n    dp = math.radians(lat2 - lat1)\n    dl = math.radians(lng2 - lng1)\n    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2\n    return 2 * r * math.asin(math.sqrt(a))",
+        "detail": "server.core.services.maps_service",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "server.core.services.maps_service",
+        "description": "server.core.services.maps_service",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nCOMPUTE_ROUTES_URL = \"https://routes.googleapis.com/directions/v2:computeRoutes\"\nclass RouteResult(NamedTuple):\n    duration_seconds: float\n    distance_meters: float\n    encoded_polyline: str\nasync def get_route(\n    origin: tuple[float, float],\n    destination: tuple[float, float],\n    api_key: Optional[str],",
+        "detail": "server.core.services.maps_service",
+        "documentation": {}
+    },
+    {
+        "label": "COMPUTE_ROUTES_URL",
+        "kind": 5,
+        "importPath": "server.core.services.maps_service",
+        "description": "server.core.services.maps_service",
+        "peekOfCode": "COMPUTE_ROUTES_URL = \"https://routes.googleapis.com/directions/v2:computeRoutes\"\nclass RouteResult(NamedTuple):\n    duration_seconds: float\n    distance_meters: float\n    encoded_polyline: str\nasync def get_route(\n    origin: tuple[float, float],\n    destination: tuple[float, float],\n    api_key: Optional[str],\n) -> Optional[RouteResult]:",
+        "detail": "server.core.services.maps_service",
+        "documentation": {}
+    },
+    {
+        "label": "AVERAGE_DELIVERY_SPEED_KMH",
+        "kind": 5,
+        "importPath": "server.core.services.maps_service",
+        "description": "server.core.services.maps_service",
+        "peekOfCode": "AVERAGE_DELIVERY_SPEED_KMH = 25.0  # rough urban average incl. stops/traffic, used only when Compute Routes is unavailable\ndef haversine_km(origin: tuple[float, float], destination: tuple[float, float]) -> float:\n    \"\"\"Straight-line distance in km - fallback when Compute Routes can't be reached.\"\"\"\n    lat1, lng1 = origin\n    lat2, lng2 = destination\n    r = 6371.0\n    p1, p2 = math.radians(lat1), math.radians(lat2)\n    dp = math.radians(lat2 - lat1)\n    dl = math.radians(lng2 - lng1)\n    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2",
+        "detail": "server.core.services.maps_service",
         "documentation": {}
     },
     {

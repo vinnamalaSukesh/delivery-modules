@@ -168,7 +168,7 @@ Roles referenced: `super_admin`, `admin`, `seller`, `store_manager`, `staff`, `c
 | `/orders/create-payment-order` | POST | Public *(no auth check present — appears to be a test endpoint)* |
 | `/orders/customer` | GET | Authenticated (any role) — own orders |
 | `/orders/customer/{order_id}` | GET | Authenticated (any role) — own orders |
-| `/orders/restaurant-order/{restaurant_order_id}/status` | PUT | seller, store_manager, staff, admin |
+| `/orders/{order_id}/status` | PUT | seller, store_manager, staff, admin |
 | `/orders/restaurant/{restaurant_id}` | GET | Authenticated (any role) *(no restaurant-ownership check present)* |
 | `/orders/verify-payment` | POST | Authenticated (any role) |
 

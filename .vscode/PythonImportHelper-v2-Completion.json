@@ -3740,14 +3740,6 @@
         "documentation": {}
     },
     {
-        "label": "PydanticObjectId",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
         "label": "init_beanie",
         "importPath": "beanie",
         "description": "beanie",
@@ -4549,14 +4541,6 @@
     },
     {
         "label": "ObjectId",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
         "importPath": "bson",
         "description": "bson",
         "isExtraImport": true,
@@ -6071,22 +6055,6 @@
     },
     {
         "label": "timedelta",
-        "importPath": "datetime",
-        "description": "datetime",
-        "isExtraImport": true,
-        "detail": "datetime",
-        "documentation": {}
-    },
-    {
-        "label": "timezone",
-        "importPath": "datetime",
-        "description": "datetime",
-        "isExtraImport": true,
-        "detail": "datetime",
-        "documentation": {}
-    },
-    {
-        "label": "datetime",
         "importPath": "datetime",
         "description": "datetime",
         "isExtraImport": true,
@@ -15446,7 +15414,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class OrderItem(BaseModel):\n    item: Link[MenuItem]\n    name: str\n    variant: Optional[str] = None\n    price: float\n    quantity: int\n    addons: List[AddonGroup] = Field(default_factory=list)\n    metadata: Dict[str, Any] = Field(default_factory=dict)\nclass Order(Document):\n    user: Link[User]",
+        "peekOfCode": "class OrderItem(BaseModel):\n    item: Link[MenuItem]\n    name: str\n    variant: Optional[str] = None\n    price: float\n    quantity: int\n    addons: List[AddonGroup] = Field(default_factory=list)\n    metadata: Dict[str, Any] = Field(default_factory=dict)\nclass Order(Document):\n    \"\"\"One order = one restaurant. A cart can only hold items from a single",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -15455,7 +15423,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class Order(Document):\n    user: Link[User]\n    items_price: float\n    tax_fee: float = 0.0\n    delivery_fee: float = 0.0\n    platform_fee: float = 0.0\n    coupons_discount: float = 0.0\n    coupon_code: Optional[str] = None\n    gift_card_discount: float = 0.0\n    wallet_amount_used: float = 0.0",
+        "peekOfCode": "class Order(Document):\n    \"\"\"One order = one restaurant. A cart can only hold items from a single\n    restaurant (enforced in POST /orders/create), so the order itself carries the\n    restaurant, line items, delivery assignment and fulfilment timeline.\"\"\"\n    user: Link[User]\n    restaurant: Link[Restaurant]\n    items: List[OrderItem] = Field(default_factory=list)\n    items_price: float\n    tax_fee: float = 0.0\n    delivery_fee: float = 0.0",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -15491,16 +15459,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class PaymentTransaction(Document):\n    user: Link[User]\n    # Polymorphic relationship (Can link to Order OR TableReservation OR a\n    # delivery partner payout). We make them optional so one transaction\n    # belongs to one entity.\n    order: Optional[Link[Order]] = None\n    reservation: Optional[Link[TableReservation]] = None\n    delivery_partner: Optional[Link[DeliveryPartner]] = None\n    # Which delivered RestaurantOrders this payout covers, so they're never\n    # counted again in a later payout run - see payout_service.py.",
-        "detail": "server.core.common.models.order",
-        "documentation": {}
-    },
-    {
-        "label": "RestaurantOrder",
-        "kind": 6,
-        "importPath": "server.core.common.models.order",
-        "description": "server.core.common.models.order",
-        "peekOfCode": "class RestaurantOrder(Document):\n    restaurant: Link[Restaurant]\n    order: Link[Order]\n    status: OrderStatus = OrderStatus.PENDING\n    items: List[OrderItem] = Field(default_factory=list)\n    total_price: float = 0.0\n    delivery_partner: Optional[Link[DeliveryPartner]] = None\n    delivery_address: Optional[Address] = None\n    pickup_time: Optional[datetime] = None\n    otp: Optional[str] = None",
+        "peekOfCode": "class PaymentTransaction(Document):\n    user: Link[User]\n    # Polymorphic relationship (Can link to Order OR TableReservation OR a\n    # delivery partner payout). We make them optional so one transaction\n    # belongs to one entity.\n    order: Optional[Link[Order]] = None\n    reservation: Optional[Link[TableReservation]] = None\n    delivery_partner: Optional[Link[DeliveryPartner]] = None\n    # Which delivered Orders this payout covers, so they're never\n    # counted again in a later payout run - see payout_service.py.",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -15509,7 +15468,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.review",
         "description": "server.core.common.models.review",
-        "peekOfCode": "class ReviewStatus(str, Enum):\n    PENDING = \"pending\"       # Waiting for automated profanity check\n    PUBLISHED = \"published\"   # Visible to everyone\n    HIDDEN = \"hidden\"         # Hidden by admin (spam/abusive)\nclass Review(Document):\n    user: Link[User]\n    restaurant: Link[Restaurant]\n    order: Link[RestaurantOrder] \n    rating: int = Field(ge=1, le=5) \n    delivery_rating: Optional[int] = Field(default=None, ge=1, le=5)",
+        "peekOfCode": "class ReviewStatus(str, Enum):\n    PENDING = \"pending\"       # Waiting for automated profanity check\n    PUBLISHED = \"published\"   # Visible to everyone\n    HIDDEN = \"hidden\"         # Hidden by admin (spam/abusive)\nclass Review(Document):\n    user: Link[User]\n    restaurant: Link[Restaurant]\n    order: Link[Order]\n    rating: int = Field(ge=1, le=5) \n    delivery_rating: Optional[int] = Field(default=None, ge=1, le=5)",
         "detail": "server.core.common.models.review",
         "documentation": {}
     },
@@ -15518,7 +15477,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.review",
         "description": "server.core.common.models.review",
-        "peekOfCode": "class Review(Document):\n    user: Link[User]\n    restaurant: Link[Restaurant]\n    order: Link[RestaurantOrder] \n    rating: int = Field(ge=1, le=5) \n    delivery_rating: Optional[int] = Field(default=None, ge=1, le=5)\n    text: Optional[str] = None \n    images: List[str] = Field(default_factory=list)\n    merchant_reply: Optional[str] = None\n    merchant_replied_at: Optional[datetime] = None",
+        "peekOfCode": "class Review(Document):\n    user: Link[User]\n    restaurant: Link[Restaurant]\n    order: Link[Order]\n    rating: int = Field(ge=1, le=5) \n    delivery_rating: Optional[int] = Field(default=None, ge=1, le=5)\n    text: Optional[str] = None \n    images: List[str] = Field(default_factory=list)\n    merchant_reply: Optional[str] = None\n    merchant_replied_at: Optional[datetime] = None",
         "detail": "server.core.common.models.review",
         "documentation": {}
     },
@@ -15752,7 +15711,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.cart.update_routes",
         "description": "server.core.common.routes.cart.update_routes",
-        "peekOfCode": "router = APIRouter()\n@router.put(\"/{cart_type}/add\")\nasync def add_to_cart(cart_type: CartType, item: UpdateToCartItemSchema, user = Depends(getCurrentUserId)):\n    if not user or not user.get(\"id\"):\n        return UnauthorizedError(\"Authentication required\")\n    cart = await Cart.find_one({\"user\": DBRef(\"users\", PydanticObjectId(user[\"id\"])), \"type\": cart_type})\n    current_user = await User.get(PydanticObjectId(user[\"id\"]))\n    if not cart:\n        cart = await Cart(user=current_user, type=cart_type, items=[]).insert()\n    restaurant = await Restaurant.get(PydanticObjectId(item.store))",
+        "peekOfCode": "router = APIRouter()\n@router.put(\"/{cart_type}/add\")\nasync def add_to_cart(\n    cart_type: CartType,\n    item: UpdateToCartItemSchema,\n    replace_cart: bool = False,\n    user = Depends(getCurrentUserId),\n):\n    if not user or not user.get(\"id\"):\n        return UnauthorizedError(\"Authentication required\")",
         "detail": "server.core.common.routes.cart.update_routes",
         "documentation": {}
     },
@@ -15905,7 +15864,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.orders.get_routes",
         "description": "server.core.common.routes.orders.get_routes",
-        "peekOfCode": "router = APIRouter()\n@router.get(\"/customer\")\nasync def get_orders(user: User = Depends(getCurrentUserId), limit: int = Query(10, ge=0), offset: int = Query(0, ge=0)):\n    if not user:\n        return UnauthorizedError('User not authenticated')\n    orders = await Order.find(Order.user == DBRef('users', PydanticObjectId(user['id']))).limit(limit).skip(offset).to_list()\n    restaurant_orders = await RestaurantOrder.find(In(RestaurantOrder.order, [DBRef('orders', PydanticObjectId(order.id)) for order in orders])).to_list()\n    reservations = await TableReservation.find(TableReservation.user == DBRef('users', PydanticObjectId(user['id']))).to_list()\n    return { \"orders\": orders,\"sub_orders\": restaurant_orders,  \"reservations\": reservations }\n@router.get(\"/customer/{order_id}\")",
+        "peekOfCode": "router = APIRouter()\n@router.get(\"/customer\")\nasync def get_orders(user: User = Depends(getCurrentUserId), limit: int = Query(10, ge=0), offset: int = Query(0, ge=0)):\n    if not user:\n        return UnauthorizedError('User not authenticated')\n    orders = await Order.find(Order.user == DBRef('users', PydanticObjectId(user['id']))).limit(limit).skip(offset).to_list()\n    reservations = await TableReservation.find(TableReservation.user == DBRef('users', PydanticObjectId(user['id']))).to_list()\n    return { \"orders\": orders, \"reservations\": reservations }\n@router.get(\"/customer/{order_id}\")\nasync def get_order_details(order_id: str, user: User = Depends(getCurrentUserId)):",
         "detail": "server.core.common.routes.orders.get_routes",
         "documentation": {}
     },
@@ -15941,16 +15900,16 @@
         "kind": 5,
         "importPath": "server.core.common.routes.orders.update_routes",
         "description": "server.core.common.routes.orders.update_routes",
-        "peekOfCode": "PRICE_TOLERANCE = 0.01\nasync def mark_order_paid(order: Order, order_id: str, transaction_id: str):\n    \"\"\"Shared by the client-driven /verify-payment route and the Razorpay webhook.\"\"\"\n    order.payment_status = PaymentStatus.PAID\n    order.transaction_id = transaction_id\n    order.status = OrderStatus.PENDING\n    order.updated_at = datetime.now(timezone.utc)\n    await order.save()\n    restaurant_orders = await RestaurantOrder.find(\n        RestaurantOrder.order == DBRef('orders', PydanticObjectId(order_id))",
+        "peekOfCode": "PRICE_TOLERANCE = 0.01\nasync def mark_order_paid(order: Order, order_id: str, transaction_id: str):\n    \"\"\"Shared by the client-driven /verify-payment route and the Razorpay webhook.\"\"\"\n    order.payment_status = PaymentStatus.PAID\n    order.transaction_id = transaction_id\n    order.status = OrderStatus.PENDING\n    order.updated_at = datetime.now(timezone.utc)\n    await order.save()\n    # Send payment confirmation email in the background\n    try:",
         "detail": "server.core.common.routes.orders.update_routes",
         "documentation": {}
     },
     {
-        "label": "RESTAURANT_ORDER_TRANSITIONS",
+        "label": "ORDER_TRANSITIONS",
         "kind": 5,
         "importPath": "server.core.common.routes.orders.update_routes",
         "description": "server.core.common.routes.orders.update_routes",
-        "peekOfCode": "RESTAURANT_ORDER_TRANSITIONS = {\n    OrderStatus.PENDING: {OrderStatus.ACCEPTED, OrderStatus.REJECTED},\n    OrderStatus.ACCEPTED: {OrderStatus.PREPARING, OrderStatus.CANCELLED},\n    OrderStatus.PREPARING: {OrderStatus.READY_FOR_PICKUP, OrderStatus.CANCELLED},\n    # Take-away orders are picked up by the customer directly from the restaurant.\n    OrderStatus.READY_FOR_PICKUP: {OrderStatus.DELIVERED},\n}\nclass OrderStatusUpdate(BaseModel):\n    status: OrderStatus\ndef _matches(a: float, b: float) -> bool:",
+        "peekOfCode": "ORDER_TRANSITIONS = {\n    OrderStatus.PENDING: {OrderStatus.ACCEPTED, OrderStatus.REJECTED},\n    OrderStatus.ACCEPTED: {OrderStatus.PREPARING, OrderStatus.CANCELLED},\n    OrderStatus.PREPARING: {OrderStatus.READY_FOR_PICKUP, OrderStatus.CANCELLED},\n    # Take-away orders are picked up by the customer directly from the restaurant.\n    OrderStatus.READY_FOR_PICKUP: {OrderStatus.DELIVERED},\n}\nclass OrderStatusUpdate(BaseModel):\n    status: OrderStatus\ndef _matches(a: float, b: float) -> bool:",
         "detail": "server.core.common.routes.orders.update_routes",
         "documentation": {}
     },
@@ -15959,7 +15918,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.reviews.get_routes",
         "description": "server.core.common.routes.reviews.get_routes",
-        "peekOfCode": "router = APIRouter(prefix=\"/reviews\", tags=[\"reviews\"])\n@router.get('/order/{order_id}')\nasync def get_review_for_order(order_id: str, user: dict = Depends(getCurrentUserId)):\n    review = await Review.find_one(Review.order == DBRef(\"restaurant_orders\", PydanticObjectId(order_id)))\n    return review\n@router.get('/restaurant/{restaurant_id}')\nasync def get_reviews(restaurant_id: str, user: dict = Depends(getCurrentUserId), offset: int = 0, limit: int = 10):\n    reviews = await Review.find(Review.restaurant == DBRef(\"restaurants\", PydanticObjectId(restaurant_id))).skip(offset).limit(limit).to_list()\n    return reviews\n@router.get('/menu-item/{menu_item_id}')",
+        "peekOfCode": "router = APIRouter(prefix=\"/reviews\", tags=[\"reviews\"])\n@router.get('/order/{order_id}')\nasync def get_review_for_order(order_id: str, user: dict = Depends(getCurrentUserId)):\n    review = await Review.find_one(Review.order == DBRef(\"orders\", PydanticObjectId(order_id)))\n    return review\n@router.get('/restaurant/{restaurant_id}')\nasync def get_reviews(restaurant_id: str, user: dict = Depends(getCurrentUserId), offset: int = 0, limit: int = 10):\n    reviews = await Review.find(Review.restaurant == DBRef(\"restaurants\", PydanticObjectId(restaurant_id))).skip(offset).limit(limit).to_list()\n    return reviews\n@router.get('/menu-item/{menu_item_id}')",
         "detail": "server.core.common.routes.reviews.get_routes",
         "documentation": {}
     },
@@ -15968,7 +15927,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.reviews.update_routes",
         "description": "server.core.common.routes.reviews.update_routes",
-        "peekOfCode": "router = APIRouter(prefix=\"/reviews\", tags=[\"reviews\"])\n@router.post('/create')\nasync def create_review(payload: CreateReviewSchema, user: dict = Depends(getCurrentUserId)):\n    if not user:\n        return UnauthorizedError(\"User must be logged in to submit a review\")\n    sub_order = await RestaurantOrder.get(PydanticObjectId(payload.order))\n    if not sub_order:\n        return NotFoundError(\"Order not found\")\n    parent_order = await Order.get(sub_order.order.ref.id)\n    if not parent_order or str(parent_order.user.ref.id) != str(user[\"id\"]):",
+        "peekOfCode": "router = APIRouter(prefix=\"/reviews\", tags=[\"reviews\"])\n@router.post('/create')\nasync def create_review(payload: CreateReviewSchema, user: dict = Depends(getCurrentUserId)):\n    if not user:\n        return UnauthorizedError(\"User must be logged in to submit a review\")\n    order = await Order.get(PydanticObjectId(payload.order))\n    if not order:\n        return NotFoundError(\"Order not found\")\n    if str(order.user.ref.id) != str(user[\"id\"]):\n        return UnauthorizedError(\"User can only review their own orders\")",
         "detail": "server.core.common.routes.reviews.update_routes",
         "documentation": {}
     },
@@ -16904,7 +16863,7 @@
         "kind": 2,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "def process_delivery_assignment_task(restaurant_order_id: str, round_number: int = 0):\n    asyncio.run(_process_delivery_assignment(restaurant_order_id, round_number))\nasync def _process_delivery_assignment(restaurant_order_id: str, round_number: int):\n    from ..database import init_db\n    from ..common.models.globals import Config\n    from ..common.models.order import Order, RestaurantOrder, OrderStatus\n    from .redis_service import get_redis_service\n    from . import geo_service\n    from . import firebase_service\n    from . import maps_service",
+        "peekOfCode": "def process_delivery_assignment_task(order_id: str, round_number: int = 0):\n    asyncio.run(_process_delivery_assignment(order_id, round_number))\nasync def _process_delivery_assignment(order_id: str, round_number: int):\n    from ..database import init_db\n    from ..common.models.globals import Config\n    from ..common.models.order import Order, OrderStatus\n    from .redis_service import get_redis_service\n    from . import geo_service\n    from . import firebase_service\n    from . import maps_service",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -17129,7 +17088,7 @@
         "kind": 5,
         "importPath": "server.core.services.firebase_service",
         "description": "server.core.services.firebase_service",
-        "peekOfCode": "logger = logging.getLogger(__name__)\ndef _ref(app, path: str):\n    return firebase_db.reference(path, app=app)\nasync def mint_custom_token(app, uid: str, claims: Optional[dict] = None) -> Optional[str]:\n    if app is None:\n        logger.warning(\"Firebase not configured - cannot mint custom token\")\n        return None\n    token = await run_in_threadpool(firebase_auth.create_custom_token, uid, claims, app=app)\n    return token.decode() if isinstance(token, bytes) else token\nasync def write_offer(app, partner_id: str, restaurant_order_id: str, payload: dict) -> None:",
+        "peekOfCode": "logger = logging.getLogger(__name__)\ndef _ref(app, path: str):\n    return firebase_db.reference(path, app=app)\nasync def mint_custom_token(app, uid: str, claims: Optional[dict] = None) -> Optional[str]:\n    if app is None:\n        logger.warning(\"Firebase not configured - cannot mint custom token\")\n        return None\n    token = await run_in_threadpool(firebase_auth.create_custom_token, uid, claims, app=app)\n    return token.decode() if isinstance(token, bytes) else token\nasync def write_offer(app, partner_id: str, order_id: str, payload: dict) -> None:",
         "detail": "server.core.services.firebase_service",
         "documentation": {}
     },
@@ -17147,7 +17106,7 @@
         "kind": 5,
         "importPath": "server.core.services.geo_service",
         "description": "server.core.services.geo_service",
-        "peekOfCode": "GEO_KEY = \"delivery:live:locations\"\nSTATUS_KEY = \"delivery:status\"\nLAST_SEEN_KEY = \"delivery:last_seen\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:",
+        "peekOfCode": "GEO_KEY = \"delivery:live:locations\"\nSTATUS_KEY = \"delivery:status\"\nLAST_SEEN_KEY = \"delivery:last_seen\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:",
         "detail": "server.core.services.geo_service",
         "documentation": {}
     },
@@ -17156,7 +17115,7 @@
         "kind": 5,
         "importPath": "server.core.services.geo_service",
         "description": "server.core.services.geo_service",
-        "peekOfCode": "STATUS_KEY = \"delivery:status\"\nLAST_SEEN_KEY = \"delivery:last_seen\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))",
+        "peekOfCode": "STATUS_KEY = \"delivery:status\"\nLAST_SEEN_KEY = \"delivery:last_seen\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))",
         "detail": "server.core.services.geo_service",
         "documentation": {}
     },
@@ -17165,7 +17124,7 @@
         "kind": 5,
         "importPath": "server.core.services.geo_service",
         "description": "server.core.services.geo_service",
-        "peekOfCode": "LAST_SEEN_KEY = \"delivery:last_seen\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\n    await touch(redis, partner_id)",
+        "peekOfCode": "LAST_SEEN_KEY = \"delivery:last_seen\"\nOFFER_SET_KEY_FMT = \"delivery:offer:{order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\n    await touch(redis, partner_id)",
         "detail": "server.core.services.geo_service",
         "documentation": {}
     },
@@ -17174,7 +17133,7 @@
         "kind": 5,
         "importPath": "server.core.services.geo_service",
         "description": "server.core.services.geo_service",
-        "peekOfCode": "OFFER_SET_KEY_FMT = \"delivery:offer:{restaurant_order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\n    await touch(redis, partner_id)\nasync def set_status(redis: Redis, partner_id: str, status: PartnerStatus) -> None:",
+        "peekOfCode": "OFFER_SET_KEY_FMT = \"delivery:offer:{order_id}\"\nSTALE_AFTER_SECONDS = 90\nclass PartnerStatus(str, Enum):\n    ONLINE = \"online\"\n    OFFLINE = \"offline\"\n    BUSY = \"busy\"\nasync def ping_location(redis: Redis, partner_id: str, lng: float, lat: float) -> None:\n    await redis.geoadd(GEO_KEY, (lng, lat, partner_id))\n    await touch(redis, partner_id)\nasync def set_status(redis: Redis, partner_id: str, status: PartnerStatus) -> None:",
         "detail": "server.core.services.geo_service",
         "documentation": {}
     },
@@ -17392,24 +17351,6 @@
         "description": "server.core.services.maps_service",
         "peekOfCode": "AVERAGE_DELIVERY_SPEED_KMH = 25.0  # rough urban average incl. stops/traffic, used only when Compute Routes is unavailable\ndef haversine_km(origin: tuple[float, float], destination: tuple[float, float]) -> float:\n    \"\"\"Straight-line distance in km - fallback when Compute Routes can't be reached.\"\"\"\n    lat1, lng1 = origin\n    lat2, lng2 = destination\n    r = 6371.0\n    p1, p2 = math.radians(lat1), math.radians(lat2)\n    dp = math.radians(lat2 - lat1)\n    dl = math.radians(lng2 - lng1)\n    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2",
         "detail": "server.core.services.maps_service",
-        "documentation": {}
-    },
-    {
-        "label": "TERMINAL_NEGATIVE_STATUSES",
-        "kind": 5,
-        "importPath": "server.core.services.order_status",
-        "description": "server.core.services.order_status",
-        "peekOfCode": "TERMINAL_NEGATIVE_STATUSES = {\n    OrderStatus.REJECTED, OrderStatus.CANCELLED, OrderStatus.REFUNDED, OrderStatus.FAILED,\n}\n# Used to derive the parent Order's overall status from its sub-orders: the\n# least-progressed still-active sub-order status wins.\nORDER_STATUS_PROGRESSION = [\n    OrderStatus.AWAITING_PAYMENT, OrderStatus.PENDING, OrderStatus.ACCEPTED,\n    OrderStatus.PREPARING, OrderStatus.READY_FOR_PICKUP, OrderStatus.DRIVER_ASSIGNED,\n    OrderStatus.OUT_FOR_DELIVERY, OrderStatus.DELIVERED,\n]",
-        "detail": "server.core.services.order_status",
-        "documentation": {}
-    },
-    {
-        "label": "ORDER_STATUS_PROGRESSION",
-        "kind": 5,
-        "importPath": "server.core.services.order_status",
-        "description": "server.core.services.order_status",
-        "peekOfCode": "ORDER_STATUS_PROGRESSION = [\n    OrderStatus.AWAITING_PAYMENT, OrderStatus.PENDING, OrderStatus.ACCEPTED,\n    OrderStatus.PREPARING, OrderStatus.READY_FOR_PICKUP, OrderStatus.DRIVER_ASSIGNED,\n    OrderStatus.OUT_FOR_DELIVERY, OrderStatus.DELIVERED,\n]\nasync def sync_parent_order_status(order_id: PydanticObjectId):\n    \"\"\"Recompute the parent Order's status from its RestaurantOrder sub-orders.\n    A sub-order that was individually rejected/cancelled shouldn't block the\n    rest of a multi-restaurant cart from progressing, so it's excluded from\n    the aggregate; if every sub-order ends up rejected/cancelled, the whole",
-        "detail": "server.core.services.order_status",
         "documentation": {}
     },
     {
@@ -17642,7 +17583,7 @@
         "kind": 5,
         "importPath": "server.core.database",
         "description": "server.core.database",
-        "peekOfCode": "logger = getLogger(__name__)\nclient = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, RestaurantOrder, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog\n        ]\nasync def init_db():\n    try:",
+        "peekOfCode": "logger = getLogger(__name__)\nclient = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog\n        ]\nasync def init_db():\n    try:",
         "detail": "server.core.database",
         "documentation": {}
     },
@@ -17651,7 +17592,7 @@
         "kind": 5,
         "importPath": "server.core.database",
         "description": "server.core.database",
-        "peekOfCode": "client = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, RestaurantOrder, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog\n        ]\nasync def init_db():\n    try:\n        client = AsyncMongoClient(",
+        "peekOfCode": "client = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog\n        ]\nasync def init_db():\n    try:\n        client = AsyncMongoClient(",
         "detail": "server.core.database",
         "documentation": {}
     },
@@ -17660,7 +17601,7 @@
         "kind": 5,
         "importPath": "server.core.database",
         "description": "server.core.database",
-        "peekOfCode": "MODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, RestaurantOrder, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog\n        ]\nasync def init_db():\n    try:\n        client = AsyncMongoClient(\n            settings.database_url,",
+        "peekOfCode": "MODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog\n        ]\nasync def init_db():\n    try:\n        client = AsyncMongoClient(\n            settings.database_url,",
         "detail": "server.core.database",
         "documentation": {}
     },

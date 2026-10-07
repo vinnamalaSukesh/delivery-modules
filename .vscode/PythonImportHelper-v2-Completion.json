@@ -1943,6 +1943,22 @@
         "documentation": {}
     },
     {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
         "label": "List",
         "importPath": "typing",
         "description": "typing",
@@ -2200,6 +2216,30 @@
     },
     {
         "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -3556,15 +3596,7 @@
         "documentation": {}
     },
     {
-        "label": "Document",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Link",
+        "label": "PydanticObjectId",
         "importPath": "beanie",
         "description": "beanie",
         "isExtraImport": true,
@@ -3581,6 +3613,30 @@
     },
     {
         "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
         "importPath": "beanie",
         "description": "beanie",
         "isExtraImport": true,
@@ -4116,6 +4172,22 @@
         "documentation": {}
     },
     {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
         "label": "tool",
         "importPath": "langchain.tools",
         "description": "langchain.tools",
@@ -4369,6 +4441,14 @@
         "description": "langgraph.types",
         "isExtraImport": true,
         "detail": "langgraph.types",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
         "documentation": {}
     },
     {
@@ -4886,6 +4966,30 @@
     },
     {
         "label": "Body",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -5798,15 +5902,7 @@
         "documentation": {}
     },
     {
-        "label": "timezone",
-        "importPath": "datetime",
-        "description": "datetime",
-        "isExtraImport": true,
-        "detail": "datetime",
-        "documentation": {}
-    },
-    {
-        "label": "datetime",
+        "label": "timedelta",
         "importPath": "datetime",
         "description": "datetime",
         "isExtraImport": true,
@@ -5846,6 +5942,14 @@
         "documentation": {}
     },
     {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
         "label": "datetime",
         "importPath": "datetime",
         "description": "datetime",
@@ -5871,6 +5975,54 @@
     },
     {
         "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
         "importPath": "datetime",
         "description": "datetime",
         "isExtraImport": true,
@@ -15697,6 +15849,24 @@
     {
         "label": "router",
         "kind": 5,
+        "importPath": "server.core.common.routes.dashboard.routes",
+        "description": "server.core.common.routes.dashboard.routes",
+        "peekOfCode": "router = APIRouter(prefix=\"/dashboard\")\nDays = Query(7, ge=1, le=90)\ndef _names(restaurants: List[svc.RestaurantLite]) -> Dict[str, svc.RestaurantLite]:\n    return {str(r.id): r for r in restaurants}\nasync def _partner_leaderboard(rows: List[dict], limit: int = 5) -> List[dict]:\n    top = rows[:limit]\n    if not top:\n        return []\n    partners = await DeliveryPartner.find({\"_id\": {\"$in\": [r[\"_id\"] for r in top]}}, fetch_links=True).to_list()\n    by_id = {str(p.id): p for p in partners}",
+        "detail": "server.core.common.routes.dashboard.routes",
+        "documentation": {}
+    },
+    {
+        "label": "Days",
+        "kind": 5,
+        "importPath": "server.core.common.routes.dashboard.routes",
+        "description": "server.core.common.routes.dashboard.routes",
+        "peekOfCode": "Days = Query(7, ge=1, le=90)\ndef _names(restaurants: List[svc.RestaurantLite]) -> Dict[str, svc.RestaurantLite]:\n    return {str(r.id): r for r in restaurants}\nasync def _partner_leaderboard(rows: List[dict], limit: int = 5) -> List[dict]:\n    top = rows[:limit]\n    if not top:\n        return []\n    partners = await DeliveryPartner.find({\"_id\": {\"$in\": [r[\"_id\"] for r in top]}}, fetch_links=True).to_list()\n    by_id = {str(p.id): p for p in partners}\n    result = []",
+        "detail": "server.core.common.routes.dashboard.routes",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
         "importPath": "server.core.common.routes.delivery.routes",
         "description": "server.core.common.routes.delivery.routes",
         "peekOfCode": "router = APIRouter()\nasync def _get_partner(user_id: PydanticObjectId):\n    return await DeliveryPartner.find_one(DeliveryPartner.user == DBRef(\"users\", user_id))\n@router.get('/active-order')\nasync def get_active_order(\n    user=Depends(require_role(Role.DELIVERY_PERSON, message=\"Only delivery partners can view their active order.\")),\n):\n    \"\"\"The partner app calls this on every load instead of trusting any\n    locally-persisted state - a cached active order can silently drift from\n    server truth (reassigned, cancelled, reset by an admin), leaving the app",
@@ -15924,7 +16094,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "delivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nrouter.include_router(delivery_router)\nfrom .global_catalog.routes import router as global_catalog_router\nrouter.include_router(global_catalog_router)\nfrom .search.get_routes import router as search_router\nrouter.include_router(search_router)\nrouter.include_router(auth_router)\nrouter.include_router(admin_router)\nfrom .coupons.get_routes import router as coupons_get_router",
+        "peekOfCode": "delivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nrouter.include_router(delivery_router)\nfrom .global_catalog.routes import router as global_catalog_router\nrouter.include_router(global_catalog_router)\nfrom .search.get_routes import router as search_router\nrouter.include_router(search_router)\nrouter.include_router(auth_router)\nrouter.include_router(admin_router)\nfrom .dashboard.routes import router as dashboard_router",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -16817,6 +16987,87 @@
         "description": "server.core.services.celery_worker",
         "peekOfCode": "celery_app.conf.timezone = 'UTC'\n@celery_app.task(name=\"core.services.celery_worker.update_user_coupon_assignments\")\ndef update_user_coupon_assignments():\n    try:\n        loop = asyncio.get_event_loop()\n    except RuntimeError:\n        loop = asyncio.new_event_loop()\n        asyncio.set_event_loop(loop)\n    return loop.run_until_complete(run_update_logic())\nasync def run_update_logic():",
         "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "RestaurantLite",
+        "kind": 6,
+        "importPath": "server.core.services.dashboard",
+        "description": "server.core.services.dashboard",
+        "peekOfCode": "class RestaurantLite(BaseModel):\n    id: PydanticObjectId = Field(alias=\"_id\")\n    name: str\n    status: Optional[str] = None\n    h3_index: Optional[str] = None\n    is_open: Optional[bool] = None\n    rating: Optional[float] = 0.0\n    review_count: Optional[int] = 0\n    commission_rate: Optional[float] = 0.0\n    city: Optional[str] = None",
+        "detail": "server.core.services.dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "restaurant_leaderboard",
+        "kind": 2,
+        "importPath": "server.core.services.dashboard",
+        "description": "server.core.services.dashboard",
+        "peekOfCode": "def restaurant_leaderboard(by_restaurant: List[dict], names: Dict[str, RestaurantLite], limit: int = 5) -> List[dict]:\n    board = []\n    for row in by_restaurant[:limit]:\n        info = names.get(str(row[\"_id\"]))\n        board.append({\n            \"restaurant_id\": str(row[\"_id\"]),\n            \"name\": info.name if info else \"Unknown\",\n            \"orders\": row[\"orders\"],\n            \"delivered\": row[\"delivered\"],\n            \"revenue\": round(row[\"revenue\"], 2),",
+        "detail": "server.core.services.dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "commission_earned",
+        "kind": 2,
+        "importPath": "server.core.services.dashboard",
+        "description": "server.core.services.dashboard",
+        "peekOfCode": "def commission_earned(by_restaurant: List[dict], names: Dict[str, RestaurantLite]) -> float:\n    total = 0.0\n    for row in by_restaurant:\n        info = names.get(str(row[\"_id\"]))\n        rate = (info.commission_rate or 0.0) if info else 0.0\n        total += row[\"revenue\"] * rate / 100\n    return round(total, 2)\ndef recent_orders(rows: List[dict], names: Dict[str, RestaurantLite]) -> List[dict]:\n    result = []\n    for row in rows:",
+        "detail": "server.core.services.dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "recent_orders",
+        "kind": 2,
+        "importPath": "server.core.services.dashboard",
+        "description": "server.core.services.dashboard",
+        "peekOfCode": "def recent_orders(rows: List[dict], names: Dict[str, RestaurantLite]) -> List[dict]:\n    result = []\n    for row in rows:\n        info = names.get(str(row.get(\"restaurant\")))\n        result.append({\n            \"id\": str(row[\"_id\"]),\n            \"restaurant\": info.name if info else \"Unknown\",\n            \"status\": row[\"status\"],\n            \"total\": round(row.get(\"total_price\", 0.0), 2),\n            \"items\": row.get(\"item_count\", 0),",
+        "detail": "server.core.services.dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "restaurant_status_counts",
+        "kind": 2,
+        "importPath": "server.core.services.dashboard",
+        "description": "server.core.services.dashboard",
+        "peekOfCode": "def restaurant_status_counts(restaurants: List[RestaurantLite]) -> Dict[str, int]:\n    counts: Dict[str, int] = {}\n    for r in restaurants:\n        counts[r.status or \"unknown\"] = counts.get(r.status or \"unknown\", 0) + 1\n    return counts",
+        "detail": "server.core.services.dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "NOT_PLACED",
+        "kind": 5,
+        "importPath": "server.core.services.dashboard",
+        "description": "server.core.services.dashboard",
+        "peekOfCode": "NOT_PLACED = [OrderStatus.AWAITING_PAYMENT.value]\nLOST = [OrderStatus.REJECTED.value, OrderStatus.CANCELLED.value, OrderStatus.FAILED.value, OrderStatus.REFUNDED.value]\nACTIVE = [\n    OrderStatus.PENDING.value, OrderStatus.ACCEPTED.value, OrderStatus.PREPARING.value,\n    OrderStatus.READY_FOR_PICKUP.value, OrderStatus.DRIVER_ASSIGNED.value, OrderStatus.OUT_FOR_DELIVERY.value,\n]\nDELIVERED = OrderStatus.DELIVERED.value\nclass RestaurantLite(BaseModel):\n    id: PydanticObjectId = Field(alias=\"_id\")\n    name: str",
+        "detail": "server.core.services.dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "LOST",
+        "kind": 5,
+        "importPath": "server.core.services.dashboard",
+        "description": "server.core.services.dashboard",
+        "peekOfCode": "LOST = [OrderStatus.REJECTED.value, OrderStatus.CANCELLED.value, OrderStatus.FAILED.value, OrderStatus.REFUNDED.value]\nACTIVE = [\n    OrderStatus.PENDING.value, OrderStatus.ACCEPTED.value, OrderStatus.PREPARING.value,\n    OrderStatus.READY_FOR_PICKUP.value, OrderStatus.DRIVER_ASSIGNED.value, OrderStatus.OUT_FOR_DELIVERY.value,\n]\nDELIVERED = OrderStatus.DELIVERED.value\nclass RestaurantLite(BaseModel):\n    id: PydanticObjectId = Field(alias=\"_id\")\n    name: str\n    status: Optional[str] = None",
+        "detail": "server.core.services.dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "ACTIVE",
+        "kind": 5,
+        "importPath": "server.core.services.dashboard",
+        "description": "server.core.services.dashboard",
+        "peekOfCode": "ACTIVE = [\n    OrderStatus.PENDING.value, OrderStatus.ACCEPTED.value, OrderStatus.PREPARING.value,\n    OrderStatus.READY_FOR_PICKUP.value, OrderStatus.DRIVER_ASSIGNED.value, OrderStatus.OUT_FOR_DELIVERY.value,\n]\nDELIVERED = OrderStatus.DELIVERED.value\nclass RestaurantLite(BaseModel):\n    id: PydanticObjectId = Field(alias=\"_id\")\n    name: str\n    status: Optional[str] = None\n    h3_index: Optional[str] = None",
+        "detail": "server.core.services.dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "DELIVERED",
+        "kind": 5,
+        "importPath": "server.core.services.dashboard",
+        "description": "server.core.services.dashboard",
+        "peekOfCode": "DELIVERED = OrderStatus.DELIVERED.value\nclass RestaurantLite(BaseModel):\n    id: PydanticObjectId = Field(alias=\"_id\")\n    name: str\n    status: Optional[str] = None\n    h3_index: Optional[str] = None\n    is_open: Optional[bool] = None\n    rating: Optional[float] = 0.0\n    review_count: Optional[int] = 0\n    commission_rate: Optional[float] = 0.0",
+        "detail": "server.core.services.dashboard",
         "documentation": {}
     },
     {

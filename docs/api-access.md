@@ -10,7 +10,8 @@ Roles referenced: `super_admin`, `admin`, `seller`, `store_manager`, `staff`, `c
 |---|---|---|
 | `/address/` | GET | Authenticated (any role) — returns caller's own addresses |
 | `/address/` | POST | Authenticated (any role) |
-| `/address/{id}` | PUT | Authenticated (any role) — owner only |
+| `/address/{id}` | PUT | Authenticated (any role) — owner only. Saves the edit as a **new** address (new id) and soft-deletes the old one, so past orders keep their original address |
+| `/address/{id}` | DELETE | Authenticated (any role) — owner only. Soft delete |
 
 ## Admin (`/admin`)
 

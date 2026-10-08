@@ -1895,7 +1895,31 @@
         "documentation": {}
     },
     {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
         "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -2072,6 +2096,22 @@
     },
     {
         "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -2288,6 +2328,22 @@
     },
     {
         "label": "NamedTuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -3204,14 +3260,6 @@
         "documentation": {}
     },
     {
-        "label": "Document",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
         "label": "Link",
         "importPath": "beanie",
         "description": "beanie",
@@ -3229,126 +3277,6 @@
     },
     {
         "label": "PydanticObjectId",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Document",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Link",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Document",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Link",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Document",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Link",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "PydanticObjectId",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Document",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Link",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Document",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Link",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Document",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Link",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Document",
-        "importPath": "beanie",
-        "description": "beanie",
-        "isExtraImport": true,
-        "detail": "beanie",
-        "documentation": {}
-    },
-    {
-        "label": "Link",
         "importPath": "beanie",
         "description": "beanie",
         "isExtraImport": true,
@@ -3420,7 +3348,167 @@
         "documentation": {}
     },
     {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
         "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
         "importPath": "beanie",
         "description": "beanie",
         "isExtraImport": true,
@@ -3493,6 +3581,14 @@
     },
     {
         "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Link",
         "importPath": "beanie",
         "description": "beanie",
         "isExtraImport": true,
@@ -3629,6 +3725,22 @@
     },
     {
         "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
         "importPath": "beanie",
         "description": "beanie",
         "isExtraImport": true,
@@ -4052,6 +4164,22 @@
         "documentation": {}
     },
     {
+        "label": "field_validator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
         "label": "BaseModel",
         "importPath": "pydantic",
         "description": "pydantic",
@@ -4460,6 +4588,22 @@
         "documentation": {}
     },
     {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
         "label": "DBRef",
         "importPath": "bson",
         "description": "bson",
@@ -4636,6 +4780,14 @@
         "documentation": {}
     },
     {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
         "label": "DBRef",
         "importPath": "bson",
         "description": "bson",
@@ -4734,6 +4886,30 @@
     },
     {
         "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -4990,6 +5166,30 @@
     },
     {
         "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -5798,6 +5998,38 @@
         "documentation": {}
     },
     {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
         "label": "datetime",
         "importPath": "datetime",
         "description": "datetime",
@@ -5958,6 +6190,30 @@
         "documentation": {}
     },
     {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
         "label": "datetime",
         "importPath": "datetime",
         "description": "datetime",
@@ -6055,6 +6311,22 @@
     },
     {
         "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
         "importPath": "datetime",
         "description": "datetime",
         "isExtraImport": true,
@@ -6156,6 +6428,14 @@
         "importPath": "h3",
         "description": "h3",
         "detail": "h3",
+        "documentation": {}
+    },
+    {
+        "label": "ContextVar",
+        "importPath": "contextvars",
+        "description": "contextvars",
+        "isExtraImport": true,
+        "detail": "contextvars",
         "documentation": {}
     },
     {
@@ -6272,6 +6552,15 @@
         "documentation": {}
     },
     {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
         "label": "Address",
         "importPath": "core.common.models.address",
         "description": "core.common.models.address",
@@ -6311,15 +6600,6 @@
         "importPath": "stripe",
         "description": "stripe",
         "detail": "stripe",
-        "documentation": {}
-    },
-    {
-        "label": "asyncio",
-        "kind": 6,
-        "isExtraImport": true,
-        "importPath": "asyncio",
-        "description": "asyncio",
-        "detail": "asyncio",
         "documentation": {}
     },
     {
@@ -14874,7 +15154,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.address",
         "description": "server.core.common.models.address",
-        "peekOfCode": "class Address(Document):\n    full_address: str\n    landmark: str\n    city: str\n    state: str\n    pincode: str\n    location: list[float]\n    user: Link[User]\n    is_default: bool = False\n    class Settings:",
+        "peekOfCode": "class Address(SoftDeleteDocument):\n    full_address: str\n    landmark: str\n    city: str\n    state: str\n    pincode: str\n    location: list[float]\n    user: Link[User]\n    is_default: bool = False\n    class Settings:",
         "detail": "server.core.common.models.address",
         "documentation": {}
     },
@@ -14919,7 +15199,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.auth",
         "description": "server.core.common.models.auth",
-        "peekOfCode": "class Region(Document):\n    name: str\n    code: str\n    h3_indices: List[str]\n    resolution: int = Field(default=7, ge=0, le=15)\n    admins: List[str] = []\n    is_active: bool = True\n    created_at: datetime\n    updated_at: datetime\n    class Settings:",
+        "peekOfCode": "class Region(Document):\n    name: str\n    code: str\n    description: str = \"\"  # shown to riders at signup, e.g. \"Colaba, Worli, Dadar\"\n    h3_indices: List[str]\n    resolution: int = Field(default=7, ge=0, le=15)\n    admins: List[str] = []\n    is_active: bool = True\n    created_at: datetime\n    updated_at: datetime",
         "detail": "server.core.common.models.auth",
         "documentation": {}
     },
@@ -15027,7 +15307,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.coupons",
         "description": "server.core.common.models.coupons",
-        "peekOfCode": "class CouponType(str, Enum):\n    RESTAURANT_SPECIFIC = \"RESTAURANT_SPECIFIC\"\n    REGION_SPECIFIC = \"REGION_SPECIFIC\"\n    CATEGORY_SPECIFIC = \"CATEGORY_SPECIFIC\"\n    USER_SPECIFIC = \"USER_SPECIFIC\"\n    ITEM_SPECIFIC = \"ITEM_SPECIFIC\"\nclass Coupon(Document):\n    code: str\n    type: CouponType\n    discount_type: DiscountType",
+        "peekOfCode": "class CouponType(str, Enum):\n    RESTAURANT_SPECIFIC = \"RESTAURANT_SPECIFIC\"\n    REGION_SPECIFIC = \"REGION_SPECIFIC\"\n    CATEGORY_SPECIFIC = \"CATEGORY_SPECIFIC\"\n    USER_SPECIFIC = \"USER_SPECIFIC\"\n    ITEM_SPECIFIC = \"ITEM_SPECIFIC\"\nclass Coupon(SoftDeleteDocument):\n    code: str\n    type: CouponType\n    discount_type: DiscountType",
         "detail": "server.core.common.models.coupons",
         "documentation": {}
     },
@@ -15036,7 +15316,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.coupons",
         "description": "server.core.common.models.coupons",
-        "peekOfCode": "class Coupon(Document):\n    code: str\n    type: CouponType\n    discount_type: DiscountType\n    discount_value: float\n    min_order_value: float\n    max_discount_amount: Optional[float] = None\n    start_date: datetime\n    end_date: datetime\n    usage_limit_per_user: int ",
+        "peekOfCode": "class Coupon(SoftDeleteDocument):\n    code: str\n    type: CouponType\n    discount_type: DiscountType\n    discount_value: float\n    min_order_value: float\n    max_discount_amount: Optional[float] = None\n    start_date: datetime\n    end_date: datetime\n    usage_limit_per_user: int ",
         "detail": "server.core.common.models.coupons",
         "documentation": {}
     },
@@ -15117,7 +15397,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.delivery_partner",
         "description": "server.core.common.models.delivery_partner",
-        "peekOfCode": "class BackgroundVerifyStatus(str, Enum):\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass KycStatus(str, Enum):\n    NOT_SUBMITTED = \"not_submitted\"\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass AssetDetails(BaseModel):",
+        "peekOfCode": "class BackgroundVerifyStatus(str, Enum):\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass KycStatus(str, Enum):\n    NOT_SUBMITTED = \"not_submitted\"\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass OnboardingStatus(str, Enum):",
         "detail": "server.core.common.models.delivery_partner",
         "documentation": {}
     },
@@ -15126,7 +15406,34 @@
         "kind": 6,
         "importPath": "server.core.common.models.delivery_partner",
         "description": "server.core.common.models.delivery_partner",
-        "peekOfCode": "class KycStatus(str, Enum):\n    NOT_SUBMITTED = \"not_submitted\"\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass AssetDetails(BaseModel):\n    asset_name: str\n    quantity: int\n    asset_id: str\n    issued_date: datetime",
+        "peekOfCode": "class KycStatus(str, Enum):\n    NOT_SUBMITTED = \"not_submitted\"\n    PENDING = \"pending\"\n    VERIFIED = \"verified\"\n    REJECTED = \"rejected\"\nclass OnboardingStatus(str, Enum):\n    PENDING_DETAILS = \"pending_details\"\n    SUBMITTED = \"submitted\"\n    UNDER_REVIEW = \"under_review\"\n    APPROVED = \"approved\"",
+        "detail": "server.core.common.models.delivery_partner",
+        "documentation": {}
+    },
+    {
+        "label": "OnboardingStatus",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_partner",
+        "description": "server.core.common.models.delivery_partner",
+        "peekOfCode": "class OnboardingStatus(str, Enum):\n    PENDING_DETAILS = \"pending_details\"\n    SUBMITTED = \"submitted\"\n    UNDER_REVIEW = \"under_review\"\n    APPROVED = \"approved\"\n    REJECTED = \"rejected\"\n    RESUBMISSION_REQUIRED = \"resubmission_required\"\n    SUSPENDED = \"suspended\"\nclass EmergencyContact(BaseModel):\n    name: str",
+        "detail": "server.core.common.models.delivery_partner",
+        "documentation": {}
+    },
+    {
+        "label": "EmergencyContact",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_partner",
+        "description": "server.core.common.models.delivery_partner",
+        "peekOfCode": "class EmergencyContact(BaseModel):\n    name: str\n    phone: str\n    relation: Optional[str] = None\nclass PayoutAccountStatus(str, Enum):\n    NOT_CREATED = \"not_created\"\n    CREATED = \"created\"\n    FAILED = \"failed\"\nclass AssetDetails(BaseModel):\n    asset_name: str",
+        "detail": "server.core.common.models.delivery_partner",
+        "documentation": {}
+    },
+    {
+        "label": "PayoutAccountStatus",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_partner",
+        "description": "server.core.common.models.delivery_partner",
+        "peekOfCode": "class PayoutAccountStatus(str, Enum):\n    NOT_CREATED = \"not_created\"\n    CREATED = \"created\"\n    FAILED = \"failed\"\nclass AssetDetails(BaseModel):\n    asset_name: str\n    quantity: int\n    asset_id: str\n    issued_date: datetime\n    status: str",
         "detail": "server.core.common.models.delivery_partner",
         "documentation": {}
     },
@@ -15153,7 +15460,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.delivery_partner",
         "description": "server.core.common.models.delivery_partner",
-        "peekOfCode": "class DeliveryPartner(Document):\n    user: Link[User]\n    partner: str\n    city: str\n    current_loc: Optional[List[float]] = None\n    availability: Optional[bool] = True\n    battery: Optional[int] = 100\n    last_login: Optional[datetime] = None\n    vehicle_type: str\n    vehicle_number: str",
+        "peekOfCode": "class DeliveryPartner(Document):\n    user: Link[User]\n    partner: str\n    city: str\n    current_loc: Optional[List[float]] = None\n    availability: Optional[bool] = True\n    battery: Optional[int] = 100\n    last_login: Optional[datetime] = None\n    vehicle_type: str\n    vehicle_number: Optional[str] = None",
         "detail": "server.core.common.models.delivery_partner",
         "documentation": {}
     },
@@ -15333,7 +15640,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.globals",
         "description": "server.core.common.models.globals",
-        "peekOfCode": "class CatalogType(str, Enum):\n    FOOD = \"food\"\n    GROCERY = \"grocery\"\n    PHARMACY = \"pharmacy\"\nclass GlobalCatalog(Document):\n    name : str\n    description : Optional[str] = \"\"\n    category: Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False",
+        "peekOfCode": "class CatalogType(str, Enum):\n    FOOD = \"food\"\n    GROCERY = \"grocery\"\n    PHARMACY = \"pharmacy\"\nclass GlobalCatalog(SoftDeleteDocument):\n    name : str\n    description : Optional[str] = \"\"\n    category: Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False",
         "detail": "server.core.common.models.globals",
         "documentation": {}
     },
@@ -15342,7 +15649,25 @@
         "kind": 6,
         "importPath": "server.core.common.models.globals",
         "description": "server.core.common.models.globals",
-        "peekOfCode": "class GlobalCatalog(Document):\n    name : str\n    description : Optional[str] = \"\"\n    category: Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False\n    spice_level : SpiceLevel = SpiceLevel.NONE\n    images : Optional[List[str]] = []\n    tax_rate : float = 0.0\n    type: CatalogType = CatalogType.FOOD",
+        "peekOfCode": "class GlobalCatalog(SoftDeleteDocument):\n    name : str\n    description : Optional[str] = \"\"\n    category: Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False\n    spice_level : SpiceLevel = SpiceLevel.NONE\n    images : Optional[List[str]] = []\n    tax_rate : float = 0.0\n    type: CatalogType = CatalogType.FOOD",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "DEV_CONFIG_ID",
+        "kind": 5,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "DEV_CONFIG_ID = \"global_config\"\nPROD_CONFIG_ID = \"global_config_prod\"\nclass PaymentGateway(str, Enum):\n    RAZORPAY = \"razorpay\"\n    STRIPE = \"stripe\"\n    PAYPAL = \"paypal\"\nclass ServerLocation(str, Enum):\n    DOCKER = \"docker\"\n    EXTERNAL = \"external\"\nclass CloudProvider(str, Enum):",
+        "detail": "server.core.common.models.globals",
+        "documentation": {}
+    },
+    {
+        "label": "PROD_CONFIG_ID",
+        "kind": 5,
+        "importPath": "server.core.common.models.globals",
+        "description": "server.core.common.models.globals",
+        "peekOfCode": "PROD_CONFIG_ID = \"global_config_prod\"\nclass PaymentGateway(str, Enum):\n    RAZORPAY = \"razorpay\"\n    STRIPE = \"stripe\"\n    PAYPAL = \"paypal\"\nclass ServerLocation(str, Enum):\n    DOCKER = \"docker\"\n    EXTERNAL = \"external\"\nclass CloudProvider(str, Enum):\n    AWS_S3 = \"aws_s3\"",
         "detail": "server.core.common.models.globals",
         "documentation": {}
     },
@@ -15387,7 +15712,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class OrderFor(str, Enum):\n    FOOD = \"food\"\n    GROCERY = \"grocery\"\n    PHARMACY = \"pharmacy\"\nclass StatusUpdate(BaseModel):\n    status: OrderStatus\n    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))\nclass Address(BaseModel):\n    full_address: str\n    landmark: Optional[str] = None",
+        "peekOfCode": "class OrderFor(str, Enum):\n    FOOD = \"food\"\n    GROCERY = \"grocery\"\n    PHARMACY = \"pharmacy\"\nclass StatusUpdate(BaseModel):\n    status: OrderStatus\n    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))\nclass OrderItem(BaseModel):\n    item: Link[MenuItem]\n    name: str",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -15396,16 +15721,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.order",
         "description": "server.core.common.models.order",
-        "peekOfCode": "class StatusUpdate(BaseModel):\n    status: OrderStatus\n    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))\nclass Address(BaseModel):\n    full_address: str\n    landmark: Optional[str] = None\n    city: str\n    state: str\n    pincode: str\n    location: Optional[List[float]] = None",
-        "detail": "server.core.common.models.order",
-        "documentation": {}
-    },
-    {
-        "label": "Address",
-        "kind": 6,
-        "importPath": "server.core.common.models.order",
-        "description": "server.core.common.models.order",
-        "peekOfCode": "class Address(BaseModel):\n    full_address: str\n    landmark: Optional[str] = None\n    city: str\n    state: str\n    pincode: str\n    location: Optional[List[float]] = None\nclass OrderItem(BaseModel):\n    item: Link[MenuItem]\n    name: str",
+        "peekOfCode": "class StatusUpdate(BaseModel):\n    status: OrderStatus\n    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))\nclass OrderItem(BaseModel):\n    item: Link[MenuItem]\n    name: str\n    variant: Optional[str] = None\n    price: float\n    quantity: int\n    addons: List[AddonGroup] = Field(default_factory=list)",
         "detail": "server.core.common.models.order",
         "documentation": {}
     },
@@ -15491,11 +15807,20 @@
         "documentation": {}
     },
     {
+        "label": "SoftDeleteDocument",
+        "kind": 6,
+        "importPath": "server.core.common.models.soft_delete",
+        "description": "server.core.common.models.soft_delete",
+        "peekOfCode": "class SoftDeleteDocument(Document):\n    \"\"\"Base for documents that must never be hard-deleted.\n    Other documents point at these (an order links its address and menu items, reviews\n    link menu items, ...), so deleting one for real would break that history. Instead\n    `soft_delete()` flags the row, and the query helpers below hide flagged rows by default.\n    - find / find_many / find_one / find_all skip deleted rows. Pass `include_deleted=True`\n      to see them (e.g. to restore one, or to check a unique value is really free).\n    - `get()` is NOT filtered: Beanie resolves `Link`s through `get()`, and an order has to\n      keep showing the address / menu item it was placed with after that was deleted. Where\n      a deleted row must not be usable, call `get_active()` instead.",
+        "detail": "server.core.common.models.soft_delete",
+        "documentation": {}
+    },
+    {
         "label": "StoreType",
         "kind": 6,
         "importPath": "server.core.common.models.staff",
         "description": "server.core.common.models.staff",
-        "peekOfCode": "class StoreType(str, Enum):\n    RESTAURANT = \"restaurant\"\n    GROCERY_STORE = \"grocery_store\"\n    MEDICINE_STORE = \"medicine_store\"\nclass StaffRoles(Document): #This model handles staff roles for restaurants, grocery stores, and medicine stores\n    store_id: PydanticObjectId\n    store_type: StoreType\n    user: Link[User]\n    role: Role\n    pin_hash: Optional[str] = None",
+        "peekOfCode": "class StoreType(str, Enum):\n    RESTAURANT = \"restaurant\"\n    GROCERY_STORE = \"grocery_store\"\n    MEDICINE_STORE = \"medicine_store\"\nclass StaffRoles(SoftDeleteDocument): #This model handles staff roles for restaurants, grocery stores, and medicine stores\n    store_id: PydanticObjectId\n    store_type: StoreType\n    user: Link[User]\n    role: Role\n    pin_hash: Optional[str] = None",
         "detail": "server.core.common.models.staff",
         "documentation": {}
     },
@@ -15504,7 +15829,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.staff",
         "description": "server.core.common.models.staff",
-        "peekOfCode": "class StaffRoles(Document): #This model handles staff roles for restaurants, grocery stores, and medicine stores\n    store_id: PydanticObjectId\n    store_type: StoreType\n    user: Link[User]\n    role: Role\n    pin_hash: Optional[str] = None\n    blocked: Optional[bool] = False\n    failed_attempts: Optional[int] = 0\n    class Settings:\n        name = \"staff_roles\"",
+        "peekOfCode": "class StaffRoles(SoftDeleteDocument): #This model handles staff roles for restaurants, grocery stores, and medicine stores\n    store_id: PydanticObjectId\n    store_type: StoreType\n    user: Link[User]\n    role: Role\n    pin_hash: Optional[str] = None\n    blocked: Optional[bool] = False\n    failed_attempts: Optional[int] = 0\n    class Settings:\n        name = \"staff_roles\"",
         "detail": "server.core.common.models.staff",
         "documentation": {}
     },
@@ -15583,9 +15908,45 @@
     {
         "label": "router",
         "kind": 5,
+        "importPath": "server.core.common.routes.admin.delivery_kyc_routes",
+        "description": "server.core.common.routes.admin.delivery_kyc_routes",
+        "peekOfCode": "router = APIRouter()\nS = OnboardingStatus\nREVIEWABLE = {S.SUBMITTED, S.UNDER_REVIEW}\nreviewer = require_role(Role.ADMIN, Role.SUPER_ADMIN, message=\"Only admins can review delivery partners.\")\ndef _is_super(user: dict) -> bool:\n    return Role.SUPER_ADMIN in (user.get(\"roles\") or [])\nasync def _load(partner_id: str, user: dict):\n    \"\"\"(partner, error_response) - 404 for an unknown id, 401 for another region's partner.\"\"\"\n    if not ObjectId.is_valid(partner_id):\n        return None, NotFoundError(\"Delivery partner not found.\")",
+        "detail": "server.core.common.routes.admin.delivery_kyc_routes",
+        "documentation": {}
+    },
+    {
+        "label": "S",
+        "kind": 5,
+        "importPath": "server.core.common.routes.admin.delivery_kyc_routes",
+        "description": "server.core.common.routes.admin.delivery_kyc_routes",
+        "peekOfCode": "S = OnboardingStatus\nREVIEWABLE = {S.SUBMITTED, S.UNDER_REVIEW}\nreviewer = require_role(Role.ADMIN, Role.SUPER_ADMIN, message=\"Only admins can review delivery partners.\")\ndef _is_super(user: dict) -> bool:\n    return Role.SUPER_ADMIN in (user.get(\"roles\") or [])\nasync def _load(partner_id: str, user: dict):\n    \"\"\"(partner, error_response) - 404 for an unknown id, 401 for another region's partner.\"\"\"\n    if not ObjectId.is_valid(partner_id):\n        return None, NotFoundError(\"Delivery partner not found.\")\n    partner = await DeliveryPartner.get(partner_id)",
+        "detail": "server.core.common.routes.admin.delivery_kyc_routes",
+        "documentation": {}
+    },
+    {
+        "label": "REVIEWABLE",
+        "kind": 5,
+        "importPath": "server.core.common.routes.admin.delivery_kyc_routes",
+        "description": "server.core.common.routes.admin.delivery_kyc_routes",
+        "peekOfCode": "REVIEWABLE = {S.SUBMITTED, S.UNDER_REVIEW}\nreviewer = require_role(Role.ADMIN, Role.SUPER_ADMIN, message=\"Only admins can review delivery partners.\")\ndef _is_super(user: dict) -> bool:\n    return Role.SUPER_ADMIN in (user.get(\"roles\") or [])\nasync def _load(partner_id: str, user: dict):\n    \"\"\"(partner, error_response) - 404 for an unknown id, 401 for another region's partner.\"\"\"\n    if not ObjectId.is_valid(partner_id):\n        return None, NotFoundError(\"Delivery partner not found.\")\n    partner = await DeliveryPartner.get(partner_id)\n    if not partner:",
+        "detail": "server.core.common.routes.admin.delivery_kyc_routes",
+        "documentation": {}
+    },
+    {
+        "label": "reviewer",
+        "kind": 5,
+        "importPath": "server.core.common.routes.admin.delivery_kyc_routes",
+        "description": "server.core.common.routes.admin.delivery_kyc_routes",
+        "peekOfCode": "reviewer = require_role(Role.ADMIN, Role.SUPER_ADMIN, message=\"Only admins can review delivery partners.\")\ndef _is_super(user: dict) -> bool:\n    return Role.SUPER_ADMIN in (user.get(\"roles\") or [])\nasync def _load(partner_id: str, user: dict):\n    \"\"\"(partner, error_response) - 404 for an unknown id, 401 for another region's partner.\"\"\"\n    if not ObjectId.is_valid(partner_id):\n        return None, NotFoundError(\"Delivery partner not found.\")\n    partner = await DeliveryPartner.get(partner_id)\n    if not partner:\n        return None, NotFoundError(\"Delivery partner not found.\")",
+        "detail": "server.core.common.routes.admin.delivery_kyc_routes",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
         "importPath": "server.core.common.routes.admin.get_routes",
         "description": "server.core.common.routes.admin.get_routes",
-        "peekOfCode": "router = APIRouter()\n@router.get('/admins')\nasync def get_admins():\n    admins = await User.find_many(In(User.roles, ['admin'])).to_list()\n    admin_list = [{\"id\": str(admin.id), \"name\": admin.name, \"phone\": admin.phone, \"email\": admin.email} for admin in admins]\n    return admin_list\n@router.get('/regions')\nasync def get_regions():\n    regions = await Region.find_all().to_list()\n    region_list = [{\"id\": str(region.id), \"name\": region.name, \"code\": region.code, \"h3_indices\": region.h3_indices, \"resolution\": region.resolution, \"admins\": region.admins, \"is_active\": region.is_active} for region in regions]",
+        "peekOfCode": "router = APIRouter()\n@router.get('/admins')\nasync def get_admins():\n    admins = await User.find_many(In(User.roles, ['admin'])).to_list()\n    admin_list = [{\"id\": str(admin.id), \"name\": admin.name, \"phone\": admin.phone, \"email\": admin.email} for admin in admins]\n    return admin_list\n@router.get('/regions')\nasync def get_regions():\n    regions = await Region.find_all().to_list()\n    region_list = [{\"id\": str(region.id), \"name\": region.name, \"code\": region.code, \"description\": region.description, \"h3_indices\": region.h3_indices, \"resolution\": region.resolution, \"admins\": region.admins, \"is_active\": region.is_active} for region in regions]",
         "detail": "server.core.common.routes.admin.get_routes",
         "documentation": {}
     },
@@ -15826,9 +16187,18 @@
     {
         "label": "router",
         "kind": 5,
+        "importPath": "server.core.common.routes.delivery.onboarding_routes",
+        "description": "server.core.common.routes.delivery.onboarding_routes",
+        "peekOfCode": "router = APIRouter()\ndef _mask(value: str | None) -> str | None:\n    return None if not value else \"*\" * max(len(value) - 4, 0) + value[-4:]\nasync def _partner_for(user) -> DeliveryPartner | None:\n    return await DeliveryPartner.find_one(DeliveryPartner.user == DBRef(\"users\", user['id']))\nasync def _serialize(partner: DeliveryPartner) -> dict:\n    bank = partner.bank_details\n    # Freshly loaded partners hold a Link; one that just had a bank record assigned holds the document itself.\n    if isinstance(bank, Link):\n        bank = await BankDetails.get(bank.ref.id)",
+        "detail": "server.core.common.routes.delivery.onboarding_routes",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
         "importPath": "server.core.common.routes.delivery.routes",
         "description": "server.core.common.routes.delivery.routes",
-        "peekOfCode": "router = APIRouter()\nasync def _get_partner(user_id: PydanticObjectId):\n    return await DeliveryPartner.find_one(DeliveryPartner.user == DBRef(\"users\", user_id))\n@router.get('/active-order')\nasync def get_active_order(\n    user=Depends(require_role(Role.DELIVERY_PERSON, message=\"Only delivery partners can view their active order.\")),\n):\n    \"\"\"The partner app calls this on every load instead of trusting any\n    locally-persisted state - a cached active order can silently drift from\n    server truth (reassigned, cancelled, reset by an admin), leaving the app",
+        "peekOfCode": "router = APIRouter()\nasync def _get_partner(user_id: PydanticObjectId):\n    \"\"\"The partner's profile, for order operations. Pending, rejected and suspended\n    partners can log in and use the onboarding routes, but never get past here.\"\"\"\n    partner = await DeliveryPartner.find_one(DeliveryPartner.user == DBRef(\"users\", user_id))\n    if partner and partner.onboarding_status != OnboardingStatus.APPROVED:\n        raise HTTPException(\n            status_code=403,\n            detail=f\"Your account is {partner.onboarding_status.value.replace('_', ' ')}. Orders are available once it is approved.\",\n        )",
         "detail": "server.core.common.routes.delivery.routes",
         "documentation": {}
     },
@@ -15864,7 +16234,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.orders.get_routes",
         "description": "server.core.common.routes.orders.get_routes",
-        "peekOfCode": "router = APIRouter()\n@router.get(\"/customer\")\nasync def get_orders(user: User = Depends(getCurrentUserId), limit: int = Query(10, ge=0), offset: int = Query(0, ge=0)):\n    if not user:\n        return UnauthorizedError('User not authenticated')\n    orders = await Order.find(Order.user == DBRef('users', PydanticObjectId(user['id']))).limit(limit).skip(offset).to_list()\n    reservations = await TableReservation.find(TableReservation.user == DBRef('users', PydanticObjectId(user['id']))).to_list()\n    return { \"orders\": orders, \"reservations\": reservations }\n@router.get(\"/customer/{order_id}\")\nasync def get_order_details(order_id: str, user: User = Depends(getCurrentUserId)):",
+        "peekOfCode": "router = APIRouter()\nasync def _expand_addresses(orders: List[Order]) -> None:\n    \"\"\"Orders hold their delivery address by id; resolve it so responses carry the\n    address details (works for soft-deleted addresses too - they're never removed).\"\"\"\n    await asyncio.gather(*(order.load_delivery_address() for order in orders))\n@router.get(\"/customer\")\nasync def get_orders(user: User = Depends(getCurrentUserId), limit: int = Query(10, ge=0), offset: int = Query(0, ge=0)):\n    if not user:\n        return UnauthorizedError('User not authenticated')\n    orders = await Order.find(Order.user == DBRef('users', PydanticObjectId(user['id']))).limit(limit).skip(offset).to_list()",
         "detail": "server.core.common.routes.orders.get_routes",
         "documentation": {}
     },
@@ -16008,7 +16378,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "auth_router = APIRouter(prefix='/auth', tags=['Authentication'])\nauth_router.include_router(auth_update_router)\nauth_router.include_router(auth_get_router)\nauth_router.include_router(auth_delivery_router)\nfrom .admin.create_update_routes import router as admin_update_router\nfrom .admin.get_routes import router as admin_get_router\nadmin_router = APIRouter(prefix='/admin', tags=['Admin Operations'])\nadmin_router.include_router(admin_update_router)\nadmin_router.include_router(admin_get_router)\nfrom .config.get_routes import router as config_get_router",
+        "peekOfCode": "auth_router = APIRouter(prefix='/auth', tags=['Authentication'])\nauth_router.include_router(auth_update_router)\nauth_router.include_router(auth_get_router)\nauth_router.include_router(auth_delivery_router)\nfrom .admin.create_update_routes import router as admin_update_router\nfrom .admin.get_routes import router as admin_get_router\nfrom .admin.delivery_kyc_routes import router as admin_delivery_kyc_router\nadmin_router = APIRouter(prefix='/admin', tags=['Admin Operations'])\nadmin_router.include_router(admin_update_router)\nadmin_router.include_router(admin_get_router)",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -16017,7 +16387,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "admin_router = APIRouter(prefix='/admin', tags=['Admin Operations'])\nadmin_router.include_router(admin_update_router)\nadmin_router.include_router(admin_get_router)\nfrom .config.get_routes import router as config_get_router\nfrom .config.update import router as config_update_router\nrouter.include_router(config_get_router)\nrouter.include_router(config_update_router)\nfrom .test_routes import router as test_router\nrouter.include_router(test_router)\nfrom .cart.get_routes import router as cart_get_router",
+        "peekOfCode": "admin_router = APIRouter(prefix='/admin', tags=['Admin Operations'])\nadmin_router.include_router(admin_update_router)\nadmin_router.include_router(admin_get_router)\nadmin_router.include_router(admin_delivery_kyc_router)\nfrom .config.get_routes import router as config_get_router\nfrom .config.update import router as config_update_router\nrouter.include_router(config_get_router)\nrouter.include_router(config_update_router)\nfrom .test_routes import router as test_router\nrouter.include_router(test_router)",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -16044,7 +16414,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "address_router = APIRouter(prefix='/address', tags=['Address Operations'])\naddress_router.include_router(address_get_router)\naddress_router.include_router(address_update_router)\nrouter.include_router(address_router)\nfrom .delivery.routes import router as delivery_ops_router\ndelivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nrouter.include_router(delivery_router)\nfrom .global_catalog.routes import router as global_catalog_router\nrouter.include_router(global_catalog_router)",
+        "peekOfCode": "address_router = APIRouter(prefix='/address', tags=['Address Operations'])\naddress_router.include_router(address_get_router)\naddress_router.include_router(address_update_router)\nrouter.include_router(address_router)\nfrom .delivery.routes import router as delivery_ops_router\ndelivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nfrom .delivery.onboarding_routes import router as delivery_onboarding_router\ndelivery_router.include_router(delivery_onboarding_router)\nrouter.include_router(delivery_router)",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -16053,7 +16423,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "delivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nrouter.include_router(delivery_router)\nfrom .global_catalog.routes import router as global_catalog_router\nrouter.include_router(global_catalog_router)\nfrom .search.get_routes import router as search_router\nrouter.include_router(search_router)\nrouter.include_router(auth_router)\nrouter.include_router(admin_router)\nfrom .dashboard.routes import router as dashboard_router",
+        "peekOfCode": "delivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nfrom .delivery.onboarding_routes import router as delivery_onboarding_router\ndelivery_router.include_router(delivery_onboarding_router)\nrouter.include_router(delivery_router)\nfrom .global_catalog.routes import router as global_catalog_router\nrouter.include_router(global_catalog_router)\nfrom .search.get_routes import router as search_router\nrouter.include_router(search_router)\nrouter.include_router(auth_router)",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -16170,7 +16540,7 @@
         "kind": 6,
         "importPath": "server.core.common.schemas.auth",
         "description": "server.core.common.schemas.auth",
-        "peekOfCode": "class StaffPinVerifyPayload(BaseModel):\n    email: EmailStr\n    pin: str\nclass DeliverPartnerRegisterPayload(BaseModel):\n    name: str\n    phone: str\n    city: str\n    vehicle_number: str\n    vehicle_type: str\n    driving_license: str",
+        "peekOfCode": "class StaffPinVerifyPayload(BaseModel):\n    email: EmailStr\n    pin: str\nclass DeliverPartnerRegisterPayload(BaseModel):\n    name: str\n    phone: str\n    city: str\n    vehicle_type: str\n    # Vehicle number and licence are collected later in onboarding (a cycle has neither).\n    vehicle_number: Optional[str] = None",
         "detail": "server.core.common.schemas.auth",
         "documentation": {}
     },
@@ -16179,7 +16549,7 @@
         "kind": 6,
         "importPath": "server.core.common.schemas.auth",
         "description": "server.core.common.schemas.auth",
-        "peekOfCode": "class DeliverPartnerRegisterPayload(BaseModel):\n    name: str\n    phone: str\n    city: str\n    vehicle_number: str\n    vehicle_type: str\n    driving_license: str\n    driving_liscence_number: str\nclass DeliverPartnerUpdatePayload(BaseModel):\n    delivery_partner_id: PydanticObjectId",
+        "peekOfCode": "class DeliverPartnerRegisterPayload(BaseModel):\n    name: str\n    phone: str\n    city: str\n    vehicle_type: str\n    # Vehicle number and licence are collected later in onboarding (a cycle has neither).\n    vehicle_number: Optional[str] = None\n    driving_license: Optional[str] = None\n    driving_liscence_number: Optional[str] = None\n    region_id: str  # zone the rider picked from GET /auth/delivery/regions",
         "detail": "server.core.common.schemas.auth",
         "documentation": {}
     },
@@ -16283,6 +16653,78 @@
         "documentation": {}
     },
     {
+        "label": "OnboardingDetailsPayload",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "class OnboardingDetailsPayload(BaseModel):\n    \"\"\"Draft save - every field optional so the app can save screen by screen.\"\"\"\n    selfie_photo: Optional[str] = None\n    kyc_address: Optional[KycAddress] = None\n    emergency_contact: Optional[EmergencyContact] = None\n    aadhaar_number: Optional[str] = None\n    aadhaar_photo: Optional[str] = None\n    pan_number: Optional[str] = None\n    pan_photo: Optional[str] = None\n    vehicle_type: Optional[str] = None",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
+        "label": "OnboardingBankPayload",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "class OnboardingBankPayload(BaseModel):\n    account_holder_name: Optional[str] = None\n    account_number: Optional[str] = None\n    ifsc_code: Optional[str] = None\n    bank_name: str = \"\"\n    branch_name: str = \"\"\n    upi_id: Optional[str] = None\n    @field_validator(\"ifsc_code\")\n    @classmethod\n    def _ifsc(cls, v):",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
+        "label": "RejectPayload",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "class RejectPayload(BaseModel):\n    reason: str\nclass ResubmissionPayload(BaseModel):\n    documents: List[str]\n    note: Optional[str] = None\n    @field_validator(\"documents\")\n    @classmethod\n    def _docs(cls, v):\n        if not v:\n            raise ValueError(\"List at least one document to fix.\")",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
+        "label": "ResubmissionPayload",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "class ResubmissionPayload(BaseModel):\n    documents: List[str]\n    note: Optional[str] = None\n    @field_validator(\"documents\")\n    @classmethod\n    def _docs(cls, v):\n        if not v:\n            raise ValueError(\"List at least one document to fix.\")\n        bad = set(v) - RESUBMITTABLE_FIELDS\n        if bad:",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
+        "label": "SuspendPayload",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "class SuspendPayload(BaseModel):\n    reason: str\nclass ReassignPayload(BaseModel):\n    region_id: str",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
+        "label": "ReassignPayload",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "class ReassignPayload(BaseModel):\n    region_id: str",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
+        "label": "VEHICLE_TYPES",
+        "kind": 5,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "VEHICLE_TYPES = {\"bike\", \"scooter\", \"cycle\", \"ev\"}\n# Fields an admin can send back for fixing - checked so a typo can't leave the rider with nothing to edit.\nRESUBMITTABLE_FIELDS = {\n    \"selfie_photo\", \"kyc_address\", \"emergency_contact\", \"aadhaar_number\", \"aadhaar_photo\",\n    \"pan_number\", \"pan_photo\", \"vehicle_type\", \"vehicle_number\", \"rc_photo\",\n    \"driving_license_number\", \"driving_license\", \"driving_license_back\", \"driving_license_expiry\",\n    \"insurance_photo\", \"vehicle_insurance_expiry\", \"bank_details\",\n}\nclass OnboardingDetailsPayload(BaseModel):\n    \"\"\"Draft save - every field optional so the app can save screen by screen.\"\"\"",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
+        "label": "RESUBMITTABLE_FIELDS",
+        "kind": 5,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "RESUBMITTABLE_FIELDS = {\n    \"selfie_photo\", \"kyc_address\", \"emergency_contact\", \"aadhaar_number\", \"aadhaar_photo\",\n    \"pan_number\", \"pan_photo\", \"vehicle_type\", \"vehicle_number\", \"rc_photo\",\n    \"driving_license_number\", \"driving_license\", \"driving_license_back\", \"driving_license_expiry\",\n    \"insurance_photo\", \"vehicle_insurance_expiry\", \"bank_details\",\n}\nclass OnboardingDetailsPayload(BaseModel):\n    \"\"\"Draft save - every field optional so the app can save screen by screen.\"\"\"\n    selfie_photo: Optional[str] = None\n    kyc_address: Optional[KycAddress] = None",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
         "label": "OrderItem",
         "kind": 6,
         "importPath": "server.core.common.schemas.orders",
@@ -16305,7 +16747,7 @@
         "kind": 6,
         "importPath": "server.core.common.schemas.region",
         "description": "server.core.common.schemas.region",
-        "peekOfCode": "class AddUpdateRegion(BaseModel):\n    name: str\n    code: str\n    admins: List[str]\n    is_active: bool\n    h3_indices: List[str]\n    resolution: int = 7\nclass AddAdmin(BaseModel):\n    name: str\n    email: str",
+        "peekOfCode": "class AddUpdateRegion(BaseModel):\n    name: str\n    code: str\n    description: str = \"\"\n    admins: List[str]\n    is_active: bool\n    h3_indices: List[str]\n    resolution: int = 7\nclass AddAdmin(BaseModel):\n    name: str",
         "detail": "server.core.common.schemas.region",
         "documentation": {}
     },
@@ -16368,7 +16810,7 @@
         "kind": 6,
         "importPath": "server.core.food.models.menu",
         "description": "server.core.food.models.menu",
-        "peekOfCode": "class AvailableTimes(BaseModel):\n    start_time: str\n    end_time: str\nclass GlobalMenu(Document):\n    owner: Link[User]\n    name : str\n    description : Optional[str] = \"\"\n    category: Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False",
+        "peekOfCode": "class AvailableTimes(BaseModel):\n    start_time: str\n    end_time: str\nclass GlobalMenu(SoftDeleteDocument):\n    owner: Link[User]\n    name : str\n    description : Optional[str] = \"\"\n    category: Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False",
         "detail": "server.core.food.models.menu",
         "documentation": {}
     },
@@ -16377,7 +16819,7 @@
         "kind": 6,
         "importPath": "server.core.food.models.menu",
         "description": "server.core.food.models.menu",
-        "peekOfCode": "class GlobalMenu(Document):\n    owner: Link[User]\n    name : str\n    description : Optional[str] = \"\"\n    category: Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False\n    spice_level : SpiceLevel = SpiceLevel.NONE\n    tax_rate : float = 0.0\nclass MenuAddon(BaseModel):",
+        "peekOfCode": "class GlobalMenu(SoftDeleteDocument):\n    owner: Link[User]\n    name : str\n    description : Optional[str] = \"\"\n    category: Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False\n    spice_level : SpiceLevel = SpiceLevel.NONE\n    tax_rate : float = 0.0\nclass MenuAddon(BaseModel):",
         "detail": "server.core.food.models.menu",
         "documentation": {}
     },
@@ -16404,7 +16846,7 @@
         "kind": 6,
         "importPath": "server.core.food.models.menu",
         "description": "server.core.food.models.menu",
-        "peekOfCode": "class MenuItemVariant(BaseModel):\n    name : str\n    price : float\n    discount_price : float = 0.0\n    calories : int = 0\n    preparation_time: int = 15\n    in_stock: bool = True\n    addon_groups : Optional[List[MenuAddonGroup]] = []\nclass MenuItem(Document):\n    restaurant: Link[Restaurant]",
+        "peekOfCode": "class MenuItemVariant(BaseModel):\n    name : str\n    price : float\n    discount_price : float = 0.0\n    calories : int = 0\n    preparation_time: int = 15\n    in_stock: bool = True\n    addon_groups : Optional[List[MenuAddonGroup]] = []\nclass MenuItem(SoftDeleteDocument):\n    restaurant: Link[Restaurant]",
         "detail": "server.core.food.models.menu",
         "documentation": {}
     },
@@ -16413,7 +16855,7 @@
         "kind": 6,
         "importPath": "server.core.food.models.menu",
         "description": "server.core.food.models.menu",
-        "peekOfCode": "class MenuItem(Document):\n    restaurant: Link[Restaurant]\n    global_menu: Optional[Link[GlobalMenu]] = None\n    name : str\n    description : str\n    category : Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False\n    available_days : Optional[List[AvailableDays]] = []\n    available_times : Optional[List[AvailableTimes]] = []",
+        "peekOfCode": "class MenuItem(SoftDeleteDocument):\n    restaurant: Link[Restaurant]\n    global_menu: Optional[Link[GlobalMenu]] = None\n    name : str\n    description : str\n    category : Link[MenuCategories]\n    is_veg : bool = True\n    is_contains_egg : bool = False\n    available_days : Optional[List[AvailableDays]] = []\n    available_times : Optional[List[AvailableTimes]] = []",
         "detail": "server.core.food.models.menu",
         "documentation": {}
     },
@@ -16503,7 +16945,7 @@
         "kind": 6,
         "importPath": "server.core.food.routes.menu.get_routes",
         "description": "server.core.food.routes.menu.get_routes",
-        "peekOfCode": "class GlobalMenuNameProjection(BaseModel):\n    id: PydanticObjectId = Field(alias=\"_id\")\n    name: str\nasync def _get_menu_item_by_id(item_id: str):\n    try:\n        object_id = PydanticObjectId(item_id)\n    except Exception:\n        return None\n    return await MenuItem.get(object_id)\nasync def _get_global_menu_owner_ref(user: dict):",
+        "peekOfCode": "class GlobalMenuNameProjection(BaseModel):\n    id: PydanticObjectId = Field(alias=\"_id\")\n    name: str\nasync def _get_menu_item_by_id(item_id: str):\n    try:\n        object_id = PydanticObjectId(item_id)\n    except Exception:\n        return None\n    return await MenuItem.get_active(object_id)\nasync def _get_global_menu_owner_ref(user: dict):",
         "detail": "server.core.food.routes.menu.get_routes",
         "documentation": {}
     },
@@ -17354,6 +17796,60 @@
         "documentation": {}
     },
     {
+        "label": "set_status",
+        "kind": 2,
+        "importPath": "server.core.services.onboarding_service",
+        "description": "server.core.services.onboarding_service",
+        "peekOfCode": "def set_status(partner: DeliveryPartner, status: OnboardingStatus) -> None:\n    partner.onboarding_status = status\n    partner.kyc_status = _KYC_FOR[status]\n    partner.is_suspended = status == OnboardingStatus.SUSPENDED\ndef missing_fields(partner: DeliveryPartner) -> List[str]:\n    \"\"\"Fields still needed before the application can be submitted.\"\"\"\n    required = [\n        \"selfie_photo\", \"kyc_address\", \"emergency_contact\", \"aadhaar_number\", \"pan_number\",\n        \"vehicle_type\", \"vehicle_number\", \"bank_details\",\n    ]",
+        "detail": "server.core.services.onboarding_service",
+        "documentation": {}
+    },
+    {
+        "label": "missing_fields",
+        "kind": 2,
+        "importPath": "server.core.services.onboarding_service",
+        "description": "server.core.services.onboarding_service",
+        "peekOfCode": "def missing_fields(partner: DeliveryPartner) -> List[str]:\n    \"\"\"Fields still needed before the application can be submitted.\"\"\"\n    required = [\n        \"selfie_photo\", \"kyc_address\", \"emergency_contact\", \"aadhaar_number\", \"pan_number\",\n        \"vehicle_type\", \"vehicle_number\", \"bank_details\",\n    ]\n    # A cycle has no registration, licence or insurance.\n    if (partner.vehicle_type or \"\").lower() != \"cycle\":\n        required += [\n            \"rc_photo\", \"driving_license_number\", \"driving_license\", \"driving_license_back\",",
+        "detail": "server.core.services.onboarding_service",
+        "documentation": {}
+    },
+    {
+        "label": "expired_fields",
+        "kind": 2,
+        "importPath": "server.core.services.onboarding_service",
+        "description": "server.core.services.onboarding_service",
+        "peekOfCode": "def expired_fields(partner: DeliveryPartner) -> List[str]:\n    now = datetime.now(timezone.utc)\n    out = []\n    for f in (\"driving_license_expiry\", \"vehicle_insurance_expiry\"):\n        v = getattr(partner, f)\n        if v is not None and (v if v.tzinfo else v.replace(tzinfo=timezone.utc)) <= now:\n            out.append(f)\n    return out\nasync def resolve_region_id(region_id: str) -> Optional[str]:\n    \"\"\"The id of the active region the rider picked, or None if it doesn't exist.\"\"\"",
+        "detail": "server.core.services.onboarding_service",
+        "documentation": {}
+    },
+    {
+        "label": "region_containing",
+        "kind": 2,
+        "importPath": "server.core.services.onboarding_service",
+        "description": "server.core.services.onboarding_service",
+        "peekOfCode": "def region_containing(regions: List[Region], lat: float, lng: float) -> Optional[Region]:\n    \"\"\"The region whose H3 cells include this point, or None if it's outside all of them.\"\"\"\n    for region in regions:\n        if not region.h3_indices:\n            continue\n        # `region.resolution` is the map zoom the admin used; the stored cells can be finer\n        # (the admin panel saves them at 9), so read the resolution off the cells themselves.\n        cell_resolution = h3.get_resolution(region.h3_indices[0])\n        if h3.latlng_to_cell(lat, lng, cell_resolution) in region.h3_indices:\n            return region",
+        "detail": "server.core.services.onboarding_service",
+        "documentation": {}
+    },
+    {
+        "label": "EDITABLE_STATUSES",
+        "kind": 5,
+        "importPath": "server.core.services.onboarding_service",
+        "description": "server.core.services.onboarding_service",
+        "peekOfCode": "EDITABLE_STATUSES = {OnboardingStatus.PENDING_DETAILS, OnboardingStatus.RESUBMISSION_REQUIRED}\n# Keeps the older kyc_status field (used by the dashboard counts) in step with onboarding_status.\n_KYC_FOR = {\n    OnboardingStatus.PENDING_DETAILS: KycStatus.NOT_SUBMITTED,\n    OnboardingStatus.SUBMITTED: KycStatus.PENDING,\n    OnboardingStatus.UNDER_REVIEW: KycStatus.PENDING,\n    OnboardingStatus.APPROVED: KycStatus.VERIFIED,\n    OnboardingStatus.SUSPENDED: KycStatus.VERIFIED,\n    OnboardingStatus.REJECTED: KycStatus.REJECTED,\n    OnboardingStatus.RESUBMISSION_REQUIRED: KycStatus.REJECTED,",
+        "detail": "server.core.services.onboarding_service",
+        "documentation": {}
+    },
+    {
+        "label": "_KYC_FOR",
+        "kind": 5,
+        "importPath": "server.core.services.onboarding_service",
+        "description": "server.core.services.onboarding_service",
+        "peekOfCode": "_KYC_FOR = {\n    OnboardingStatus.PENDING_DETAILS: KycStatus.NOT_SUBMITTED,\n    OnboardingStatus.SUBMITTED: KycStatus.PENDING,\n    OnboardingStatus.UNDER_REVIEW: KycStatus.PENDING,\n    OnboardingStatus.APPROVED: KycStatus.VERIFIED,\n    OnboardingStatus.SUSPENDED: KycStatus.VERIFIED,\n    OnboardingStatus.REJECTED: KycStatus.REJECTED,\n    OnboardingStatus.RESUBMISSION_REQUIRED: KycStatus.REJECTED,\n}\ndef set_status(partner: DeliveryPartner, status: OnboardingStatus) -> None:",
+        "detail": "server.core.services.onboarding_service",
+        "documentation": {}
+    },
+    {
         "label": "generate_otp",
         "kind": 2,
         "importPath": "server.core.services.otp",
@@ -17417,11 +17913,29 @@
         "documentation": {}
     },
     {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "server.core.services.payout_service",
+        "description": "server.core.services.payout_service",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nRAZORPAYX_BASE_URL = \"https://api.razorpay.com/v1\"\nasync def _post(config: Config, path: str, body: dict) -> dict:\n    async with httpx.AsyncClient(timeout=20) as client:\n        resp = await client.post(\n            f\"{RAZORPAYX_BASE_URL}{path}\",\n            json=body,\n            auth=(config.razorpayx_key_id, config.razorpayx_key_secret),\n        )\n    if resp.status_code >= 400:",
+        "detail": "server.core.services.payout_service",
+        "documentation": {}
+    },
+    {
+        "label": "RAZORPAYX_BASE_URL",
+        "kind": 5,
+        "importPath": "server.core.services.payout_service",
+        "description": "server.core.services.payout_service",
+        "peekOfCode": "RAZORPAYX_BASE_URL = \"https://api.razorpay.com/v1\"\nasync def _post(config: Config, path: str, body: dict) -> dict:\n    async with httpx.AsyncClient(timeout=20) as client:\n        resp = await client.post(\n            f\"{RAZORPAYX_BASE_URL}{path}\",\n            json=body,\n            auth=(config.razorpayx_key_id, config.razorpayx_key_secret),\n        )\n    if resp.status_code >= 400:\n        try:",
+        "detail": "server.core.services.payout_service",
+        "documentation": {}
+    },
+    {
         "label": "RedisService",
         "kind": 6,
         "importPath": "server.core.services.redis_service",
         "description": "server.core.services.redis_service",
-        "peekOfCode": "class RedisService(ABC):\n    \"\"\"Abstract base class for Redis service providers.\"\"\"\n    @abstractmethod\n    def get_url(self) -> str:\n        pass\n    @abstractmethod\n    def create_client(self) -> Redis:\n        pass\nclass DockerRedisService(RedisService):\n    \"\"\"Redis running in Docker — reads connection info from environment settings.\"\"\"",
+        "peekOfCode": "class RedisService(ABC):\n    \"\"\"Abstract base class for Redis service providers.\"\"\"\n    @abstractmethod\n    def get_url(self) -> str:\n        pass\n    @abstractmethod\n    def create_client(self) -> Redis:\n        pass\nclass DockerRedisService(RedisService):\n    \"\"\"Redis running in Docker or on this machine — reads connection info from the DB Config,",
         "detail": "server.core.services.redis_service",
         "documentation": {}
     },
@@ -17430,7 +17944,7 @@
         "kind": 6,
         "importPath": "server.core.services.redis_service",
         "description": "server.core.services.redis_service",
-        "peekOfCode": "class DockerRedisService(RedisService):\n    \"\"\"Redis running in Docker — reads connection info from environment settings.\"\"\"\n    def get_url(self) -> str:\n        protocol = \"rediss\" if settings.redis_ssl else \"redis\"\n        if settings.redis_password:\n            auth = f\":{settings.redis_password}\"\n            return f\"{protocol}://{auth}@{settings.redis_host}:{settings.redis_port}/0\"\n        return f\"{protocol}://{settings.redis_host}:{settings.redis_port}/0\"\n    def create_client(self) -> Redis:\n        return Redis(",
+        "peekOfCode": "class DockerRedisService(RedisService):\n    \"\"\"Redis running in Docker or on this machine — reads connection info from the DB Config,\n    so the host can be \"redis\" (compose network) or \"localhost\" (local dev) without touching .env.\"\"\"\n    def __init__(self, config: Config):\n        self.config = config\n    def get_url(self) -> str:\n        protocol = \"rediss\" if self.config.redis_ssl else \"redis\"\n        if self.config.redis_password:\n            return f\"{protocol}://:{self.config.redis_password}@{self.config.redis_host}:{self.config.redis_port}/0\"\n        return f\"{protocol}://{self.config.redis_host}:{self.config.redis_port}/0\"",
         "detail": "server.core.services.redis_service",
         "documentation": {}
     },
@@ -17448,7 +17962,7 @@
         "kind": 2,
         "importPath": "server.core.services.redis_service",
         "description": "server.core.services.redis_service",
-        "peekOfCode": "def get_redis_service(config: Config) -> RedisService:\n    \"\"\"Factory — returns the correct RedisService based on admin config.\"\"\"\n    if config.redis_location == ServerLocation.DOCKER:\n        return DockerRedisService()\n    elif config.redis_location == ServerLocation.EXTERNAL:\n        return ExternalRedisService(config)\n    raise ValueError(f\"Unsupported Redis location: {config.redis_location}\")",
+        "peekOfCode": "def get_redis_service(config: Config) -> RedisService:\n    \"\"\"Factory — returns the correct RedisService based on admin config.\"\"\"\n    if config.redis_location == ServerLocation.DOCKER:\n        return DockerRedisService(config)\n    elif config.redis_location == ServerLocation.EXTERNAL:\n        return ExternalRedisService(config)\n    raise ValueError(f\"Unsupported Redis location: {config.redis_location}\")",
         "detail": "server.core.services.redis_service",
         "documentation": {}
     },

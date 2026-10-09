@@ -798,6 +798,14 @@
         "documentation": {}
     },
     {
+        "label": "partial",
+        "importPath": "functools",
+        "description": "functools",
+        "isExtraImport": true,
+        "detail": "functools",
+        "documentation": {}
+    },
+    {
         "label": "fcntl",
         "kind": 6,
         "isExtraImport": true,
@@ -946,6 +954,14 @@
         "isExtraImport": true,
         "importPath": "enum",
         "description": "enum",
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
         "detail": "enum",
         "documentation": {}
     },
@@ -1807,6 +1823,14 @@
         "documentation": {}
     },
     {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
         "label": "List",
         "importPath": "typing",
         "description": "typing",
@@ -2312,6 +2336,14 @@
     },
     {
         "label": "Iterable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -2352,6 +2384,14 @@
     },
     {
         "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Iterable",
         "importPath": "typing",
         "description": "typing",
         "isExtraImport": true,
@@ -3372,6 +3412,22 @@
         "documentation": {}
     },
     {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "Document",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
         "label": "Link",
         "importPath": "beanie",
         "description": "beanie",
@@ -3588,6 +3644,14 @@
         "documentation": {}
     },
     {
+        "label": "PydanticObjectId",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
         "label": "Link",
         "importPath": "beanie",
         "description": "beanie",
@@ -3725,6 +3789,14 @@
     },
     {
         "label": "Link",
+        "importPath": "beanie",
+        "description": "beanie",
+        "isExtraImport": true,
+        "detail": "beanie",
+        "documentation": {}
+    },
+    {
+        "label": "PydanticObjectId",
         "importPath": "beanie",
         "description": "beanie",
         "isExtraImport": true,
@@ -4084,6 +4156,22 @@
         "documentation": {}
     },
     {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
         "label": "BaseModel",
         "importPath": "pydantic",
         "description": "pydantic",
@@ -4197,6 +4285,14 @@
     },
     {
         "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "field_validator",
         "importPath": "pydantic",
         "description": "pydantic",
         "isExtraImport": true,
@@ -4684,94 +4780,6 @@
         "documentation": {}
     },
     {
-        "label": "ObjectId",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
-        "label": "DBRef",
-        "importPath": "bson",
-        "description": "bson",
-        "isExtraImport": true,
-        "detail": "bson",
-        "documentation": {}
-    },
-    {
         "label": "DBRef",
         "importPath": "bson",
         "description": "bson",
@@ -4781,6 +4789,110 @@
     },
     {
         "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectId",
+        "importPath": "bson",
+        "description": "bson",
+        "isExtraImport": true,
+        "detail": "bson",
+        "documentation": {}
+    },
+    {
+        "label": "DBRef",
         "importPath": "bson",
         "description": "bson",
         "isExtraImport": true,
@@ -5126,6 +5238,30 @@
     },
     {
         "label": "Body",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -5677,7 +5813,7 @@
         "documentation": {}
     },
     {
-        "label": "Depends",
+        "label": "Request",
         "importPath": "fastapi",
         "description": "fastapi",
         "isExtraImport": true,
@@ -5846,6 +5982,22 @@
         "documentation": {}
     },
     {
+        "label": "IndexModel",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "ASCENDING",
+        "importPath": "pymongo",
+        "description": "pymongo",
+        "isExtraImport": true,
+        "detail": "pymongo",
+        "documentation": {}
+    },
+    {
         "label": "ReturnDocument",
         "importPath": "pymongo",
         "description": "pymongo",
@@ -5915,6 +6067,14 @@
         "description": "pymongo",
         "isExtraImport": true,
         "detail": "pymongo",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
         "documentation": {}
     },
     {
@@ -6439,6 +6599,14 @@
         "documentation": {}
     },
     {
+        "label": "ContextVar",
+        "importPath": "contextvars",
+        "description": "contextvars",
+        "isExtraImport": true,
+        "detail": "contextvars",
+        "documentation": {}
+    },
+    {
         "label": "In",
         "importPath": "beanie.operators",
         "description": "beanie.operators",
@@ -6659,6 +6827,14 @@
         "documentation": {}
     },
     {
+        "label": "JSONResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
         "label": "jwt",
         "importPath": "jose",
         "description": "jose",
@@ -6725,19 +6901,27 @@
         "documentation": {}
     },
     {
+        "label": "RequestValidationError",
+        "importPath": "fastapi.exceptions",
+        "description": "fastapi.exceptions",
+        "isExtraImport": true,
+        "detail": "fastapi.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "starlette.exceptions",
+        "description": "starlette.exceptions",
+        "isExtraImport": true,
+        "detail": "starlette.exceptions",
+        "documentation": {}
+    },
+    {
         "label": "CORSMiddleware",
         "importPath": "fastapi.middleware.cors",
         "description": "fastapi.middleware.cors",
         "isExtraImport": true,
         "detail": "fastapi.middleware.cors",
-        "documentation": {}
-    },
-    {
-        "label": "StaticFiles",
-        "importPath": "fastapi.staticfiles",
-        "description": "fastapi.staticfiles",
-        "isExtraImport": true,
-        "detail": "fastapi.staticfiles",
         "documentation": {}
     },
     {
@@ -15393,6 +15577,24 @@
         "documentation": {}
     },
     {
+        "label": "OfferOutcome",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_offer",
+        "description": "server.core.common.models.delivery_offer",
+        "peekOfCode": "class OfferOutcome(str, Enum):\n    OFFERED = \"offered\"\n    ACCEPTED = \"accepted\"\n    REJECTED = \"rejected\"\n    EXPIRED = \"expired\"  # no reply in time, or another partner accepted first\n    CANCELLED_AFTER_ACCEPT = \"cancelled_after_accept\"  # accepted, then used the cancel endpoint\n    ABANDONED_AFTER_ACCEPT = \"abandoned_after_accept\"  # accepted, then never picked up in time\n    COMPLETED = \"completed\"\nclass DeliveryOffer(Document):\n    \"\"\"One row per (order, partner, round) offer, used for partner performance analysis.\"\"\"",
+        "detail": "server.core.common.models.delivery_offer",
+        "documentation": {}
+    },
+    {
+        "label": "DeliveryOffer",
+        "kind": 6,
+        "importPath": "server.core.common.models.delivery_offer",
+        "description": "server.core.common.models.delivery_offer",
+        "peekOfCode": "class DeliveryOffer(Document):\n    \"\"\"One row per (order, partner, round) offer, used for partner performance analysis.\"\"\"\n    order_id: PydanticObjectId\n    partner_id: PydanticObjectId\n    round_number: int\n    distance_km: Optional[float] = None\n    payout: Optional[float] = None\n    outcome: OfferOutcome = OfferOutcome.OFFERED\n    offered_at: datetime\n    responded_at: Optional[datetime] = None",
+        "detail": "server.core.common.models.delivery_offer",
+        "documentation": {}
+    },
+    {
         "label": "BackgroundVerifyStatus",
         "kind": 6,
         "importPath": "server.core.common.models.delivery_partner",
@@ -15460,7 +15662,7 @@
         "kind": 6,
         "importPath": "server.core.common.models.delivery_partner",
         "description": "server.core.common.models.delivery_partner",
-        "peekOfCode": "class DeliveryPartner(Document):\n    user: Link[User]\n    partner: str\n    city: str\n    current_loc: Optional[List[float]] = None\n    availability: Optional[bool] = True\n    battery: Optional[int] = 100\n    last_login: Optional[datetime] = None\n    vehicle_type: str\n    vehicle_number: Optional[str] = None",
+        "peekOfCode": "class DeliveryPartner(Document):\n    user: Link[User]\n    partner: str\n    city: str\n    current_loc: Optional[List[float]] = None\n    availability: Optional[bool] = True\n    battery: Optional[int] = 100\n    # Expo push token of the device the partner is logged in on; offers are pushed\n    # here so they arrive even when the app is closed. Cleared on logout.\n    push_token: Optional[str] = None",
         "detail": "server.core.common.models.delivery_partner",
         "documentation": {}
     },
@@ -15955,7 +16157,7 @@
         "kind": 6,
         "importPath": "server.core.common.routes.auth.create_update_routes",
         "description": "server.core.common.routes.auth.create_update_routes",
-        "peekOfCode": "class RemoveStaffPayload(BaseModel):\n    phone: str\n@router.post('/{restaurant_id}/remove-staff')\nasync def remove_staff(\n    restaurant_id: str,\n    payload: RemoveStaffPayload = Body(...),\n    user = Depends(require_role(Role.SELLER, Role.STORE_MANAGER, message=\"You are not authorized to remove staff members.\")),\n):\n    restaurant = await Restaurant.get(PydanticObjectId(restaurant_id))\n    if not restaurant:",
+        "peekOfCode": "class RemoveStaffPayload(BaseModel):\n    phone: str\n@router.post('/{restaurant_id}/remove-staff')\nasync def remove_staff(\n    restaurant_id: str,\n    payload: RemoveStaffPayload = Body(...),\n    user = Depends(require_role(Role.SELLER, Role.STORE_MANAGER, message=\"errors.not_authorized_remove_staff\")),\n):\n    restaurant = await Restaurant.get(PydanticObjectId(restaurant_id))\n    if not restaurant:",
         "detail": "server.core.common.routes.auth.create_update_routes",
         "documentation": {}
     },
@@ -15964,7 +16166,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.auth.create_update_routes",
         "description": "server.core.common.routes.auth.create_update_routes",
-        "peekOfCode": "router = APIRouter()\nredis_client: Redis = None\n@router.put('/update')\nasync def update_customer_info(payload: UpdateCustomerPayload = Body(...), user_details = Depends(getCurrentUserId)):\n    if not user_details:\n        raise UnauthorizedError('Invalid access token.')\n    if str(user_details['id']) != str(payload.user_id):\n        raise UnauthorizedError('You are not authorized to update this user information.')\n    user = await User.get(payload.user_id)\n    if not user:",
+        "peekOfCode": "router = APIRouter()\nredis_client: Redis = None\n@router.put('/update')\nasync def update_customer_info(payload: UpdateCustomerPayload = Body(...), user_details = Depends(getCurrentUserId)):\n    if not user_details:\n        return UnauthorizedError('errors.invalid_access_token')\n    if str(user_details['id']) != str(payload.user_id):\n        return UnauthorizedError('errors.not_authorized_update_user')\n    user = await User.get(payload.user_id)\n    if not user:",
         "detail": "server.core.common.routes.auth.create_update_routes",
         "documentation": {}
     },
@@ -16182,6 +16384,24 @@
         "description": "server.core.common.routes.dashboard.routes",
         "peekOfCode": "Days = Query(7, ge=1, le=90)\ndef _names(restaurants: List[svc.RestaurantLite]) -> Dict[str, svc.RestaurantLite]:\n    return {str(r.id): r for r in restaurants}\nasync def _partner_leaderboard(rows: List[dict], limit: int = 5) -> List[dict]:\n    top = rows[:limit]\n    if not top:\n        return []\n    partners = await DeliveryPartner.find({\"_id\": {\"$in\": [r[\"_id\"] for r in top]}}, fetch_links=True).to_list()\n    by_id = {str(p.id): p for p in partners}\n    result = []",
         "detail": "server.core.common.routes.dashboard.routes",
+        "documentation": {}
+    },
+    {
+        "label": "_IdOnly",
+        "kind": 6,
+        "importPath": "server.core.common.routes.delivery.history_routes",
+        "description": "server.core.common.routes.delivery.history_routes",
+        "peekOfCode": "class _IdOnly(BaseModel):\n    \"\"\"Projection so listing a partner's order ids doesn't load whole orders.\"\"\"\n    id: PydanticObjectId = Field(alias=\"_id\")\nasync def _partner_for(user) -> DeliveryPartner | None:\n    return await DeliveryPartner.find_one(DeliveryPartner.user == DBRef(\"users\", user['id']))\ndef _delivered_by(partner: DeliveryPartner) -> dict:\n    return {\"delivery_partner.$id\": partner.id, \"status\": OrderStatus.DELIVERED.value}\n@router.get('/deliveries')\nasync def list_deliveries(\n    skip: int = Query(0, ge=0),",
+        "detail": "server.core.common.routes.delivery.history_routes",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "server.core.common.routes.delivery.history_routes",
+        "description": "server.core.common.routes.delivery.history_routes",
+        "peekOfCode": "router = APIRouter()\nclass _IdOnly(BaseModel):\n    \"\"\"Projection so listing a partner's order ids doesn't load whole orders.\"\"\"\n    id: PydanticObjectId = Field(alias=\"_id\")\nasync def _partner_for(user) -> DeliveryPartner | None:\n    return await DeliveryPartner.find_one(DeliveryPartner.user == DBRef(\"users\", user['id']))\ndef _delivered_by(partner: DeliveryPartner) -> dict:\n    return {\"delivery_partner.$id\": partner.id, \"status\": OrderStatus.DELIVERED.value}\n@router.get('/deliveries')\nasync def list_deliveries(",
+        "detail": "server.core.common.routes.delivery.history_routes",
         "documentation": {}
     },
     {
@@ -16414,7 +16634,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "address_router = APIRouter(prefix='/address', tags=['Address Operations'])\naddress_router.include_router(address_get_router)\naddress_router.include_router(address_update_router)\nrouter.include_router(address_router)\nfrom .delivery.routes import router as delivery_ops_router\ndelivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nfrom .delivery.onboarding_routes import router as delivery_onboarding_router\ndelivery_router.include_router(delivery_onboarding_router)\nrouter.include_router(delivery_router)",
+        "peekOfCode": "address_router = APIRouter(prefix='/address', tags=['Address Operations'])\naddress_router.include_router(address_get_router)\naddress_router.include_router(address_update_router)\nrouter.include_router(address_router)\nfrom .delivery.routes import router as delivery_ops_router\ndelivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nfrom .delivery.onboarding_routes import router as delivery_onboarding_router\ndelivery_router.include_router(delivery_onboarding_router)\nfrom .delivery.history_routes import router as delivery_history_router",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -16423,7 +16643,7 @@
         "kind": 5,
         "importPath": "server.core.common.routes.router",
         "description": "server.core.common.routes.router",
-        "peekOfCode": "delivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nfrom .delivery.onboarding_routes import router as delivery_onboarding_router\ndelivery_router.include_router(delivery_onboarding_router)\nrouter.include_router(delivery_router)\nfrom .global_catalog.routes import router as global_catalog_router\nrouter.include_router(global_catalog_router)\nfrom .search.get_routes import router as search_router\nrouter.include_router(search_router)\nrouter.include_router(auth_router)",
+        "peekOfCode": "delivery_router = APIRouter(prefix='/delivery', tags=['Delivery Partner Operations'])\ndelivery_router.include_router(delivery_ops_router)\nfrom .delivery.onboarding_routes import router as delivery_onboarding_router\ndelivery_router.include_router(delivery_onboarding_router)\nfrom .delivery.history_routes import router as delivery_history_router\ndelivery_router.include_router(delivery_history_router)\nrouter.include_router(delivery_router)\nfrom .global_catalog.routes import router as global_catalog_router\nrouter.include_router(global_catalog_router)\nfrom .search.get_routes import router as search_router",
         "detail": "server.core.common.routes.router",
         "documentation": {}
     },
@@ -16685,6 +16905,24 @@
         "importPath": "server.core.common.schemas.delivery_onboarding",
         "description": "server.core.common.schemas.delivery_onboarding",
         "peekOfCode": "class ResubmissionPayload(BaseModel):\n    documents: List[str]\n    note: Optional[str] = None\n    @field_validator(\"documents\")\n    @classmethod\n    def _docs(cls, v):\n        if not v:\n            raise ValueError(\"List at least one document to fix.\")\n        bad = set(v) - RESUBMITTABLE_FIELDS\n        if bad:",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
+        "label": "ProfileUpdatePayload",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "class ProfileUpdatePayload(BaseModel):\n    \"\"\"Self-service edits that don't need KYC re-verification. Documents, address and\n    bank details are deliberately absent - those go through the admin review flow.\"\"\"\n    name: Optional[str] = None\n    email: Optional[str] = None\n    profile_pic: Optional[str] = None\n    emergency_contact: Optional[EmergencyContact] = None\n    vehicle_model: Optional[str] = None\n    @field_validator(\"name\", \"vehicle_model\")\n    @classmethod",
+        "detail": "server.core.common.schemas.delivery_onboarding",
+        "documentation": {}
+    },
+    {
+        "label": "PushTokenPayload",
+        "kind": 6,
+        "importPath": "server.core.common.schemas.delivery_onboarding",
+        "description": "server.core.common.schemas.delivery_onboarding",
+        "peekOfCode": "class PushTokenPayload(BaseModel):\n    token: str\n    @field_validator(\"token\")\n    @classmethod\n    def _expo_token(cls, v):\n        v = v.strip()\n        if not re.fullmatch(r\"Expo(nent)?PushToken\\[[^\\]\\s]+\\]\", v):\n            raise ValueError(\"Not a valid Expo push token.\")\n        return v\nclass SuspendPayload(BaseModel):",
         "detail": "server.core.common.schemas.delivery_onboarding",
         "documentation": {}
     },
@@ -17224,7 +17462,7 @@
         "kind": 2,
         "importPath": "server.core.services.auth_dependencies",
         "description": "server.core.services.auth_dependencies",
-        "peekOfCode": "def require_role(*allowed_roles: str, message: str = \"Unauthorized Access\"):\n    \"\"\"Route dependency that gates access to the given roles.\n    Usage: `user = Depends(require_role(Role.ADMIN))`. Raises 401 the same\n    way the hand-written `if not user or Role.X not in user['roles']: return\n    UnauthorizedError(...)` checks did, so it's a drop-in replacement — the\n    matched `user` dict (id/roles/email/phone/name) is still returned for the\n    route body to use.\n    \"\"\"\n    async def checker(user: dict = Depends(getCurrentUserId)):\n        if not user or not any(role in (user.get('roles') or []) for role in allowed_roles):",
+        "peekOfCode": "def require_role(*allowed_roles: str, message: str = \"errors.unauthorized_access\"):\n    \"\"\"Route dependency that gates access to the given roles.\n    Usage: `user = Depends(require_role(Role.ADMIN))`. Raises 401 the same\n    way the hand-written `if not user or Role.X not in user['roles']: return\n    UnauthorizedError(...)` checks did, so it's a drop-in replacement — the\n    matched `user` dict (id/roles/email/phone/name) is still returned for the\n    route body to use.\n    \"\"\"\n    async def checker(user: dict = Depends(getCurrentUserId)):\n        if not user or not any(role in (user.get('roles') or []) for role in allowed_roles):",
         "detail": "server.core.services.auth_dependencies",
         "documentation": {}
     },
@@ -17305,7 +17543,16 @@
         "kind": 2,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "def process_delivery_assignment_task(order_id: str, round_number: int = 0):\n    asyncio.run(_process_delivery_assignment(order_id, round_number))\nasync def _process_delivery_assignment(order_id: str, round_number: int):\n    from ..database import init_db\n    from ..common.models.globals import Config\n    from ..common.models.order import Order, OrderStatus\n    from .redis_service import get_redis_service\n    from . import geo_service\n    from . import firebase_service\n    from . import maps_service",
+        "peekOfCode": "def process_delivery_assignment_task(order_id: str, round_number: int = 0):\n    asyncio.run(_process_delivery_assignment(order_id, round_number))\nasync def _process_delivery_assignment(order_id: str, round_number: int):\n    from ..database import init_db\n    from ..common.models.globals import Config\n    from ..common.models.order import Order, OrderStatus\n    from ..common.models.delivery_offer import DeliveryOffer, OfferOutcome\n    from .redis_service import get_redis_service\n    from . import geo_service\n    from . import firebase_service",
+        "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "abandoned_delivery_check_task",
+        "kind": 2,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "def abandoned_delivery_check_task():\n    asyncio.run(_abandoned_delivery_check())\nasync def _abandoned_delivery_check():\n    \"\"\"Finds orders a partner accepted but never picked up within ABANDON_AFTER_MINUTES,\n    records the offer as abandoned and (optionally) returns the order to the pool.\"\"\"\n    from ..database import init_db\n    from ..common.models.globals import Config\n    from ..common.models.order import Order, OrderStatus, StatusUpdate\n    from ..common.models.delivery_offer import DeliveryOffer, OfferOutcome\n    from ..common.models.delivery_partner import DeliveryPartner",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -17314,7 +17561,7 @@
         "kind": 5,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "logger = logging.getLogger(__name__)\n# --- delivery-assignment tuning ---\nOFFER_TIMEOUT_SECONDS = 20\nTOP_N_CANDIDATES = 3\nRADII_KM = (1.0, 2.0, 5.0)\nMAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:\n    1. CELERY_BROKER_URL environment variable (for Docker/custom setups)",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n# --- delivery-assignment tuning ---\nOFFER_TIMEOUT_SECONDS = 20\nTOP_N_CANDIDATES = 3\nRADII_KM = (1.0, 2.0, 5.0)\nMAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\n# An accepted order still not picked up after this long counts as abandoned by the partner.\nABANDON_AFTER_MINUTES = 20\n# True: reset the order to the pool and re-match. False: only record the outcome.\nRETURN_ABANDONED_TO_POOL = True",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -17323,7 +17570,7 @@
         "kind": 5,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "OFFER_TIMEOUT_SECONDS = 20\nTOP_N_CANDIDATES = 3\nRADII_KM = (1.0, 2.0, 5.0)\nMAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:\n    1. CELERY_BROKER_URL environment variable (for Docker/custom setups)\n    2. Individual Redis config from environment (for localhost setup)\n    3. Default localhost",
+        "peekOfCode": "OFFER_TIMEOUT_SECONDS = 20\nTOP_N_CANDIDATES = 3\nRADII_KM = (1.0, 2.0, 5.0)\nMAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\n# An accepted order still not picked up after this long counts as abandoned by the partner.\nABANDON_AFTER_MINUTES = 20\n# True: reset the order to the pool and re-match. False: only record the outcome.\nRETURN_ABANDONED_TO_POOL = True\ndef get_redis_url():\n    \"\"\"",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -17332,7 +17579,7 @@
         "kind": 5,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "TOP_N_CANDIDATES = 3\nRADII_KM = (1.0, 2.0, 5.0)\nMAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:\n    1. CELERY_BROKER_URL environment variable (for Docker/custom setups)\n    2. Individual Redis config from environment (for localhost setup)\n    3. Default localhost\n    \"\"\"",
+        "peekOfCode": "TOP_N_CANDIDATES = 3\nRADII_KM = (1.0, 2.0, 5.0)\nMAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\n# An accepted order still not picked up after this long counts as abandoned by the partner.\nABANDON_AFTER_MINUTES = 20\n# True: reset the order to the pool and re-match. False: only record the outcome.\nRETURN_ABANDONED_TO_POOL = True\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -17341,7 +17588,7 @@
         "kind": 5,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "RADII_KM = (1.0, 2.0, 5.0)\nMAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:\n    1. CELERY_BROKER_URL environment variable (for Docker/custom setups)\n    2. Individual Redis config from environment (for localhost setup)\n    3. Default localhost\n    \"\"\"\n    # Check if explicit broker URL is set (Docker or external)",
+        "peekOfCode": "RADII_KM = (1.0, 2.0, 5.0)\nMAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\n# An accepted order still not picked up after this long counts as abandoned by the partner.\nABANDON_AFTER_MINUTES = 20\n# True: reset the order to the pool and re-match. False: only record the outcome.\nRETURN_ABANDONED_TO_POOL = True\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:\n    1. CELERY_BROKER_URL environment variable (for Docker/custom setups)",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -17350,7 +17597,25 @@
         "kind": 5,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "MAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:\n    1. CELERY_BROKER_URL environment variable (for Docker/custom setups)\n    2. Individual Redis config from environment (for localhost setup)\n    3. Default localhost\n    \"\"\"\n    # Check if explicit broker URL is set (Docker or external)\n    if settings.celery_broker_url:",
+        "peekOfCode": "MAX_ROUNDS = 6  # ~2 minutes of cascading before giving up (logged only, per v1 scope)\n# An accepted order still not picked up after this long counts as abandoned by the partner.\nABANDON_AFTER_MINUTES = 20\n# True: reset the order to the pool and re-match. False: only record the outcome.\nRETURN_ABANDONED_TO_POOL = True\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:\n    1. CELERY_BROKER_URL environment variable (for Docker/custom setups)\n    2. Individual Redis config from environment (for localhost setup)",
+        "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "ABANDON_AFTER_MINUTES",
+        "kind": 5,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "ABANDON_AFTER_MINUTES = 20\n# True: reset the order to the pool and re-match. False: only record the outcome.\nRETURN_ABANDONED_TO_POOL = True\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:\n    1. CELERY_BROKER_URL environment variable (for Docker/custom setups)\n    2. Individual Redis config from environment (for localhost setup)\n    3. Default localhost\n    \"\"\"",
+        "detail": "server.core.services.celery_worker",
+        "documentation": {}
+    },
+    {
+        "label": "RETURN_ABANDONED_TO_POOL",
+        "kind": 5,
+        "importPath": "server.core.services.celery_worker",
+        "description": "server.core.services.celery_worker",
+        "peekOfCode": "RETURN_ABANDONED_TO_POOL = True\ndef get_redis_url():\n    \"\"\"\n    Get Redis URL with priority:\n    1. CELERY_BROKER_URL environment variable (for Docker/custom setups)\n    2. Individual Redis config from environment (for localhost setup)\n    3. Default localhost\n    \"\"\"\n    # Check if explicit broker URL is set (Docker or external)\n    if settings.celery_broker_url:",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -17377,7 +17642,7 @@
         "kind": 5,
         "importPath": "server.core.services.celery_worker",
         "description": "server.core.services.celery_worker",
-        "peekOfCode": "celery_app.conf.beat_schedule = {\n    \"sync-user-segments-every-2-min\": {\n        \"task\": \"core.services.celery_worker.update_user_coupon_assignments\", # Update the path!\n        \"schedule\": 120.0, # 120 seconds = 2 minutes\n    },\n}\ncelery_app.conf.timezone = 'UTC'\n@celery_app.task(name=\"core.services.celery_worker.update_user_coupon_assignments\")\ndef update_user_coupon_assignments():\n    try:",
+        "peekOfCode": "celery_app.conf.beat_schedule = {\n    \"sync-user-segments-every-2-min\": {\n        \"task\": \"core.services.celery_worker.update_user_coupon_assignments\", # Update the path!\n        \"schedule\": 120.0, # 120 seconds = 2 minutes\n    },\n    \"abandoned-delivery-check-every-2-min\": {\n        \"task\": \"core.services.celery_worker.abandoned_delivery_check_task\",\n        \"schedule\": 120.0,\n    },\n}",
         "detail": "server.core.services.celery_worker",
         "documentation": {}
     },
@@ -17589,65 +17854,11 @@
         "documentation": {}
     },
     {
-        "label": "APIException",
+        "label": "api_error",
         "kind": 2,
         "importPath": "server.core.services.http",
         "description": "server.core.services.http",
-        "peekOfCode": "def APIException(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef UnprocessableEntityError(message):\n    return JSONResponse( status_code=422, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef NotFoundError(message):\n    return JSONResponse( status_code=404, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef UnauthorizedError(message):\n    return JSONResponse( status_code=401, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ConflictError(message):\n    return JSONResponse( status_code=409, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})",
-        "detail": "server.core.services.http",
-        "documentation": {}
-    },
-    {
-        "label": "UnprocessableEntityError",
-        "kind": 2,
-        "importPath": "server.core.services.http",
-        "description": "server.core.services.http",
-        "peekOfCode": "def UnprocessableEntityError(message):\n    return JSONResponse( status_code=422, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef NotFoundError(message):\n    return JSONResponse( status_code=404, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef UnauthorizedError(message):\n    return JSONResponse( status_code=401, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ConflictError(message):\n    return JSONResponse( status_code=409, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})",
-        "detail": "server.core.services.http",
-        "documentation": {}
-    },
-    {
-        "label": "NotFoundError",
-        "kind": 2,
-        "importPath": "server.core.services.http",
-        "description": "server.core.services.http",
-        "peekOfCode": "def NotFoundError(message):\n    return JSONResponse( status_code=404, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef UnauthorizedError(message):\n    return JSONResponse( status_code=401, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ConflictError(message):\n    return JSONResponse( status_code=409, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})",
-        "detail": "server.core.services.http",
-        "documentation": {}
-    },
-    {
-        "label": "UnauthorizedError",
-        "kind": 2,
-        "importPath": "server.core.services.http",
-        "description": "server.core.services.http",
-        "peekOfCode": "def UnauthorizedError(message):\n    return JSONResponse( status_code=401, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ConflictError(message):\n    return JSONResponse( status_code=409, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide",
-        "detail": "server.core.services.http",
-        "documentation": {}
-    },
-    {
-        "label": "ConflictError",
-        "kind": 2,
-        "importPath": "server.core.services.http",
-        "description": "server.core.services.http",
-        "peekOfCode": "def ConflictError(message):\n    return JSONResponse( status_code=409, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"",
-        "detail": "server.core.services.http",
-        "documentation": {}
-    },
-    {
-        "label": "InternalServerError",
-        "kind": 2,
-        "importPath": "server.core.services.http",
-        "description": "server.core.services.http",
-        "peekOfCode": "def InternalServerError(message):\n    return JSONResponse( status_code=500, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,",
-        "detail": "server.core.services.http",
-        "documentation": {}
-    },
-    {
-        "label": "BadRequestError",
-        "kind": 2,
-        "importPath": "server.core.services.http",
-        "description": "server.core.services.http",
-        "peekOfCode": "def BadRequestError(message):\n    return JSONResponse( status_code=400, content={\"detail\": message}, headers={\"WWW-Authenticate\": \"Bearer\"})\ndef ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,\n        content={\"detail\": message, \"code\": code, \"data\": data or {}},\n        headers={\"WWW-Authenticate\": \"Bearer\"},",
+        "peekOfCode": "def api_error(status_code, message, **params):\n    \"\"\"Error response with any status code, e.g. `api_error(403, 'errors.forbidden')`.\n    `message` is a translation key (or a plain English string with no key yet);\n    `params` fill its {{placeholders}}. Translated into the current request's language.\"\"\"\n    return JSONResponse(status_code=status_code, content={\"detail\": t(message, **params)}, headers={\"WWW-Authenticate\": \"Bearer\"})\n# Named shortcuts, so existing `return NotFoundError(...)` call sites keep working\nAPIException = BadRequestError = partial(api_error, 400)\nUnauthorizedError = partial(api_error, 401)\nNotFoundError = partial(api_error, 404)\nConflictError = partial(api_error, 409)",
         "detail": "server.core.services.http",
         "documentation": {}
     },
@@ -17656,8 +17867,98 @@
         "kind": 2,
         "importPath": "server.core.services.http",
         "description": "server.core.services.http",
-        "peekOfCode": "def ValidationMismatchError(message, code, data=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,\n        content={\"detail\": message, \"code\": code, \"data\": data or {}},\n        headers={\"WWW-Authenticate\": \"Bearer\"},\n    )",
+        "peekOfCode": "def ValidationMismatchError(message, code, data=None, params=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,\n        content={\"detail\": t(message, **(params or {})), \"code\": code, \"data\": data or {}},\n        headers={\"WWW-Authenticate\": \"Bearer\"},\n    )",
         "detail": "server.core.services.http",
+        "documentation": {}
+    },
+    {
+        "label": "APIException",
+        "kind": 5,
+        "importPath": "server.core.services.http",
+        "description": "server.core.services.http",
+        "peekOfCode": "APIException = BadRequestError = partial(api_error, 400)\nUnauthorizedError = partial(api_error, 401)\nNotFoundError = partial(api_error, 404)\nConflictError = partial(api_error, 409)\nUnprocessableEntityError = partial(api_error, 422)\nInternalServerError = partial(api_error, 500)\ndef ValidationMismatchError(message, code, data=None, params=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"",
+        "detail": "server.core.services.http",
+        "documentation": {}
+    },
+    {
+        "label": "UnauthorizedError",
+        "kind": 5,
+        "importPath": "server.core.services.http",
+        "description": "server.core.services.http",
+        "peekOfCode": "UnauthorizedError = partial(api_error, 401)\nNotFoundError = partial(api_error, 404)\nConflictError = partial(api_error, 409)\nUnprocessableEntityError = partial(api_error, 422)\nInternalServerError = partial(api_error, 500)\ndef ValidationMismatchError(message, code, data=None, params=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(",
+        "detail": "server.core.services.http",
+        "documentation": {}
+    },
+    {
+        "label": "NotFoundError",
+        "kind": 5,
+        "importPath": "server.core.services.http",
+        "description": "server.core.services.http",
+        "peekOfCode": "NotFoundError = partial(api_error, 404)\nConflictError = partial(api_error, 409)\nUnprocessableEntityError = partial(api_error, 422)\nInternalServerError = partial(api_error, 500)\ndef ValidationMismatchError(message, code, data=None, params=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,",
+        "detail": "server.core.services.http",
+        "documentation": {}
+    },
+    {
+        "label": "ConflictError",
+        "kind": 5,
+        "importPath": "server.core.services.http",
+        "description": "server.core.services.http",
+        "peekOfCode": "ConflictError = partial(api_error, 409)\nUnprocessableEntityError = partial(api_error, 422)\nInternalServerError = partial(api_error, 500)\ndef ValidationMismatchError(message, code, data=None, params=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,\n        content={\"detail\": t(message, **(params or {})), \"code\": code, \"data\": data or {}},",
+        "detail": "server.core.services.http",
+        "documentation": {}
+    },
+    {
+        "label": "UnprocessableEntityError",
+        "kind": 5,
+        "importPath": "server.core.services.http",
+        "description": "server.core.services.http",
+        "peekOfCode": "UnprocessableEntityError = partial(api_error, 422)\nInternalServerError = partial(api_error, 500)\ndef ValidationMismatchError(message, code, data=None, params=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,\n        content={\"detail\": t(message, **(params or {})), \"code\": code, \"data\": data or {}},\n        headers={\"WWW-Authenticate\": \"Bearer\"},",
+        "detail": "server.core.services.http",
+        "documentation": {}
+    },
+    {
+        "label": "InternalServerError",
+        "kind": 5,
+        "importPath": "server.core.services.http",
+        "description": "server.core.services.http",
+        "peekOfCode": "InternalServerError = partial(api_error, 500)\ndef ValidationMismatchError(message, code, data=None, params=None):\n    \"\"\"422 error carrying a machine-readable `code` so the frontend can decide\n    what to invalidate (e.g. MENU_MISMATCH / COUPON_MISMATCH / WALLET_MISMATCH)\n    and show the `detail` as a toast. `data` holds the server-authoritative values.\"\"\"\n    return JSONResponse(\n        status_code=422,\n        content={\"detail\": t(message, **(params or {})), \"code\": code, \"data\": data or {}},\n        headers={\"WWW-Authenticate\": \"Bearer\"},\n    )",
+        "detail": "server.core.services.http",
+        "documentation": {}
+    },
+    {
+        "label": "parse_accept_language",
+        "kind": 2,
+        "importPath": "server.core.services.i18n",
+        "description": "server.core.services.i18n",
+        "peekOfCode": "def parse_accept_language(header: Optional[str]) -> Optional[str]:\n    \"\"\"First language in an Accept-Language header that we have a locale file for.\"\"\"\n    if not header:\n        return None\n    for part in header.split(\",\"):\n        code = part.split(\";\")[0].strip().lower()[:2]\n        if code in translator.translations:\n            return code\n    return None\ndef t(key: str, **params) -> str:",
+        "detail": "server.core.services.i18n",
+        "documentation": {}
+    },
+    {
+        "label": "t",
+        "kind": 2,
+        "importPath": "server.core.services.i18n",
+        "description": "server.core.services.i18n",
+        "peekOfCode": "def t(key: str, **params) -> str:\n    \"\"\"Translate `key` into the current request's language. A key with no translation\n    is returned as-is, so plain English strings keep working until they get a key.\"\"\"\n    return translator.t(key, current_lang.get(), **params)\ndef translate_validation_error(err: dict) -> str:\n    \"\"\"Message for one Pydantic error: a custom validator message (its text is the key),\n    then `validation.<error type>`, then Pydantic's own English message.\"\"\"\n    msg = err.get(\"msg\", \"\")\n    if msg.startswith(\"Value error, \"):\n        msg = msg[len(\"Value error, \"):]",
+        "detail": "server.core.services.i18n",
+        "documentation": {}
+    },
+    {
+        "label": "translate_validation_error",
+        "kind": 2,
+        "importPath": "server.core.services.i18n",
+        "description": "server.core.services.i18n",
+        "peekOfCode": "def translate_validation_error(err: dict) -> str:\n    \"\"\"Message for one Pydantic error: a custom validator message (its text is the key),\n    then `validation.<error type>`, then Pydantic's own English message.\"\"\"\n    msg = err.get(\"msg\", \"\")\n    if msg.startswith(\"Value error, \"):\n        msg = msg[len(\"Value error, \"):]\n    translated = t(msg)\n    if translated != msg:\n        return translated\n    if err.get(\"type\") == \"value_error\":",
+        "detail": "server.core.services.i18n",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_LANG",
+        "kind": 5,
+        "importPath": "server.core.services.i18n",
+        "description": "server.core.services.i18n",
+        "peekOfCode": "DEFAULT_LANG = \"en\"\n# Language of the request currently being handled. Set by the middleware in main.py\n# (from Accept-Language) and, if the header is absent, by getCurrentUserId (User.language).\ncurrent_lang: ContextVar[str] = ContextVar(\"current_lang\", default=DEFAULT_LANG)\ndef parse_accept_language(header: Optional[str]) -> Optional[str]:\n    \"\"\"First language in an Accept-Language header that we have a locale file for.\"\"\"\n    if not header:\n        return None\n    for part in header.split(\",\"):\n        code = part.split(\";\")[0].strip().lower()[:2]",
+        "detail": "server.core.services.i18n",
         "documentation": {}
     },
     {
@@ -17931,6 +18232,33 @@
         "documentation": {}
     },
     {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "server.core.services.push_service",
+        "description": "server.core.services.push_service",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nEXPO_PUSH_URL = \"https://exp.host/--/api/v2/push/send\"\nOFFERS_CHANNEL_ID = \"offers\"  # must match the Android channel the app creates\nasync def _send(messages: list[dict]) -> list[dict]:\n    async with httpx.AsyncClient(timeout=10) as client:\n        resp = await client.post(\n            EXPO_PUSH_URL,\n            json=messages,\n            headers={\"Accept\": \"application/json\", \"Accept-Encoding\": \"gzip, deflate\"},\n        )",
+        "detail": "server.core.services.push_service",
+        "documentation": {}
+    },
+    {
+        "label": "EXPO_PUSH_URL",
+        "kind": 5,
+        "importPath": "server.core.services.push_service",
+        "description": "server.core.services.push_service",
+        "peekOfCode": "EXPO_PUSH_URL = \"https://exp.host/--/api/v2/push/send\"\nOFFERS_CHANNEL_ID = \"offers\"  # must match the Android channel the app creates\nasync def _send(messages: list[dict]) -> list[dict]:\n    async with httpx.AsyncClient(timeout=10) as client:\n        resp = await client.post(\n            EXPO_PUSH_URL,\n            json=messages,\n            headers={\"Accept\": \"application/json\", \"Accept-Encoding\": \"gzip, deflate\"},\n        )\n    resp.raise_for_status()",
+        "detail": "server.core.services.push_service",
+        "documentation": {}
+    },
+    {
+        "label": "OFFERS_CHANNEL_ID",
+        "kind": 5,
+        "importPath": "server.core.services.push_service",
+        "description": "server.core.services.push_service",
+        "peekOfCode": "OFFERS_CHANNEL_ID = \"offers\"  # must match the Android channel the app creates\nasync def _send(messages: list[dict]) -> list[dict]:\n    async with httpx.AsyncClient(timeout=10) as client:\n        resp = await client.post(\n            EXPO_PUSH_URL,\n            json=messages,\n            headers={\"Accept\": \"application/json\", \"Accept-Encoding\": \"gzip, deflate\"},\n        )\n    resp.raise_for_status()\n    return resp.json().get(\"data\", [])",
+        "detail": "server.core.services.push_service",
+        "documentation": {}
+    },
+    {
         "label": "RedisService",
         "kind": 6,
         "importPath": "server.core.services.redis_service",
@@ -18097,7 +18425,7 @@
         "kind": 5,
         "importPath": "server.core.database",
         "description": "server.core.database",
-        "peekOfCode": "logger = getLogger(__name__)\nclient = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog\n        ]\nasync def init_db():\n    try:",
+        "peekOfCode": "logger = getLogger(__name__)\nclient = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog, DeliveryOffer\n        ]\nasync def init_db():\n    global client",
         "detail": "server.core.database",
         "documentation": {}
     },
@@ -18106,7 +18434,7 @@
         "kind": 5,
         "importPath": "server.core.database",
         "description": "server.core.database",
-        "peekOfCode": "client = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog\n        ]\nasync def init_db():\n    try:\n        client = AsyncMongoClient(",
+        "peekOfCode": "client = None\nMODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog, DeliveryOffer\n        ]\nasync def init_db():\n    global client\n    try:",
         "detail": "server.core.database",
         "documentation": {}
     },
@@ -18115,7 +18443,7 @@
         "kind": 5,
         "importPath": "server.core.database",
         "description": "server.core.database",
-        "peekOfCode": "MODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog\n        ]\nasync def init_db():\n    try:\n        client = AsyncMongoClient(\n            settings.database_url,",
+        "peekOfCode": "MODELS = [User, Config, Region, BankDetails, Address,\n         Restaurant, StaffRoles, DeliveryPartner,\n         GlobalMenu, MenuCategories, MenuItem, GlobalCatalog,\n         Cart, Order, TableReservation, PaymentTransaction, Review, ItemRating,\n         Coupon, GiftCard, Transaction, Wallet, AuditLog, DeliveryOffer\n        ]\nasync def init_db():\n    global client\n    try:\n        client = AsyncMongoClient(",
         "detail": "server.core.database",
         "documentation": {}
     },
@@ -18133,7 +18461,7 @@
         "kind": 2,
         "importPath": "server.core.main",
         "description": "server.core.main",
-        "peekOfCode": "def get_lang(accept_language: Optional[str] = Header(None)):\n    if not accept_language:\n        return \"ar\"\n    return accept_language.split(\",\")[0][:2]\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    app.state.http_client = httpx.AsyncClient()\n    # 1. Initialize DB FIRST so we can query the Config model - the only required connection,\n    # every other service below is optional and must not block startup if it's unreachable\n    # or unconfigured (e.g. no local Qdrant/Redis running, or an admin panel config that",
+        "peekOfCode": "def get_lang(accept_language: Optional[str] = Header(None)):\n    return parse_accept_language(accept_language) or DEFAULT_LANG\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    app.state.http_client = httpx.AsyncClient()\n    # 1. Initialize DB FIRST so we can query the Config model - the only required connection,\n    # every other service below is optional and must not block startup if it's unreachable\n    # or unconfigured (e.g. no local Qdrant/Redis running, or an admin panel config that\n    # doesn't validate yet).\n    await init_db()",
         "detail": "server.core.main",
         "documentation": {}
     },
@@ -18142,7 +18470,7 @@
         "kind": 5,
         "importPath": "server.core.main",
         "description": "server.core.main",
-        "peekOfCode": "logger = logging.getLogger(__name__)\ndef get_lang(accept_language: Optional[str] = Header(None)):\n    if not accept_language:\n        return \"ar\"\n    return accept_language.split(\",\")[0][:2]\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    app.state.http_client = httpx.AsyncClient()\n    # 1. Initialize DB FIRST so we can query the Config model - the only required connection,\n    # every other service below is optional and must not block startup if it's unreachable",
+        "peekOfCode": "logger = logging.getLogger(__name__)\ndef get_lang(accept_language: Optional[str] = Header(None)):\n    return parse_accept_language(accept_language) or DEFAULT_LANG\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    app.state.http_client = httpx.AsyncClient()\n    # 1. Initialize DB FIRST so we can query the Config model - the only required connection,\n    # every other service below is optional and must not block startup if it's unreachable\n    # or unconfigured (e.g. no local Qdrant/Redis running, or an admin panel config that\n    # doesn't validate yet).",
         "detail": "server.core.main",
         "documentation": {}
     },
@@ -18151,7 +18479,7 @@
         "kind": 5,
         "importPath": "server.core.main",
         "description": "server.core.main",
-        "peekOfCode": "app = FastAPI(lifespan=lifespan)\napp.include_router(router)\napp.add_middleware(\n    CORSMiddleware, \n    allow_origins=settings.allow_origins, \n    allow_credentials=settings.allow_credentials, \n    allow_methods=settings.allow_methods, \n    allow_headers=[\"*\"]\n    )\ncounter = 0",
+        "peekOfCode": "app = FastAPI(lifespan=lifespan)\napp.include_router(router)\napp.add_middleware(\n    CORSMiddleware, \n    allow_origins=settings.allow_origins, \n    allow_credentials=settings.allow_credentials, \n    allow_methods=settings.allow_methods, \n    allow_headers=[\"*\"]\n    )\n@app.middleware(\"http\")",
         "detail": "server.core.main",
         "documentation": {}
     },

@@ -1,18 +1,18 @@
 [submodule "admin_web"]
 	path = admin_web
-	url = https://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@github.com/vinnamalaSukesh/delivery_admin_website.git
+	url = git@github.com:vinnamalaSukesh/delivery_admin_website.git
 [submodule "user_web"]
 	path = user_web
-	url = https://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@github.com/vinnamalaSukesh/delivery_user_website.git
+	url = git@github.com:vinnamalaSukesh/delivery_user_website.git
 [submodule "server"]
 	path = server
-	url = https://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@github.com/vinnamalaSukesh/delivery_fastAPI_backend.git
+	url = git@github.com:vinnamalaSukesh/delivery_fastAPI_backend.git
 [submodule "delivery_template"]
 	path = delivery_template
-	url = https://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@github.com/vinnamalaSukesh/delivery-template.git
+	url = git@github.com:vinnamalaSukesh/delivery-template.git
 [submodule "staff_app"]
 	path = staff_app
-	url = https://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@github.com/vinnamalaSukesh/delivery_staff_app.git
+	url = git@github.com:vinnamalaSukesh/delivery_staff_app.git
 [submodule "delivery_boy_app"]
 	path = delivery_boy_app
-	url = https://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@github.com/vinnamalaSukesh/delivery-boy-app.git
+	url = git@github.com:vinnamalaSukesh/delivery-boy-app.git
